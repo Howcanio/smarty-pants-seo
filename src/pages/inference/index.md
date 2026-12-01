@@ -15,7 +15,7 @@ faqs:
   - q: "What is the Smarty Pants inference API?"
     a: "It is an OpenAI-compatible API at https://smartypants.network/v1 that runs pinned, quantized builds of open models on Apple Silicon Macs that owners make available when idle. You pay per token, at the price listed for each model in /v1/models."
   - q: "Which models can I call?"
-    a: "The catalog lists chat models (Qwen3.5 9B, Qwen3.8 27B, Nanbeige4.3 33B), an embedding model (Qwen3 Embedding 0.6B), and several models in testing, including gpt-oss-20b, Whisper large-v3 turbo and FLUX.1 schnell. Check is_ready on /v1/models before you send traffic, because availability changes hour to hour."
+    a: "The catalog lists chat models (Qwen3.5 9B, Qwen3.8 27B, Nanbeige4.3 33B), an embedding model (Qwen3 Embedding 0.6B), and several models in testing, including gpt-oss-20b. Check is_ready on /v1/models before you send traffic, because availability changes hour to hour."
   - q: "Can I use the OpenAI SDK?"
     a: "Yes. Change the base URL to https://smartypants.network/v1 and the API key to your Smarty Pants key, and keep the rest of your OpenAI SDK code."
   - q: "Am I charged if a request fails?"
@@ -65,13 +65,10 @@ Most models are released; a few are in testing. Prices below are the listed pric
 | [smartypants/qwen3.5-4b](/ai-models/qwen3-5-4b/) | chat | 8,192 / 2,048 | $0.10 / $0.25 per M tokens | In testing, opens soon |
 | [smartypants/qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | chat, mixture of experts | 98,304 / 4,096 | $0.10 / $0.925 per M tokens | Released |
 | [smartypants/gpt-oss-20b](/ai-models/gpt-oss-20b/) | chat, mixture of experts | 16,384 / 4,096 | $0.03 / $0.15 per M tokens | Released |
-| [smartypants/whisper-large-v3-turbo](/ai-models/whisper-large-v3-turbo/) | speech to text, up to 30 min or 25 MB per file | n/a | about $0.011 an hour of audio | In testing, opens soon |
-| [smartypants/flux.1-schnell](/ai-models/flux-1-schnell/) | images, up to 4 per request, up to 1536×1024 | n/a | $0.003 a picture | In testing, opens soon |
 | [smartypants/arete-27b](/ai-models/arete-27b/) | chat | 16,384 / 4,096 | $0.20 / $1.20 per M tokens | Released |
 | [smartypants/axion-1.0-35b](/ai-models/axion-1-0-35b/) | chat, mixture of experts | 16,384 / 4,096 | $0.09 / $0.80 per M tokens | Released |
 | [smartypants/muse-glimmer-30b](/ai-models/muse-glimmer-30b/) | chat | 16,384 / 4,096 | $0.325 / $1.35 per M tokens | Released |
 | [smartypants/qwen3-reranker-0.6b](/ai-models/qwen3-reranker-0-6b/) | reranking | n/a | $0.0095 in per M tokens | Released |
-| [smartypants/wan2.2-5b-video](/ai-models/wan2-2-5b-video/) | video, 2 to 5 second clips at 480p | n/a | $0.0125 a clip | Released |
 
 "Released" does not mean a model is online right now. Availability changes hour to hour, because it depends on which Macs are idle. Check `is_ready` on `/v1/models` before you send traffic; when it is false, keep your current provider. See all models on [/ai-models/](/ai-models/) and costs on [/inference/pricing/](/inference/pricing/).
 
@@ -98,10 +95,8 @@ The endpoints that exist today ([llms.txt](https://smartypants.network/llms.txt)
 | `GET /v1/models` | models, prices, context size, `is_ready` | [OpenAI-compatible API](/inference/openai-compatible-api/) |
 | `POST /v1/chat/completions` | chat, with streaming, tools and JSON output | [OpenAI-compatible API](/inference/openai-compatible-api/) |
 | `POST /v1/embeddings` | text embeddings | [Embeddings API](/inference/embeddings-api/) |
-| `POST /v1/audio/transcriptions` | speech to text (model in testing) | [Speech to text API](/inference/speech-to-text-api/) |
 | `/mcp` and `/mcp/account` | MCP servers for AI apps and agents | [OpenAI-compatible API](/inference/openai-compatible-api/#can-you-use-it-from-an-ai-app-through-mcp) |
 
-Image generation with FLUX.1 schnell is in testing; see [/inference/image-generation-api/](/inference/image-generation-api/). Video generation is Planned and not available; see [/inference/video-generation/](/inference/video-generation/).
 
 [[API_ACCESS]]
 

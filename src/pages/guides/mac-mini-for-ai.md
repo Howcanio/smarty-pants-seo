@@ -7,7 +7,7 @@ eyebrow: "Guide"
 audience: "both"
 primaryKeyword: "mac mini for ai"
 keywords: ["mac mini for ai", "mac mini llm", "mac mini m4 pro llm", "mac mini m5 pro ai", "mac mini vs mac studio for ai", "best mac for local llm"]
-summary: "For local AI, the Mac mini's memory decides what it can run. Apple's current Mac mini comes with the M6 chip (16 GB, up to 32 GB) or M5 Pro (24 GB, up to 64 GB). 16 GB fits small 4B to 9B models, 24 GB adds 20B models, 32 GB fits 27B to 35B models at 4-bit, and 48 GB or more fits image models like FLUX.1 schnell. For more than 64 GB you need a Mac Studio."
+summary: "For local AI, the Mac mini's memory decides what it can run. Apple's current Mac mini comes with the M6 chip (16 GB, up to 32 GB) or M5 Pro (24 GB, up to 64 GB). 16 GB fits small 4B to 9B models, 24 GB adds 20B models, 32 GB fits 27B to 35B models at 4-bit, and 48 GB or more leaves room for larger contexts. For more than 64 GB you need a Mac Studio."
 published: "2026-11-09"
 updated: "2026-11-09"
 readingMinutes: 7
@@ -63,10 +63,10 @@ Match the memory to the largest model you want, leaving room for context and mac
 
 | Mac mini memory | Models that fit (Smarty Pants minimum) | Available on |
 |---|---|---|
-| 16 GB | [qwen3.5-4b](/ai-models/qwen3-5-4b/), [qwen3.5-9b](/ai-models/qwen3-5-9b/), [qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/), [whisper-large-v3-turbo](/ai-models/whisper-large-v3-turbo/) | M6, M4 |
+| 16 GB | [qwen3.5-4b](/ai-models/qwen3-5-4b/), [qwen3.5-9b](/ai-models/qwen3-5-9b/), [qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | M6, M4 |
 | 24 GB | All of the above, plus [gpt-oss-20b](/ai-models/gpt-oss-20b/) | M6, M5 Pro, M4, M4 Pro |
 | 32 GB | All of the above, plus [qwen3.8-27b](/ai-models/qwen3-8-27b/), [nanbeige4.3-33b](/ai-models/nanbeige4-3-33b/), [qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | M6, M4 |
-| 48 or 64 GB | All of the above, plus [flux.1-schnell](/ai-models/flux-1-schnell/) image making | M5 Pro, M4 Pro |
+| 48 or 64 GB | All of the above, with room for larger contexts | M5 Pro, M4 Pro |
 
 Note that the M5 Pro and M4 Pro jump from 24 GB straight to 48 GB, so a "Pro" mini with 32 GB is not an option. If you want 27B to 35B chat models on a Pro chip, order 48 GB.
 

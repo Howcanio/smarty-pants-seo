@@ -18,7 +18,7 @@ faqs:
   - q: "What does the Mac app check before paid work?"
     a: "The app checks the exact chip, memory, free disk, power, temperature, system pressure and network, then runs the signed MLX model to measure real speed. It keeps rechecking while the Mac is in the network."
   - q: "Which AI models can a 16 GB Mac run for Smarty Pants?"
-    a: "On 8 November 2026 the catalog listed Qwen3.5 9B, Qwen3.5 4B, Qwen3 Embedding 0.6B and Whisper large-v3 turbo for 16 GB+ Macs. Bigger models need 24, 32 or 48 GB."
+    a: "On 8 November 2026 the catalog listed Qwen3.5 9B, Qwen3.5 4B and Qwen3 Embedding 0.6B for 16 GB+ Macs. Bigger models need 24, 32 or 48 GB."
   - q: "How do I get paid?"
     a: "Earnings are paid out through Stripe. You need to provide accurate payee and tax details, and a payout fee of 3% with a $3.00 minimum applies."
   - q: "Can my company keep its Macs for its own team?"
@@ -72,12 +72,12 @@ It depends on memory. Each model in the catalog names the minimum Mac memory it 
 
 | Mac memory | Models it can be qualified for (8 Nov 2026) |
 |---|---|
-| 16 GB+ | Qwen3.5 9B, Qwen3 Embedding 0.6B; in testing: Qwen3.5 4B, Whisper large-v3 turbo |
+| 16 GB+ | Qwen3.5 9B, Qwen3 Embedding 0.6B; in testing: Qwen3.5 4B |
 | 24 GB+ | Adds gpt-oss-20b (in testing) |
 | 32 GB+ | Adds Qwen3.8 27B, Nanbeige4.3 33B; in testing: Qwen3.6 35B-A3B |
-| 48 GB+ | Adds FLUX.1 schnell image making (in testing) |
+| 48 GB+ | Room for larger contexts and more models at once |
 
-The API names are `smartypants/qwen3.5-9b`, `smartypants/qwen3-embedding-0.6b`, `smartypants/qwen3.5-4b`, `smartypants/whisper-large-v3-turbo`, `smartypants/gpt-oss-20b`, `smartypants/qwen3.8-27b`, `smartypants/nanbeige4.3-33b`, `smartypants/qwen3.6-35b-a3b` and `smartypants/flux.1-schnell`.
+The API names are `smartypants/qwen3.5-9b`, `smartypants/qwen3-embedding-0.6b`, `smartypants/qwen3.5-4b`, `smartypants/gpt-oss-20b`, `smartypants/qwen3.8-27b`, `smartypants/nanbeige4.3-33b`, and `smartypants/qwen3.6-35b-a3b`.
 
 On a Mac with 48 GB or more, the [Node Operator Agreement](https://smartypants.network/legal) says the app may also make pictures from buyers' text requests. Safety checks on the Mac read each request first and look at each picture before it is sent. You never see the requests or pictures, and you can turn picture making off in the app's settings.
 
