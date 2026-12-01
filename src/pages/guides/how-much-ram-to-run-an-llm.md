@@ -109,8 +109,6 @@ The table shows the minimum Mac memory Smarty Pants lists for each model, the es
 | [smartypants/nanbeige4.3-33b](/ai-models/nanbeige4-3-33b/) | 33.1B | 18.6 GB | none found | not measured | 32 GB+ |
 | [smartypants/qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | 36.0B (3B active) | 20.2 GB | 20.40 GB ([mlx-community](https://huggingface.co/mlx-community/Qwen3.6-35B-A3B-4bit)) | 21.52 GB (M3 Max 36 GB MacBook Pro, 8 Sep 2026; 500 to 4,096-token prompts) | 32 GB+ |
 | [smartypants/qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | 0.60B | 0.3 GB | not checked | not measured | 16 GB+ |
-| [smartypants/whisper-large-v3-turbo](/ai-models/whisper-large-v3-turbo/) | not checked | not checked | not checked | not measured | 16 GB+ |
-| [smartypants/flux.1-schnell](/ai-models/flux-1-schnell/) | not checked | not checked | not checked | not measured | 48 GB+ |
 
 Notes on the table:
 

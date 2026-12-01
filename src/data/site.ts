@@ -54,9 +54,6 @@ export const BUYER_LINKS = [
   { href: '/inference/batch-api/', label: 'Batch API (half price)' },
   { href: '/inference/vs-centralized-providers/', label: 'Vs. centralized providers' },
   { href: '/inference/embeddings-api/', label: 'Embeddings API' },
-  { href: '/inference/speech-to-text-api/', label: 'Speech to text API' },
-  { href: '/inference/image-generation-api/', label: 'Image generation API' },
-  { href: '/inference/video-generation/', label: 'Video generation API' },
 ];
 
 export const COMPUTE_LINKS = [

@@ -24,7 +24,7 @@ faqs:
     a: "https://smartypants.network/v1. Authentication is a Bearer API key, which you get by signing in with your email on smartypants.network/api."
   - q: "Is an OpenAI-compatible API the same model as OpenAI's?"
     a: "No. Compatibility is about the request and response format, not the model. Smarty Pants serves pinned, quantized builds of open models such as smartypants/qwen3.5-9b, not OpenAI's models."
-related: ["/inference/openai-compatible-api/", "/inference/", "/inference/embeddings-api/", "/inference/speech-to-text-api/", "/guides/llm-api-pricing-explained/", "/ai-models/"]
+related: ["/inference/openai-compatible-api/", "/inference/", "/inference/embeddings-api/", "/guides/llm-api-pricing-explained/", "/ai-models/"]
 sources:
   - label: "OpenAI API reference: Create chat completion"
     url: "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create"

@@ -66,7 +66,7 @@ Short version: we thought about it a bit. Smarty Pants was built as one service 
 - **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple Silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. More is coming, such as [Mac app builds](/workspaces/mac-builds/). AntSeed sells model access.
 - **Built for agents.** An OpenAI-compatible API, an agent kit and docs written for AI agents at [smartypants.network/docs/agents](https://smartypants.network/docs/agents), and `is_ready` on every model so an agent can check before it sends.
 - **Market-rate prices, with the bundle on top.** Paid models are priced at the median hosted seller of the same model (OpenRouter, checked 23 Nov 2026; [details](/compare/smarty-pants-vs-openrouter/)), and free on your own and your Group's Macs.
-- **Live for buyers today.** Sign up with an email, get $10 of free credit and keep the OpenAI SDK. A Colony serves one model; Smarty Pants lists 12, including text, embeddings, reranking and video.
+- **Live for buyers today.** Sign up with an email, get $10 of free credit and keep the OpenAI SDK. A Colony serves one model; Smarty Pants lists 12, including text, embeddings and reranking.
 - **Groups now, not later.** A team, family or community can pool the Macs it owns, and work can stay on them only ([Groups](/groups/), invite only for now). On AntSeed, running your own Colony is "coming soon".
 - **Pinned builds.** Each model is one build named in `build_id`, so the same request runs on the same weights every time.
 

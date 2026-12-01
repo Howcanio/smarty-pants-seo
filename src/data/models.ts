@@ -4,6 +4,9 @@ import facts from './modelFacts.json';
 /** Models that are in the catalog but not on this site (see docs/allowed-claims.md). */
 const SKIP = new Set(['smartypants/ribt']);
 
+/** Parked until their launch part opens (Launch Conveyor, 1 Dec 2026): speech, voice, pictures and video are not advertised. Their entries stay below. */
+const PARKED_KINDS = new Set(['speech_to_text', 'text_to_speech', 'image_generation', 'video_generation']);
+
 type Fact = {
   developer: string | null; upstreamRepo: string; params: string | null; activeParams: string | null;
   architecture: string | null; nativeContext: string | null; released: string | null; license: string | null;
@@ -122,7 +125,7 @@ const money = (n: number) => {
 };
 
 export const MODELS = catalog.models
-  .filter((m) => !SKIP.has(m.id) && EXTRA[m.id])
+  .filter((m) => !SKIP.has(m.id) && !PARKED_KINDS.has(m.kind) && EXTRA[m.id])
   .map((m) => {
     const x = EXTRA[m.id];
     const f = (facts as Record<string, Fact>)[m.id];
