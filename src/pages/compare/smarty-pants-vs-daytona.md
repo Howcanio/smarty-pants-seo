@@ -15,9 +15,9 @@ faqs:
   - q: "How do Daytona and Smarty Pants prices compare?"
     a: "For 2 vCPU and 2 GB, about $0.133 an hour at Daytona's listed rates (checked 5 Oct 2026 by Fly.io) against $0.0666 for a Smarty Pants workspace, which is also free on your own Macs."
   - q: "Which has more free credit?"
-    a: "Daytona lists $200 of starter credit. Smarty Pants gives new accounts $10 for 90 days, and anything on your own or your Group's Macs is free."
+    a: "Daytona lists $200 of starter credit. Anything on your own or your Group's Macs is free."
   - q: "Can a Smarty Pants workspace run for days like a persistent sandbox?"
-    a: "Not one workspace: each lasts up to 2 hours. Saves let you reopen the same disk later, and failover moves a run to another Mac. Always-on agents are planned."
+    a: "Not one workspace: each lasts up to 2 hours. Saves let you reopen the same disk later, and failover moves a run to another Mac."
 related: ["/compare/", "/compare/smarty-pants-vs-e2b/", "/compare/smarty-pants-vs-modal/", "/workspaces/", "/pricing/"]
 sources:
   - label: "Fly.io: AI sandbox pricing compared (Daytona rates, checked 5 Oct 2026)"
@@ -38,7 +38,7 @@ Daytona and Smarty Pants both run sandboxes that AI agents control through an AP
 | Per GB-hour | $0.0081 | $0.0162 |
 | 2 vCPU + 2 GB, per hour | $0.0666 | about $0.133 |
 | Storage | Part of the workspace; saves kept by name | $0.000108 per GB-hour beyond 5 GB |
-| Free credit | $10 for 90 days; free on your own Macs | $200 starter credit |
+| Free credit | Free on your own Macs | $200 starter credit |
 
 Daytona rates as compared by [Fly.io](https://fly.io/learn/ai-sandbox-pricing/) (checked 5 Oct 2026); check [daytona.io/pricing](https://www.daytona.io/pricing) for today's.
 
@@ -46,7 +46,6 @@ Daytona rates as compared by [Fly.io](https://fly.io/learn/ai-sandbox-pricing/) 
 
 - **Dedicated capacity** and sandboxes that can stay up for a long time.
 - **x86 Linux**, custom images and internet access.
-- **More starter credit** for trying it out.
 
 ## What does Smarty Pants do better?
 

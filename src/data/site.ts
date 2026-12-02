@@ -63,8 +63,6 @@ export const COMPUTE_LINKS = [
   { href: '/workspaces/model-calls/', label: 'Model calls from workspaces' },
   { href: '/workspaces/fleets/', label: 'Fleets' },
   { href: '/cpu/', label: 'Short code jobs' },
-  { href: '/workspaces/mac-builds/', label: 'Mac app builds (coming)' },
-  { href: '/workspaces/always-on-agents/', label: 'Always-on agents (planned)' },
   { href: '/groups/', label: 'Groups: your team\'s own Macs' },
 ];
 
@@ -96,7 +94,6 @@ export const COMPARE_LINKS = [
   { href: '/compare/smarty-pants-vs-e2b/', label: 'Vs. E2B' },
   { href: '/compare/smarty-pants-vs-daytona/', label: 'Vs. Daytona' },
   { href: '/compare/smarty-pants-vs-modal/', label: 'Vs. Modal' },
-  { href: '/compare/smarty-pants-vs-github-actions-macos-runners/', label: 'Vs. GitHub macOS runners' },
 ];
 
 export const PRODUCT_LINKS = [

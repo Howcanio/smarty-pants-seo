@@ -28,7 +28,7 @@ const body = Astro.props.body ?? copy.body;
       {audience !== 'supplier' && <p class="cta-note"><small>{PRIVACY_TEXT}</small></p>}
     </div>
     <div class="cta-actions">
-      {audience !== 'supplier' && <a class="btn btn-yellow btn-lg" href={SITE.buyerCtaUrl}>{API_ACCESS === 'open' ? 'See models and get a key' : 'See models and join the API list'}</a>}
+      {audience !== 'supplier' && <a class="btn btn-yellow btn-lg" href={SITE.buyerCtaUrl}>{API_ACCESS === 'open' ? 'See models and get a key' : 'See models and the API page'}</a>}
       {audience !== 'buyer' && <a class={`btn ${audience === 'supplier' ? 'btn-yellow' : 'btn-secondary'} btn-lg`} href={SITE.ownerCtaUrl}>Check my Mac</a>}
     </div>
   </div>

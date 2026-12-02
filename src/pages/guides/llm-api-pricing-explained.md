@@ -26,7 +26,7 @@ faqs:
     a: "No. On 9 Nov 2026, published input prices for Qwen3.5 9B ranged from $0.059 to $0.17 per million tokens across providers, and builds, context limits and capacity differ too."
   - q: "Where can I see current Smarty Pants prices?"
     a: "On https://smartypants.network/v1/models, which lists the per-token price for every model, and on the pricing page at /inference/pricing/."
-related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/ai-models/qwen3-5-9b/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
+related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
 sources:
   - label: "OpenAI Help Center: What are tokens and how to count them?"
     url: "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"

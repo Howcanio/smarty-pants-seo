@@ -1,6 +1,7 @@
 import catalog from './catalog.json';
 import facts from './modelFacts.json';
 
+/** Only models a Mac holds right now (is_ready in /v1/models, copied into catalog.json by `npm run refresh-catalog`) are listed or get a page; the rest stay in the catalog but are not advertised until a Mac serves them. */
 /** Models that are in the catalog but not on this site (see docs/allowed-claims.md). */
 const SKIP = new Set(['smartypants/ribt']);
 
@@ -125,7 +126,7 @@ const money = (n: number) => {
 };
 
 export const MODELS = catalog.models
-  .filter((m) => !SKIP.has(m.id) && !PARKED_KINDS.has(m.kind) && EXTRA[m.id])
+  .filter((m) => !SKIP.has(m.id) && !PARKED_KINDS.has(m.kind) && m.ready === true && EXTRA[m.id])
   .map((m) => {
     const x = EXTRA[m.id];
     const f = (facts as Record<string, Fact>)[m.id];

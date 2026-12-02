@@ -50,27 +50,21 @@ It is an OpenAI-compatible API for pinned, quantized builds of upstream open-wei
 
 Each model is served as one specific build, for example a 4-bit MLX build. [`/v1/models`](https://smartypants.network/v1/models) names it in `build_id` and `quantization`, so you know exactly what answered your request. You pay per token at the price listed for each model, and you are not charged for a request Smarty Pants can't serve.
 
-Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Group sign-up is invite only for now ("Opening soon").
+Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Groups are invite only for now.
 
 ## Which models can you call?
 
-Most models are released; a few are in testing. Prices below are the listed price on 19 Nov 2026, and every model and product is on the [price page](/pricing/); [`/v1/models`](https://smartypants.network/v1/models) always has the current price.
+These are the models a Mac is serving right now. Prices below are the listed price on 2 Dec 2026, and every model and product is on the [price page](/pricing/); [`/v1/models`](https://smartypants.network/v1/models) always has the current price.
 
-| Model (API name) | What it does | Context / max output | Listed price (19 Nov 2026) | Status |
+| Model (API name) | What it does | Context / max output | Listed price (2 Dec 2026) | Status |
 |---|---|---|---|---|
-| [smartypants/qwen3.5-9b](/ai-models/qwen3-5-9b/) | chat | 16,384 / 4,096 | $0.10 in / $0.15 out per M tokens | Released |
 | [smartypants/qwen3.8-27b](/ai-models/qwen3-8-27b/) | chat | 16,384 / 4,096 | $0.21 / $2.10 per M tokens | Released |
-| [smartypants/nanbeige4.3-33b](/ai-models/nanbeige4-3-33b/) | chat | 16,384 / 4,096 | $0.30 / $2.00 per M tokens | Released |
 | [smartypants/qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | embeddings, 1,024 dims or fewer | 8,192 | $0.01 in per M tokens | Released |
-| [smartypants/qwen3.5-4b](/ai-models/qwen3-5-4b/) | chat | 8,192 / 2,048 | $0.10 / $0.25 per M tokens | In testing, opens soon |
 | [smartypants/qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | chat, mixture of experts | 98,304 / 4,096 | $0.10 / $0.925 per M tokens | Released |
 | [smartypants/gpt-oss-20b](/ai-models/gpt-oss-20b/) | chat, mixture of experts | 16,384 / 4,096 | $0.03 / $0.15 per M tokens | Released |
-| [smartypants/arete-27b](/ai-models/arete-27b/) | chat | 16,384 / 4,096 | $0.20 / $1.20 per M tokens | Released |
-| [smartypants/axion-1.0-35b](/ai-models/axion-1-0-35b/) | chat, mixture of experts | 16,384 / 4,096 | $0.09 / $0.80 per M tokens | Released |
-| [smartypants/muse-glimmer-30b](/ai-models/muse-glimmer-30b/) | chat | 16,384 / 4,096 | $0.325 / $1.35 per M tokens | Released |
 | [smartypants/qwen3-reranker-0.6b](/ai-models/qwen3-reranker-0-6b/) | reranking | n/a | $0.0095 in per M tokens | Released |
 
-"Released" does not mean a model is online right now. Availability changes hour to hour, because it depends on which Macs are idle. Check `is_ready` on `/v1/models` before you send traffic; when it is false, keep your current provider. See all models on [/ai-models/](/ai-models/) and costs on [/inference/pricing/](/inference/pricing/).
+Availability changes hour to hour, because it depends on which Macs are idle. Check `is_ready` on `/v1/models` before you send traffic; when it is false, keep your current provider. See all models on [/ai-models/](/ai-models/) and costs on [/inference/pricing/](/inference/pricing/).
 
 ## How do you call it?
 

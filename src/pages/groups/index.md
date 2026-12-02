@@ -23,7 +23,7 @@ faqs:
     a: "The Group's owner shares an invite link. A new member can join and add their Mac in one step. One email belongs to one Group; use a work email for a work Group."
   - q: "Can I open a Group today?"
     a: "Groups are invite only while Smarty Pants opens in stages. Leave your email on smartypants.network/for-teams and we'll invite you."
-related: ["/workspaces/", "/inference/", "/workspaces/mac-builds/", "/earn/", "/pricing/", "/compare/"]
+related: ["/workspaces/", "/inference/", "/earn/", "/pricing/", "/compare/"]
 sources:
   - label: "Smarty Pants: For teams"
     url: "https://smartypants.network/for-teams"
@@ -42,19 +42,9 @@ Everything Smarty Pants offers, free, as long as the work runs on the Group's ow
 | [AI models](/inference/) through the OpenAI-compatible API | Free for members |
 | [Workspaces, code runs and fleets](/workspaces/) (`where: {group: ID}`) | Free for members |
 | [Batches](/inference/batch-api/) | Free for the parts the Group's Macs answer |
-| [Mac app builds](/workspaces/mac-builds/) | Coming soon, free |
 | Scheduled code runs and background jobs | Free for members |
 | Task board for agents | Group boards with text locked by the Group's passphrase, so the site never reads it |
 
-
-## What is coming soon for Groups?
-
-Two things, both coming soon and not available today:
-
-- **Factories.** Ready-made agent jobs a Group turns on, such as weekly project updates, newsletter checks or sorting feedback, built from the Group's board, its agents and a schedule. Your Group's Macs, idle at night anyway, take the night shift.
-- **A company brain.** One place where a Group's agents search the Group's own context, private by default, so nobody has to explain last week's decision to an agent twice.
-
-We'll mark each one live here once it is.
 
 ## How do Group-only and Group-first differ?
 

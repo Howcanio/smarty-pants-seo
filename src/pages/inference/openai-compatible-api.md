@@ -22,7 +22,7 @@ faqs:
     a: "No Mac can take the request right now, or the model is not ready. Wait the Retry-After seconds and try again, or send the request to your fallback provider. You are not charged for a request Smarty Pants can't serve."
   - q: "Is there an MCP server?"
     a: "Yes. https://smartypants.network/mcp needs no sign-in and lists models, finds models, estimates cost and takes model requests. https://smartypants.network/mcp/account adds run_prompt, get_balance and add_credit after an OAuth sign-in."
-related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/qwen3-8-27b/", "/ai-models/qwen3-5-9b/"]
+related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/qwen3-8-27b/"]
 sources:
   - label: "Smarty Pants: llms.txt"
     url: "https://smartypants.network/llms.txt"

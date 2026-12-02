@@ -1,11 +1,11 @@
 // Who can get an API key, and how Mac owners join. One switch for the whole site:
 // [[API_ACCESS]] and [[MAC_ACCESS]] in any page body or frontmatter become these sentences.
-// Open sign-up is live and in the terms (Nat, 10 Nov 2026). Set API_ACCESS=invite if OPEN_SIGNUP_ENABLED is turned off.
-export const API_ACCESS = process.env.API_ACCESS === 'invite' ? 'invite' : 'open';
+// Launch part A (1 Dec 2026): keys are by invite only. Set API_ACCESS=open at build time only when open sign-up opens (part B).
+export const API_ACCESS = process.env.API_ACCESS === 'open' ? 'open' : 'invite';
 
 export const API_ACCESS_TEXT = {
-  invite: 'API keys are invite only for now: join the API list at smartypants.network/api and Smarty Pants emails you when access opens.',
-  open: 'Anyone can sign up with an email at smartypants.network/api and create a key; new accounts get $10 of free credit, usable for 90 days.',
+  invite: 'API keys are invite only for now. If you have been invited, create your key at smartypants.network/api.',
+  open: 'Anyone can sign up with an email at smartypants.network/api and create a key.',
 };
 
 export const MAC_ACCESS_TEXT =

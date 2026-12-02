@@ -82,7 +82,7 @@ Several networks work this way, each in its own manner:
 
 | Network | Whose Macs | How you use it | Status |
 |---|---|---|---|
-| Smarty Pants | Independently owned Macs, plus your own or your Group's Macs | OpenAI-compatible API at `smartypants.network/v1`, exact pinned builds | Live; API sign-up is open, Mac owners join by invitation for now |
+| Smarty Pants | Independently owned Macs, plus your own or your Group's Macs | OpenAI-compatible API at `smartypants.network/v1`, exact pinned builds | Live; API keys and Mac owners join by invitation for now |
 | [Darkbloom](https://darkbloom.dev/) (Eigen Labs) | Personally owned Apple Silicon Macs; its terms bar renting cloud Macs to resell | Listed as a paid inference provider on OpenRouter, per [The Register](https://www.theregister.com/ai-and-ml/2026/08/24/conjure-cash-with-old-macs-by-linking-them-to-ai-inference-borg/5292002) (24 Aug 2026) | Live |
 | [AntSeed Colony](https://antseed.com/colony/) | Macs pooled to serve one open model, inside AntSeed's peer-to-peer network | Pays in USDC on Base | Early access on 20 Nov 2026 |
 | [exo](https://exolabs.net/faq/) | Your own Macs on one local network | Splits one large model across them so their memory adds up | Open-source software, not a public network |

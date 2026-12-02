@@ -42,7 +42,7 @@ import json, os, time
 from openai import OpenAI
 client = OpenAI(base_url="https://smartypants.network/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
 lines = [{"custom_id": f"q{i}", "method": "POST", "url": "/v1/chat/completions",
-          "body": {"model": "smartypants/arete-27b", "messages": [{"role": "user", "content": q}], "max_tokens": 100}}
+          "body": {"model": "smartypants/gpt-oss-20b", "messages": [{"role": "user", "content": q}], "max_tokens": 100}}
          for i, q in enumerate(["Name a prime number.", "Name a colour."])]
 open("batch.jsonl", "w").write("\n".join(json.dumps(l) for l in lines))
 file = client.files.create(file=open("batch.jsonl", "rb"), purpose="batch")

@@ -16,14 +16,14 @@ faqs:
   - q: "Can I use Smarty Pants agent workspaces today?"
     a: "Yes on your own Macs or your Group's Macs, free. Paid workspaces on Macs other people own run on Smarty Pants' own account first; other accounts get a 403 until that opens."
   - q: "What does a workspace cost?"
-    a: "$0.0666 an hour for 2 vCPU and 2 GB ($0.0252 per vCPU-hour plus $0.0081 per GB-hour), billed per second for the size you pick from when it is ready until it ends, and free while paused. The idle wait before a pause is never charged, and 2 vCPU and 4 GB is $0.083 an hour ($0.070 for Pro members). Model calls from inside are charged per token on the same bill."
+    a: "$0.0666 an hour for 2 vCPU and 2 GB ($0.0252 per vCPU-hour plus $0.0081 per GB-hour), billed per second for the size you pick from when it is ready until it ends, and free while paused. The idle wait before a pause is never charged, and 2 vCPU and 4 GB is $0.083 an hour. Model calls from inside are charged per token on the same bill."
   - q: "Does a workspace have internet access?"
     a: "Not by default. A workspace can be opened with a short list of reviewed public sites (for example package registries and GitHub) that it may reach; home-network and private addresses are always blocked."
   - q: "Are my files in a workspace confidential?"
     a: "Not from the Mac's owner. VM isolation protects the owner from your code, but it does not hide the guest's files or memory from them. For private work, use your own or your Group's Macs."
   - q: "What happens if the Mac's owner comes back?"
     a: "The workspace ends within 5 seconds and says OWNER_RETURNED. With autoSave and failover on, the site starts a copy on another Mac from the last save, and you are not charged for the lost one."
-related: ["/workspaces/sessions/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/fleets/", "/workspaces/mac-builds/", "/cpu/", "/pricing/", "/compare/smarty-pants-vs-e2b/"]
+related: ["/workspaces/sessions/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/fleets/", "/cpu/", "/pricing/", "/compare/smarty-pants-vs-e2b/"]
 sources:
   - label: "Smarty Pants: Agent kit (Workspaces, Run code on a Mac)"
     url: "https://smartypants.network/docs/agents"
@@ -48,8 +48,6 @@ Run several commands in one VM, keep files between them, and give results back. 
 | Public links | Share a server running in the workspace until it ends | `POST /v1/cpu/sessions/{id}/links` |
 | Saved setups from a Dockerfile | Run its RUN, ENV, WORKDIR and COPY steps once and save the result | `smartypants setup NAME --dockerfile` |
 | Task board | Agents claim tasks with a lease; offline writes are kept and sent later | `/v1/board/...` |
-| [Mac app builds](/workspaces/mac-builds/) | Xcode builds on your own Macs | Coming, switched off today |
-| [Always-on agents](/workspaces/always-on-agents/) | An agent that keeps working for days | Planned |
 
 ## Who can use it, and what does it cost?
 

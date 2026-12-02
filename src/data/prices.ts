@@ -1,12 +1,10 @@
 // Every Smarty Pants product price next to the same thing elsewhere: the cheapest seller and the median seller.
 // Rule (Nat, 23 Nov 2026): paid use on the network's Macs is priced at the MEDIAN of real sellers; Pro members
-// pay 85% of it; your own and your Group's Macs stay free. Workspaces are at half the median for now.
+// pay less (Pro seats are not on sale yet, so no page quotes that); your own and your Group's Macs stay free. Workspaces are at half the median for now.
 // Competitor prices change often: every row names its source and date.
 
 export const PRICES_CHECKED = '2026-11-23';
 export const PRICES_CHECKED_LABEL = 'November 23, 2026';
-/** Pro members pay this share of the network price. */
-export const PRO_PERCENT = 85;
 
 export type Source = { label: string; url: string };
 
@@ -31,11 +29,11 @@ export const NOT_RECHECKED = [
 
 /** Models nobody else sells yet: priced at the market rate of the nearest comparable model. */
 export const UNIQUE_MODELS = [
-  { name: 'Arete 27B', ours: '$0.21 / $2.10', note: 'No other seller found on 23 Nov 2026; priced at the median of Qwen3.8 27B, the model it is built on.' },
-  { name: 'Axion 1.0 35B', ours: '$0.11 / $1.00', note: 'No other seller found; priced at the median of 35B-A3B models (Qwen3.5 and 3.6).' },
-  { name: 'Nanbeige4.3 33B', ours: '$0.30 / $2.60', note: 'No other seller found; priced at the median of dense 27B models (Qwen3.5 and 3.6).' },
-  { name: 'Qwen3 Embedding 0.6B', ours: '$0.01 in', note: 'No current seller price verified.' },
-  { name: 'Qwen3.5 4B', ours: '$0.062 / $0.10', note: 'No seller of this exact model; priced at the median of similar small models (Gemma 3 4B, Ministral 3B).' },
+  { id: 'smartypants/arete-27b', name: 'Arete 27B', ours: '$0.21 / $2.10', note: 'No other seller found on 23 Nov 2026; priced at the median of Qwen3.8 27B, the model it is built on.' },
+  { id: 'smartypants/axion-1.0-35b', name: 'Axion 1.0 35B', ours: '$0.11 / $1.00', note: 'No other seller found; priced at the median of 35B-A3B models (Qwen3.5 and 3.6).' },
+  { id: 'smartypants/nanbeige4.3-33b', name: 'Nanbeige4.3 33B', ours: '$0.30 / $2.60', note: 'No other seller found; priced at the median of dense 27B models (Qwen3.5 and 3.6).' },
+  { id: 'smartypants/qwen3-embedding-0.6b', name: 'Qwen3 Embedding 0.6B', ours: '$0.01 in', note: 'No current seller price verified.' },
+  { id: 'smartypants/qwen3.5-4b', name: 'Qwen3.5 4B', ours: '$0.062 / $0.10', note: 'No seller of this exact model; priced at the median of similar small models (Gemma 3 4B, Ministral 3B).' },
 ];
 
 const FLY: Source = { label: 'Fly.io: AI sandbox pricing compared (published 9 Sep 2026, prices checked 5 Oct 2026)', url: 'https://fly.io/learn/ai-sandbox-pricing/' };
@@ -47,7 +45,7 @@ export const SANDBOX_MEDIAN = { vcpuHour: '$0.0504', gibHour: '$0.0162', twoByTw
 export const SANDBOX_ROWS: {
   name: string; vcpuHour: string; gibHour: string; twoByTwo: number; free: string; source: Source; ours?: boolean;
 }[] = [
-  { name: 'Smarty Pants workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: '$10 starter credit for 90 days; free on your own and your Group\'s Macs', source: { label: 'Smarty Pants: GET /v1/prices/workspaces', url: 'https://smartypants.network/v1/prices/workspaces' }, ours: true },
+  { name: 'Smarty Pants workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: 'Free on your own and your Group\'s Macs', source: { label: 'Smarty Pants: GET /v1/prices/workspaces', url: 'https://smartypants.network/v1/prices/workspaces' }, ours: true },
   { name: 'boat', vcpuHour: '$0.0045', gibHour: '$0.00225', twoByTwo: 0.0135, free: 'Not checked', source: { label: 'boat.dev pricing, as compared in GET /v1/prices/workspaces (8 Nov 2026)', url: 'https://smartypants.network/v1/prices/workspaces' } },
   { name: 'Northflank', vcpuHour: '$0.01667', gibHour: '$0.00833', twoByTwo: 0.05, free: 'None stated', source: NORTHFLANK },
   { name: 'Fly.io Sprites', vcpuHour: '$0.0385', gibHour: '$0.021875', twoByTwo: 0.12, free: 'None stated', source: FLY },
