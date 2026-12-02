@@ -49,7 +49,7 @@ A Mac that is off, asleep, unplugged or paused part of the day earns less. Full 
 
 ## What is the payout fee?
 
-Payouts go through Stripe, and the fee is 3% with a $3.00 minimum. On a $30.00 withdrawal, 3% is $0.90, which is below the minimum, so the fee is $3.00 and you keep $27.00.
+Payouts are not automatic yet: invited owners get written terms before live payouts start. When a withdrawal is made, it goes through Stripe, and the fee is 3% with a $3.00 minimum. On a $30.00 withdrawal, 3% is $0.90, which is below the minimum, so the fee is $3.00 and you keep $27.00.
 
 The Tax and Payout Policy on the [legal center](https://smartypants.network/legal) adds that earnings are platform credits, not bank deposits or guaranteed cash. A balance can be paid only after the published threshold, payee checks, reconciliation and any holds. US payees may be asked for Form W-9 and a valid taxpayer ID.
 

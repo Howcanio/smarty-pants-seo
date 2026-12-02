@@ -58,7 +58,6 @@ These are the models a Mac is serving right now. Prices below are the listed pri
 
 | Model (API name) | What it does | Context / max output | Listed price (2 Dec 2026) | Status |
 |---|---|---|---|---|
-| [smartypants/qwen3.8-27b](/ai-models/qwen3-8-27b/) | chat | 16,384 / 4,096 | $0.21 / $2.10 per M tokens | Released |
 | [smartypants/qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | embeddings, 1,024 dims or fewer | 8,192 | $0.01 in per M tokens | Released |
 | [smartypants/qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | chat, mixture of experts | 98,304 / 4,096 | $0.10 / $0.925 per M tokens | Released |
 | [smartypants/gpt-oss-20b](/ai-models/gpt-oss-20b/) | chat, mixture of experts | 16,384 / 4,096 | $0.03 / $0.15 per M tokens | Released |

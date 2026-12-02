@@ -22,7 +22,7 @@ faqs:
     a: "No Mac can take the request right now, or the model is not ready. Wait the Retry-After seconds and try again, or send the request to your fallback provider. You are not charged for a request Smarty Pants can't serve."
   - q: "Is there an MCP server?"
     a: "Yes. https://smartypants.network/mcp needs no sign-in and lists models, finds models, estimates cost and takes model requests. https://smartypants.network/mcp/account adds run_prompt, get_balance and add_credit after an OAuth sign-in."
-related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/qwen3-8-27b/"]
+related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/gpt-oss-20b/"]
 sources:
   - label: "Smarty Pants: llms.txt"
     url: "https://smartypants.network/llms.txt"
@@ -55,7 +55,7 @@ client = OpenAI(
     api_key=os.environ["SMARTYPANTS_API_KEY"],
 )
 reply = client.chat.completions.create(
-    model="smartypants/qwen3.8-27b",
+    model="smartypants/gpt-oss-20b",
     messages=[{"role": "user", "content": "Summarize this ticket in one sentence: ..."}],
     max_tokens=200,
 )
@@ -72,7 +72,7 @@ const client = new OpenAI({
   apiKey: process.env.SMARTYPANTS_API_KEY,
 });
 const reply = await client.chat.completions.create({
-  model: "smartypants/qwen3.8-27b",
+  model: "smartypants/gpt-oss-20b",
   messages: [{ role: "user", content: "Summarize this ticket in one sentence: ..." }],
   max_tokens: 200,
 });
@@ -85,7 +85,7 @@ console.log(reply.choices[0].message.content);
 curl https://smartypants.network/v1/chat/completions \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model": "smartypants/qwen3.8-27b", "messages": [{"role": "user", "content": "Hello"}], "max_tokens": 200}'
+  -d '{"model": "smartypants/gpt-oss-20b", "messages": [{"role": "user", "content": "Hello"}], "max_tokens": 200}'
 ```
 
 Prefer no packages? The [agent docs](https://smartypants.network/docs/agents) have one-file Python and JavaScript starter kits that use only the standard library.
@@ -136,7 +136,7 @@ tools = [{
     },
 }]
 reply = client.chat.completions.create(
-    model="smartypants/qwen3.8-27b",
+    model="smartypants/gpt-oss-20b",
     messages=[{"role": "user", "content": "Where is order 1042?"}],
     tools=tools,
     extra_body={"reasoning": {"enabled": False}},
