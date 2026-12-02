@@ -38,7 +38,7 @@ E2B and Smarty Pants both give an AI agent a sealed computer to run code in. E2B
 | Per GB-hour | $0.0081 | $0.0162 |
 | 2 vCPU + 2 GB, per hour | $0.0666 | about $0.133 |
 | Billing | Per second, from ready to end | Per second |
-| Free credit | $10 for 90 days, and free on your own Macs | $100 one time (Hobby) |
+| Free credit | Free on your own Macs | $100 one time (Hobby) |
 
 E2B rates from [e2b.dev/pricing](https://e2b.dev/pricing) on 19 Nov 2026 ($0.000014 per vCPU-second and $0.0000045 per GiB-second, billed per second). Smarty Pants from [/v1/prices/workspaces](https://smartypants.network/v1/prices/workspaces).
 

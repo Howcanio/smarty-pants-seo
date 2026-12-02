@@ -114,7 +114,6 @@ Use sessions on other people's Macs for public code, test data and throwaway wor
 | [Model calls from a workspace](/workspaces/model-calls/) | Available |
 | [Fleets of identical workspaces](/workspaces/fleets/) | Available |
 | Command-line tool and Python and JavaScript kits | Available (`npm install -g smartypants-network`) |
-| [Always-on agents](/workspaces/always-on-agents/) | Planned |
 
 ## Where next?
 

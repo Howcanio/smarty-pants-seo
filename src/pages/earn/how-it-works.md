@@ -51,7 +51,7 @@ There are seven, from a browser check to a Stripe payout. Steps 1 and 2 work tod
 4. **Connect the Mac.** Choose **Connect this Mac**, sign in with your email, accept the terms, then turn on earning.
 5. **Let the app verify the Mac.** It checks the exact chip, memory, free disk, power, temperature, system pressure and network, then runs the signed MLX model to measure real speed.
 6. **Serve while idle.** Once the Mac is checked and ready, it can answer AI requests from the network. Safety checks keep running, and you can pause at any time.
-7. **Get paid through Stripe.** Eligible earnings are paid out through Stripe, with a payout fee of 3% and a $3.00 minimum.
+7. **Get paid through Stripe.** Payouts are not automatic yet, and invited owners get written terms before live payouts start. Eligible withdrawals go through Stripe, with a payout fee of 3% and a $3.00 minimum.
 
 ## Why doesn't the browser check count?
 
@@ -77,7 +77,7 @@ It depends on memory. Each model in the catalog names the minimum Mac memory it 
 | 32 GB+ | Adds Qwen3.8 27B, Nanbeige4.3 33B; in testing: Qwen3.6 35B-A3B |
 | 48 GB+ | Room for larger contexts and more models at once |
 
-The API names are `smartypants/qwen3.5-9b`, `smartypants/qwen3-embedding-0.6b`, `smartypants/qwen3.5-4b`, `smartypants/gpt-oss-20b`, `smartypants/qwen3.8-27b`, `smartypants/nanbeige4.3-33b`, and `smartypants/qwen3.6-35b-a3b`.
+The API names are `smartypants/gpt-oss-20b`, `smartypants/qwen3.6-35b-a3b` and `smartypants/qwen3-embedding-0.6b`, plus the reranker, as they are ready.
 
 On a Mac with 48 GB or more, the [Node Operator Agreement](https://smartypants.network/legal) says the app may also make pictures from buyers' text requests. Safety checks on the Mac read each request first and look at each picture before it is sent. You never see the requests or pictures, and you can turn picture making off in the app's settings.
 

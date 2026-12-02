@@ -7,7 +7,7 @@ eyebrow: "Compare"
 audience: "both"
 primaryKeyword: "antseed alternative"
 keywords: ["antseed alternative", "best mac ai network for owners", "smarty pants vs antseed", "antseed colony", "antseed colony alternative", "earn with mac ai network", "peer-to-peer ai inference"]
-summary: "Smarty Pants is the more complete choice for most teams and Mac owners. It is live today with open API sign-up and $10 of free credit, lists 12 open models, and adds sealed Linux workspaces for agents. AI on Macs you or your Group own is free, which matters most for teams already spending heavily on models and VMs. Mac owners are paid in US dollars through Stripe, and during the intro offer eligible Macs earn for the hours they are ready, not only for work they serve. AntSeed is a peer-to-peer AI network with far more models and anonymous use, settled in USDC on Base; its Mac pool, AntSeed Colony, was in early access with a waitlist on 20 Nov 2026. Smarty Pants also sells on AntSeed as a verified provider."
+summary: "Smarty Pants is the more complete choice for most teams and Mac owners. It is live today for invited accounts, lists its ready open models, and adds sealed Linux workspaces for agents. AI on Macs you or your Group own is free, which matters most for teams already spending heavily on models and VMs. Mac owners are paid in US dollars through Stripe, and during the intro offer eligible Macs earn for the hours they are ready, not only for work they serve. AntSeed is a peer-to-peer AI network with far more models and anonymous use, settled in USDC on Base; its Mac pool, AntSeed Colony, was in early access with a waitlist on 20 Nov 2026. Smarty Pants also sells on AntSeed as a verified provider."
 published: "2026-11-20"
 updated: "2026-11-20"
 readingMinutes: 5
@@ -44,10 +44,10 @@ AntSeed and Smarty Pants both send AI requests to machines that independent peop
 
 | | Smarty Pants | AntSeed | AntSeed Colony |
 |---|---|---|---|
-| Status on 20 Nov 2026 | Live; open API sign-up | Live | Early access, waitlist; app "Not yet" downloadable |
+| Status on 20 Nov 2026 | Live; API keys by invite | Live | Early access, waitlist; app "Not yet" downloadable |
 | What runs your request | Pinned open-model builds on Apple Silicon Macs | Whatever each provider runs: Macs, servers, resold APIs | "One strong open model" per Colony, served by its Macs (not named) |
 | Models | 12 open models listed on /v1/models | The home page shows 700+ | One per Colony |
-| How buyers pay | Card, per token, US dollars; $10 free credit for new accounts | Card or Apple Pay; providers settle in USDC on Base | Same as AntSeed |
+| How buyers pay | Card, per token, US dollars | Card or Apple Pay; providers settle in USDC on Base | Same as AntSeed |
 | Account | Email sign-up | "No account or email required" | Same as AntSeed |
 | How Mac owners are paid | US dollars through Stripe; up to $1/day per eligible Mac during the intro offer | USDC on Base, at prices the provider sets | USDC on Base, split by the Colony's contract; no rates shown |
 | Crypto wallet for owners | Not needed | Needed, plus a little ETH for gas | Needed |
@@ -63,10 +63,10 @@ Short version: we thought about it a bit. Smarty Pants was built as one service 
 
 - **Owners are paid for being available, not only for work served.** Yes, for sitting there ready. During the intro offer, an eligible Mac earns up to $1/day for hours it is on, plugged in, online and ready, even with no job running ([earnings details](/earn/earnings/)). Payouts are in US dollars through Stripe, with no wallet, gas or token to manage. On Colony, a Mac earns from the payment a buyer signs "after each response": finished work only, with no rates shown.
 - **Free AI on Macs you already own.** Model calls, workspaces and batches on your own Macs, or your Group's Macs for its members, cost nothing. That applies to a person, a community or a company, and it is the biggest saving for teams already paying a lot for models and VMs ([pricing](/pricing/)).
-- **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple Silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. More is coming, such as [Mac app builds](/workspaces/mac-builds/). AntSeed sells model access.
+- **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple Silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. AntSeed sells model access.
 - **Built for agents.** An OpenAI-compatible API, an agent kit and docs written for AI agents at [smartypants.network/docs/agents](https://smartypants.network/docs/agents), and `is_ready` on every model so an agent can check before it sends.
 - **Market-rate prices, with the bundle on top.** Paid models are priced at the median hosted seller of the same model (OpenRouter, checked 23 Nov 2026; [details](/compare/smarty-pants-vs-openrouter/)), and free on your own and your Group's Macs.
-- **Live for buyers today.** Sign up with an email, get $10 of free credit and keep the OpenAI SDK. A Colony serves one model; Smarty Pants lists 12, including text, embeddings and reranking.
+- **Live for buyers today.** Keep the OpenAI SDK; keys are by invite for now. A Colony serves one model; Smarty Pants lists several, including text, embeddings and reranking.
 - **Groups now, not later.** A team, family or community can pool the Macs it owns, and work can stay on them only ([Groups](/groups/), invite only for now). On AntSeed, running your own Colony is "coming soon".
 - **Pinned builds.** Each model is one build named in `build_id`, so the same request runs on the same weights every time.
 

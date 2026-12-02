@@ -53,7 +53,7 @@ Sources: [OpenRouter](https://openrouter.ai/models) seller lists and [Smarty Pan
 
 ## What does Smarty Pants do better?
 
-- **The bundle around the price:** free use of your own and your Group's Macs, a free daily small-model allowance, and workspaces and Mac builds on the same account. Pro members pay 85% of the listed price.
+- **The bundle around the price:** free use of your own and your Group's Macs, a free daily small-model allowance, and workspaces on the same account.
 - **Exact builds:** each model is one pinned build, so the same request runs on the same weights every time.
 - **Models first:** some open models, like Arete 27B and Nanbeige4.3 33B, had no other seller when we added them.
 - **Your own Macs:** with a [Group](/groups/), your team's Macs serve your requests for free, and private work can stay on them.
@@ -65,4 +65,4 @@ Requests run on Macs other people own, so keep sensitive data off the general ne
 
 ## How do I try it?
 
-Change the base URL to `https://smartypants.network/v1` and the key; keep the OpenAI SDK. [Get a key](https://smartypants.network/api) (new accounts get $10 of credit for 90 days) or see [all prices](/pricing/).
+Change the base URL to `https://smartypants.network/v1` and the key; keep the OpenAI SDK. [Get a key](https://smartypants.network/api) (invite only for now) or see [all prices](/pricing/).

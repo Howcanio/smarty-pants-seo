@@ -17,7 +17,7 @@ faqs:
   - q: "Does Smarty Pants have GPUs like Modal?"
     a: "No. Smarty Pants workspaces are CPU-only ARM64 Linux VMs. AI models run separately on the Macs' Apple silicon and are sold per token."
   - q: "Which has free credit?"
-    a: "Modal's Starter plan lists $30 a month. Smarty Pants gives new accounts $10 for 90 days, and your own or your Group's Macs are free."
+    a: "Modal's Starter plan lists $30 a month. Your own or your Group's Macs are free."
 related: ["/compare/", "/compare/smarty-pants-vs-e2b/", "/compare/smarty-pants-vs-daytona/", "/workspaces/", "/pricing/"]
 sources:
   - label: "Fly.io: AI sandbox pricing compared (Modal rates, checked 5 Oct 2026)"
@@ -37,7 +37,7 @@ Modal is a serverless cloud for Python, GPUs and sandboxes. Smarty Pants is narr
 | CPU | $0.0252 per vCPU-hour | $0.1419 per physical core-hour (2 vCPU) |
 | Memory | $0.0081 per GB-hour | $0.024 per GB-hour |
 | 2 vCPU + 2 GB, per hour | $0.0666 | about $0.19 |
-| Free credit | $10 for 90 days; free on your own Macs | $30 a month (Starter) |
+| Free credit | Free on your own Macs | $30 a month (Starter) |
 
 Modal rates as compared by [Fly.io](https://fly.io/learn/ai-sandbox-pricing/) (checked 5 Oct 2026); check [modal.com/pricing](https://modal.com/pricing) for today's.
 

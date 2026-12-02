@@ -21,10 +21,10 @@ faqs:
   - q: "Can I use Smarty Pants CPU jobs today?"
     a: "Not yet for most people. Smarty Pants runs CPU jobs and workspaces on its own account first, and other accounts get a 403 error until they open."
   - q: "Do Smarty Pants sandboxes have internet access?"
-    a: "No. CPU jobs and workspace sessions run with no network today. Internet access from a workspace is Planned and not available."
+    a: "No. CPU jobs and workspace sessions run with no network today."
   - q: "Should an agent retry a failed sandbox command automatically?"
     a: "Only when rerunning is safe. A command can have changed files before it failed, so check state first, or use an idempotency key where the API offers one."
-related: ["/cpu/", "/workspaces/", "/workspaces/sessions/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/fleets/", "/workspaces/always-on-agents/"]
+related: ["/cpu/", "/workspaces/", "/workspaces/sessions/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/fleets/"]
 sources:
   - label: "Firecracker: Design document (threat model)"
     url: "https://github.com/firecracker-microvm/firecracker/blob/4a3e9bd76d9fc57a3538c1aeb7e5687de43a0efa/docs/design.md"
@@ -104,19 +104,6 @@ More on the [CPU jobs page](/cpu/).
 - Not charged while it is tested on Smarty Pants' own account.
 
 More on [Agent workspaces](/workspaces/) and [Workspace sessions](/workspaces/sessions/).
-
-## What is Planned for Smarty Pants workspaces?
-
-**These features are Planned and not available.**
-
-| Feature | Status | What it will let you do |
-|---|---|---|
-| [Snapshots and recovery](/workspaces/snapshots-and-recovery/) | Planned | Save a workspace and continue it on another Mac if its Mac goes away |
-| [Model calls from workspaces](/workspaces/model-calls/) | Planned | Call Smarty Pants models from inside a workspace with a key limited to that workspace and a spending budget |
-| [Fleets and browser work](/workspaces/fleets/) | Planned | Run several sessions at once, and use a web browser in a workspace |
-| [Always-on agents](/workspaces/always-on-agents/) | Planned | Keep an agent working for days |
-| Internet access | Planned | Reach the internet from inside a workspace |
-| CLI and SDK | Planned | Tools for paid developer use |
 
 ## Who does sandbox isolation protect?
 

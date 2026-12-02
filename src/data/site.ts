@@ -63,8 +63,6 @@ export const COMPUTE_LINKS = [
   { href: '/workspaces/model-calls/', label: 'Model calls from workspaces' },
   { href: '/workspaces/fleets/', label: 'Fleets' },
   { href: '/cpu/', label: 'Short code jobs' },
-  { href: '/workspaces/mac-builds/', label: 'Mac app builds (coming)' },
-  { href: '/workspaces/always-on-agents/', label: 'Always-on agents (planned)' },
   { href: '/groups/', label: 'Groups: your team\'s own Macs' },
 ];
 
@@ -84,7 +82,6 @@ export const GUIDE_LINKS = [
   { href: '/guides/make-money-with-an-idle-mac/', label: 'Make money with an idle Mac' },
   { href: '/guides/openai-compatible-api-explained/', label: 'OpenAI-compatible APIs explained' },
   { href: '/guides/decentralized-vs-centralized-inference/', label: 'Decentralized vs. centralized inference' },
-  { href: '/guides/apple-harbor-vs-smarty-pants/', label: 'Harbor vs. Smarty Pants' },
   { href: '/guides/llm-api-pricing-explained/', label: 'LLM API pricing explained' },
   { href: '/guides/ai-agent-sandboxes-explained/', label: 'AI agent sandboxes explained' },
 ];
@@ -96,7 +93,6 @@ export const COMPARE_LINKS = [
   { href: '/compare/smarty-pants-vs-e2b/', label: 'Vs. E2B' },
   { href: '/compare/smarty-pants-vs-daytona/', label: 'Vs. Daytona' },
   { href: '/compare/smarty-pants-vs-modal/', label: 'Vs. Modal' },
-  { href: '/compare/smarty-pants-vs-github-actions-macos-runners/', label: 'Vs. GitHub macOS runners' },
 ];
 
 export const PRODUCT_LINKS = [

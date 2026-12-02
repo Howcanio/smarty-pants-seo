@@ -1,19 +1,19 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Smarty Pants compared: OpenRouter, E2B, Modal and more"
-description: "Smarty Pants side by side with OpenRouter, AntSeed, E2B, Modal, Codespaces, GitHub and Cirrus runners, Render and Depot: dated prices and when to pick which."
+description: "Smarty Pants side by side with OpenRouter, AntSeed, E2B, Modal, Codespaces and Render workers: dated prices and when to pick which."
 h1: "How Smarty Pants compares"
 eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "smarty pants alternatives"
-keywords: ["smarty pants vs openrouter", "smarty pants vs antseed", "antseed alternative", "smarty pants vs e2b", "cheap agent sandbox", "cheapest open model api", "e2b alternative", "openrouter alternative", "codespaces alternative", "cirrus runners alternative", "depot alternative"]
+keywords: ["smarty pants vs openrouter", "smarty pants vs antseed", "antseed alternative", "smarty pants vs e2b", "cheap agent sandbox", "cheapest open model api", "e2b alternative", "openrouter alternative", "codespaces alternative"]
 summary: "Smarty Pants runs open AI models and agent workspaces on idle Apple Silicon Macs, priced at the median seller of the same thing and free on Macs you own. Hosted providers offer things it does not: GPUs, x86 machines, longer context, guaranteed capacity and compliance reports. Each page below compares one provider with listed prices, dated, and says when to choose them instead."
 published: "2026-11-19"
 updated: "2026-11-21"
 readingMinutes: 3
 faqs:
   - q: "Is Smarty Pants always the cheapest?"
-    a: "No. We charge the median seller's price we find on the day we check, so the cheapest seller is cheaper per token. The value is in the bundle: free use of the Macs you own, one account for models, workspaces and Mac builds. Prices elsewhere change often and the builds differ, so check both price pages before deciding."
+    a: "No. We charge the median seller's price we find on the day we check, so the cheapest seller is cheaper per token. The value is in the bundle: free use of the Macs you own, one account for models and workspaces. Prices elsewhere change often and the builds differ, so check both price pages before deciding."
   - q: "What does Smarty Pants not do?"
     a: "No GPUs, no x86 machines, no SOC 2 report yet, no guaranteed capacity, and most models have a 16,384-token context. Capacity depends on Macs that are idle and online."
   - q: "What does Smarty Pants do that others don't?"
@@ -30,7 +30,7 @@ Every comparison here uses listed prices on a stated date and links to the sourc
 
 ## Using five of these at once?
 
-Most teams running agents stitch together a model API, a batch service, sandboxes, a dev VM, Mac CI and a worker host. Smarty Pants puts models, embeddings, batches and scheduled jobs behind one key and one balance today, adds workspaces for agents (invite only for now), and has CI and Docker builds coming soon. All of it is free on your Group's Macs. Read [one account instead of five](/compare/one-account-for-ai-agents/).
+Most teams running agents stitch together a model API, a batch service, sandboxes, a dev VM and a worker host. Smarty Pants puts models, embeddings, batches and scheduled jobs behind one key and one balance today, and adds workspaces for agents (invite only for now). All of it is free on your Group's Macs. Read [one account instead of five](/compare/one-account-for-ai-agents/).
 
 ## Which comparison do you need?
 
@@ -42,11 +42,8 @@ Most teams running agents stitch together a model API, a batch service, sandboxe
 | E2B | Sandboxes for AI agents | [Smarty Pants vs. E2B](/compare/smarty-pants-vs-e2b/) |
 | Daytona | Sandboxes for AI agents | [Smarty Pants vs. Daytona](/compare/smarty-pants-vs-daytona/) |
 | Modal | Sandboxes and serverless compute | [Smarty Pants vs. Modal](/compare/smarty-pants-vs-modal/) |
-| GitHub's macOS runners | Mac and iPhone app builds, Mac CI | [Smarty Pants vs. GitHub macOS runners](/compare/smarty-pants-vs-github-actions-macos-runners/) |
-| Cirrus Runners | Hosted Apple Silicon CI runners | [Smarty Pants vs. Cirrus Runners](/compare/smarty-pants-vs-cirrus-runners/) |
 | GitHub Codespaces | Cloud dev machines | [Smarty Pants vs. Codespaces](/compare/smarty-pants-vs-github-codespaces/) |
 | Render workers and cron | Background and scheduled work | [Smarty Pants vs. Render workers](/compare/smarty-pants-vs-render-background-workers/) |
-| Depot or Docker Build Cloud | Remote Docker builds | [Smarty Pants vs. Depot and Docker Build Cloud](/compare/smarty-pants-vs-docker-build-cloud-and-depot/) |
 | Groq or another GPU cloud | Fast hosted inference | [Smarty Pants vs. centralized providers](/inference/vs-centralized-providers/) |
 
 ## What is the short version?

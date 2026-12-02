@@ -26,7 +26,7 @@ faqs:
     a: "No. On 9 Nov 2026, published input prices for Qwen3.5 9B ranged from $0.059 to $0.17 per million tokens across providers, and builds, context limits and capacity differ too."
   - q: "Where can I see current Smarty Pants prices?"
     a: "On https://smartypants.network/v1/models, which lists the per-token price for every model, and on the pricing page at /inference/pricing/."
-related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/ai-models/qwen3-5-9b/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
+related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
 sources:
   - label: "OpenAI Help Center: What are tokens and how to count them?"
     url: "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
@@ -56,13 +56,10 @@ The API tells you the exact count. In OpenAI-format responses, the `usage` objec
 
 **Input price covers the tokens you send; output price covers the tokens the model generates.** Both are usually quoted in dollars per million tokens. Output is usually the higher number.
 
-Smarty Pants listed prices on 19 Nov 2026 (check [/v1/models](https://smartypants.network/v1/models) for current prices):
+Smarty Pants listed prices on 2 Dec 2026 (check [/v1/models](https://smartypants.network/v1/models) for current prices):
 
 | Model | Input, per M tokens | Output, per M tokens | Status |
 |---|---|---|---|
-| `smartypants/qwen3.5-9b` | $0.10 | $0.15 | released |
-| `smartypants/qwen3.8-27b` | $0.21 | $2.10 | released |
-| `smartypants/nanbeige4.3-33b` | $0.30 | $2.00 | released |
 | `smartypants/gpt-oss-20b` | $0.03 | $0.15 | released |
 | `smartypants/qwen3-embedding-0.6b` | $0.01 | none | released |
 
@@ -94,7 +91,6 @@ Cost = (2.0 × input price per M) + (0.5 × output price per M).
 
 | Provider | Build | Context | Input / output per M | Calculation | Total | Price checked |
 |---|---|---|---|---|---|---|
-| Smarty Pants (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 23 Nov 2026, [/v1/models](https://smartypants.network/v1/models) |
 | Together AI (Qwen3.5 9B) | Not checked; may differ | Not checked | $0.17 / $0.25 | 2.0 × 0.17 + 0.5 × 0.25 | $0.465 | 9 Nov 2026, [together.ai/pricing](https://www.together.ai/pricing) |
 | OpenRouter (Qwen3.5-9B, lowest listed route) | Varies by route: bf16, fp8 or fp4 | 262,144 tokens | $0.059 / $0.086 | 2.0 × 0.059 + 0.5 × 0.086 | $0.161 | 9 Nov 2026, [openrouter.ai](https://openrouter.ai/qwen/qwen3.5-9b) |
 

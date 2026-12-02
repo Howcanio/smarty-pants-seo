@@ -63,9 +63,9 @@ Match the memory to the largest model you want, leaving room for context and mac
 
 | Mac mini memory | Models that fit (Smarty Pants minimum) | Available on |
 |---|---|---|
-| 16 GB | [qwen3.5-4b](/ai-models/qwen3-5-4b/), [qwen3.5-9b](/ai-models/qwen3-5-9b/), [qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | M6, M4 |
+| 16 GB | [qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | M6, M4 |
 | 24 GB | All of the above, plus [gpt-oss-20b](/ai-models/gpt-oss-20b/) | M6, M5 Pro, M4, M4 Pro |
-| 32 GB | All of the above, plus [qwen3.8-27b](/ai-models/qwen3-8-27b/), [nanbeige4.3-33b](/ai-models/nanbeige4-3-33b/), [qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | M6, M4 |
+| 32 GB | All of the above, plus [qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | M6, M4 |
 | 48 or 64 GB | All of the above, with room for larger contexts | M5 Pro, M4 Pro |
 
 Note that the M5 Pro and M4 Pro jump from 24 GB straight to 48 GB, so a "Pro" mini with 32 GB is not an option. If you want 27B to 35B chat models on a Pro chip, order 48 GB.

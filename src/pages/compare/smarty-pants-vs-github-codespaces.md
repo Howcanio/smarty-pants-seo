@@ -18,7 +18,7 @@ faqs:
   - q: "Can a person use a Smarty Pants workspace like a Codespace?"
     a: "It is made for agents: they open it, run commands, read and write files, and close it through the API, MCP server or CLI. There is no editor in the browser."
   - q: "How long does a workspace last?"
-    a: "Up to 2 hours today, and saves let a long run continue on another Mac. Always-on workspaces are planned."
+    a: "Up to 2 hours today, and saves let a long run continue on another Mac."
 related: ["/compare/", "/workspaces/", "/compare/one-account-for-ai-agents/", "/compare/smarty-pants-vs-e2b/"]
 sources:
   - label: "GitHub Docs: Codespaces billing (checked 21 Nov 2026)"

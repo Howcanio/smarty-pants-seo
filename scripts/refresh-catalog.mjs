@@ -30,6 +30,8 @@ const fromV1 = (v) => {
     inputPricePerMillionUsd: p.inputPricePerMillionUsd ?? v.pricing?.input ?? prev.inputPricePerMillionUsd ?? null,
     outputPricePerMillionUsd: p.outputPricePerMillionUsd ?? v.pricing?.output ?? prev.outputPricePerMillionUsd ?? null,
     released: p.released ?? (v.status === 'active' ? true : prev.released ?? false),
+    // True only when a Mac holds the model right now (is_ready in /v1/models). The site lists only ready models.
+    ready: v.is_ready === true,
     buildId: v.build_id ?? null,
     upstream: v.upstream_model_id ?? null,
     quantization: v.quantization ?? null,

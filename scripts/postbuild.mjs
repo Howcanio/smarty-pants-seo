@@ -103,11 +103,10 @@ writeFileSync(
 
 const section = (prefix) => indexable.filter((p) => p.path.startsWith(prefix));
 const line = (p) => `- [${p.title.replace(/ \| Smarty Pants$/, '')}](${SITE}${p.path}): ${p.description}`;
-const models = catalog.models.filter((m) => m.id !== 'smartypants/ribt');
+// Only models a Mac holds right now (is_ready) are listed; media and unready models are not advertised until their launch part.
+const models = catalog.models.filter((m) => m.ready === true && ['text', 'embedding', 'rerank'].includes(m.kind));
 const price = (m) =>
-  m.kind === 'speech_to_text' ? 'about $0.011 an hour of audio' : m.kind === 'image_generation' ? '$0.003 a picture'
-  : m.kind === 'video_generation' ? `$${m.outputPricePerMillionUsd / 1e6} a 480p clip`
-  : m.kind === 'embedding' || m.kind === 'rerank' ? `$${m.inputPricePerMillionUsd} per million input tokens`
+  m.kind === 'embedding' || m.kind === 'rerank' ? `$${m.inputPricePerMillionUsd} per million input tokens`
   : `$${m.inputPricePerMillionUsd} per million input tokens, $${m.outputPricePerMillionUsd} per million output tokens`;
 const llms = [
   '# Smarty Pants',
@@ -115,12 +114,11 @@ const llms = [
   '> Smarty Pants (smartypants.network) is a distributed inference network powered by independently owned Macs. It runs pinned, quantized builds (named in /v1/models) of upstream open-weight AI models on idle Apple silicon Macs that owners make available. Developers call them through an OpenAI-compatible API at https://smartypants.network/v1 and pay per token; you are not charged for a request Smarty Pants cannot serve. Mac owners with an Apple silicon Mac with 16 GB or more get paid for the hours their Mac is ready; during the intro offer they earn up to $1/day per eligible Mac (first 50 Macs, US only). ' + API_ACCESS_TEXT[API_ACCESS] + ' ' + MAC_ACCESS_TEXT + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
   '',
   `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://smartypants.network/v1/models)`,
-  ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \(Smarty Pants\)$/, '')}; ${price(m)}; ${m.released ? 'released' : 'in testing, opens soon'}; ${m.description}`),
+  ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \(Smarty Pants\)$/, '')}; ${price(m)}; ready; ${m.description}`),
   '',
-  '## What is open to whom (checked 19 Nov 2026)',
-  '- Model calls, batches (half price), embeddings, reranking and video: anyone with an API key.',
+  '## What is open to whom (checked 2 Dec 2026)',
+  '- Model calls, batches (half price), embeddings and reranking: invited accounts with an API key (keys are invite only for now).',
   '- Code runs, workspaces, saved setups, fleets and the task board: free on Macs you own or your Group\'s Macs; paid use on the general network is on Smarty Pants\' own account first (other accounts get a 403 until it opens).',
-  '- Mac app builds (Xcode) on your own or your Group\'s Macs: coming, switched off today.',
   '- Not offered: GPUs, x86 machines, SOC 2 reports, guaranteed capacity.',
   '',
   '## Prices and comparisons',
