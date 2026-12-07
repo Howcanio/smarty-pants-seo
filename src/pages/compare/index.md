@@ -37,6 +37,7 @@ Most teams running agents stitch together a model API, a batch service, sandboxe
 | If you use | For | Read |
 |---|---|---|
 | OpenRouter | Open models through one API | [Smarty Pants vs. OpenRouter](/compare/smarty-pants-vs-openrouter/) |
+| Darkbloom | Open models on independently owned Macs | [Smarty Pants vs. Darkbloom](/compare/smarty-pants-vs-darkbloom/) |
 | AntSeed or AntSeed Colony | A peer-to-peer AI network, or earning with a Mac | [Smarty Pants vs. AntSeed](/compare/smarty-pants-vs-antseed/) |
 | Together AI | Hosted open models and batches | [Smarty Pants vs. Together AI](/compare/smarty-pants-vs-together-ai/) |
 | E2B | Sandboxes for AI agents | [Smarty Pants vs. E2B](/compare/smarty-pants-vs-e2b/) |
