@@ -1,22 +1,22 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Smarty Pants vs. Cirrus Runners for macOS CI"
-description: "Cirrus Runners rents Apple Silicon GitHub Actions runners for a flat monthly fee. Smarty Pants runners on your own or your Group's Macs are coming soon, and free."
+description: "Cirrus Runners rents Apple Silicon GitHub Actions runners for a flat monthly fee. Smarty Pants runners on your own or your company's Macs are coming soon, and free."
 h1: "Smarty Pants vs. Cirrus Runners"
 eyebrow: "Compare"
 audience: "buyer"
 status: "planned"
 primaryKeyword: "cirrus runners alternative"
 keywords: ["cirrus runners alternative", "macos github actions runner", "free macos ci", "self-hosted mac runner", "apple silicon ci"]
-summary: "Cirrus Runners rents macOS M4 Pro runners for GitHub Actions at a fixed $150 a month per concurrent runner with unlimited minutes (listed 21 Nov 2026). Smarty Pants GitHub Actions runners, coming soon and not on sale today, will run jobs on Macs you or your Group already own, free, in a fresh VM per job. Cirrus is the choice if you don't own spare Macs or need runners today."
+summary: "Cirrus Runners rents macOS M4 Pro runners for GitHub Actions at a fixed $150 a month per concurrent runner with unlimited minutes (listed 21 Nov 2026). Smarty Pants GitHub Actions runners, coming soon and not on sale today, will run jobs on Macs you or your company already own, free, in a fresh VM per job. Cirrus is the choice if you don't own spare Macs or need runners today."
 published: "2026-11-21"
 updated: "2026-11-21"
 readingMinutes: 3
 faqs:
   - q: "Can I use Smarty Pants runners today?"
     a: "Not yet. They are built and switched off while the last safety checks ship. This page will say when they are live."
-  - q: "Why only my own or my Group's Macs?"
-    a: "Apple's macOS license does not allow renting macOS to strangers by the minute, so Smarty Pants runs Mac CI only on Macs you or your Group own."
+  - q: "Why only my own or my company's Macs?"
+    a: "Apple's macOS license does not allow renting macOS to strangers by the minute, so Smarty Pants runs Mac CI only on Macs you or your company own."
   - q: "What happens to my GitHub token and signing keys?"
     a: "The plan is that your GitHub token stays encrypted on Smarty Pants, each runner gets a one-job pass that expires, the VM is thrown away after the job, and signing keys are never sent to a Mac."
 related: ["/compare/", "/compare/smarty-pants-vs-github-actions-macos-runners/", "/compare/one-account-for-ai-agents/", "/groups/"]
@@ -31,7 +31,7 @@ Cirrus Runners and GitHub's own macOS runners solve the same problem: you need m
 
 | | Smarty Pants runners | Cirrus Runners |
 |---|---|---|
-| Where jobs run | Macs you or your Group own | Cirrus's Macs (macOS M4 Pro) |
+| Where jobs run | Macs you or your company own | Cirrus's Macs (macOS M4 Pro) |
 | Price | Free | $150 a month per concurrent runner, unlimited minutes |
 | A fresh VM per job | Yes | See Cirrus's docs |
 | Same account as models and workspaces | Yes | No |
@@ -45,4 +45,4 @@ When you don't own spare Macs, need many jobs at once around the clock, or need 
 
 ## When will Smarty Pants fit better?
 
-When your team, family or community already owns Macs. Put them in a [Group](/groups/) and CI on them will cost nothing, under the same key and balance as your [models and workspaces](/compare/one-account-for-ai-agents/). The Mac's owner comes first: a Mac takes jobs only when its owner allows it.
+When you or your company already own Macs. Put your company's Macs in a [Group](/groups/) and CI on them will cost nothing, under the same key and balance as your [models and workspaces](/compare/one-account-for-ai-agents/). The Mac's owner comes first: a Mac takes jobs only when its owner allows it.
