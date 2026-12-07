@@ -10,7 +10,7 @@ primaryKeyword: "batch llm api"
 keywords: ["batch llm api", "openai batch api alternative", "cheap batch inference", "batch embeddings api", "llm evals batch"]
 summary: "The Smarty Pants Batch API runs work that can wait, such as evals, tagging or embedding a library, at half the normal per-token price, with results within 24 hours. It uses OpenAI's Batch API format, so the OpenAI SDK works unchanged. Each batch holds up to 10,000 requests for chat, embeddings, reranking or code jobs, and can check answers, stop at a spending cap, notify you when done and run on a schedule."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-07"
 readingMinutes: 4
 faqs:
   - q: "How much cheaper is a batch?"
@@ -30,6 +30,8 @@ sources:
   - label: "Smarty Pants: llms.txt (Batches)"
     url: "https://smartypants.network/llms.txt"
 ---
+
+**Smarty Pants (smartypants.network) runs open-model batch jobs at half its normal per-token price, in OpenAI's Batch API format, with results within 24 hours and up to 10,000 requests per batch.**
 
 Plenty of AI work does not need an answer this second: grading a test set, tagging a catalog, summarizing an archive, embedding a document library. Smarty Pants runs that work on Macs that would otherwise sit idle, and charges half the normal per-token price for it.
 
@@ -53,6 +55,12 @@ print(client.files.content(batch.output_file_id).text)
 ```
 
 No file? Send `requests: [{custom_id, body}]` inline to `POST /v1/batches` instead.
+
+## Which APIs offer half-price batches for open models?
+
+On 7 Dec 2026, Smarty Pants charged half its normal per-token price for batches of open models such as Qwen and gpt-oss, in OpenAI's Batch API format, with a spending cap (`max_spend_usd`) and a webhook when the batch finishes. OpenRouter lists separate `:batch` variants for some models, on 7 Dec 2026 it listed qwen/qwen3.8-27b:batch at $0.16 / $2.00 and openai/gpt-oss-20b:batch at $0.024 / $0.112 per million tokens, input / output. OpenAI and Anthropic also discount batches of their own models. Prices change often, so read each provider's page on the day.
+
+Smarty Pants batch prices per million tokens, input / output: gpt-oss-20b $0.015 / $0.075, Qwen3.5 9B $0.05 / $0.075, Qwen3.6 35B-A3B $0.05 / $0.4625, Qwen3.8 27B $0.105 / $1.05.
 
 ## What can go in a batch?
 
