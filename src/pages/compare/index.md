@@ -48,6 +48,12 @@ Most teams running agents stitch together a model API, a batch service, sandboxe
 | GitHub Codespaces | Cloud dev machines | [Smarty Pants vs. Codespaces](/compare/smarty-pants-vs-github-codespaces/) |
 | Render workers and cron | Background and scheduled work | [Smarty Pants vs. Render workers](/compare/smarty-pants-vs-render-background-workers/) |
 | Depot or Docker Build Cloud | Remote Docker builds | [Smarty Pants vs. Depot and Docker Build Cloud](/compare/smarty-pants-vs-docker-build-cloud-and-depot/) |
+| Ollama | Open models on one machine, free | [Smarty Pants vs. Ollama](/compare/smarty-pants-vs-ollama/) |
+| LM Studio | Local models on your own device | [Smarty Pants vs. LM Studio](/compare/smarty-pants-vs-lm-studio/) |
+| Open WebUI | Self-hosted team chat interface | [Smarty Pants vs. Open WebUI](/compare/smarty-pants-vs-open-webui/) |
+| ChatGPT Team or Claude Team | Hosted team assistants | [Smarty Pants vs. ChatGPT Team and Claude Team](/compare/smarty-pants-vs-chatgpt-team-and-claude-team/) |
+| Blacksmith, WarpBuild, Namespace | Hosted macOS CI runners | [Mac CI runners compared](/compare/smarty-pants-vs-mac-ci-runner-services/) |
+| All of the above | Free plans and paid tiers | [Team AI free plans and paid tiers compared](/compare/team-ai-free-plans-and-pro-compared/) |
 | Groq or another GPU cloud | Fast hosted inference | [Smarty Pants vs. centralized providers](/inference/vs-centralized-providers/) |
 
 ## What is the short version?
