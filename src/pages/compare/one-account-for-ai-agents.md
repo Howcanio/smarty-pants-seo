@@ -13,7 +13,7 @@ updated: "2026-11-22"
 readingMinutes: 5
 faqs:
   - q: "What can I use on Smarty Pants today?"
-    a: "Open models through an OpenAI-compatible API (12 listed on /v1/models on 21 Nov 2026), embeddings, reranking, video, batches at half the normal per-token price, saved batches that run on a schedule, an MCP server, a command-line tool and a skills shelf of vetted agent skills. Sign-up is open and new accounts get $10 of free credit. Workspaces and Groups are invite only for now."
+    a: "Open models through an OpenAI-compatible API (12 listed on /v1/models on 21 Nov 2026), embeddings, reranking, batches at half the normal per-token price, saved batches that run on a schedule, an MCP server, a command-line tool and a skills shelf of vetted agent skills. Sign-up is open and new accounts get $10 of free credit. Workspaces and Groups are invite only for now."
   - q: "What is coming soon?"
     a: "GitHub Actions runners on your own or your company's Macs, Linux CI runners, arm64 Docker builds and Mac app builds. None of these are on sale today."
   - q: "Is it really free on my own Macs?"
@@ -66,7 +66,7 @@ Sources: [GitHub runner pricing](https://docs.github.com/en/billing/reference/ac
 
 ## What is live and what is coming soon?
 
-Live today, with open sign-up and $10 of free credit: model calls, embeddings, reranking, video, batches and scheduled batches, scheduled code runs and background jobs on your own or your Group's Macs (free; if a Mac drops out, the job retries on another), the MCP server and the CLI, and a skills shelf of skills we've checked (outside skills are pinned to a commit) that an agent installs with `npx -y smartypants-network skills add <name>` (listed at [/v1/skills](https://smartypants.network/v1/skills)).
+Live today, with open sign-up and $10 of free credit: model calls, embeddings, reranking, batches and scheduled batches, scheduled code runs and background jobs on your own or your Group's Macs (free; if a Mac drops out, the job retries on another), the MCP server and the CLI, and a skills shelf of skills we've checked (outside skills are pinned to a commit) that an agent installs with `npx -y smartypants-network skills add <name>` (listed at [/v1/skills](https://smartypants.network/v1/skills)).
 
 Invite only for now: [workspaces](/workspaces/) and [fleets](/workspaces/fleets/) on the network (free on your own Macs), and [Groups](/groups/).
 

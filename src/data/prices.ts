@@ -12,6 +12,7 @@ export type Source = { label: string; url: string };
 
 const OR = (slug: string): Source => ({ label: `OpenRouter sellers for ${slug}, 23 Nov 2026`, url: `https://openrouter.ai/${slug}` });
 
+/** Speech, pictures and video rows are parked until their launch part opens (1 Dec 2026) and left out of these lists. */
 /** Models that other providers also sell: the cheapest and the median seller (per million tokens unless noted). */
 export const MODEL_ENTRY: {
   id: string; name: string; ours: string; entry: string; entrySeller: string; median: string; sellers: string; share: string; source: Source;
@@ -21,14 +22,11 @@ export const MODEL_ENTRY: {
   { id: 'smartypants/qwen3.6-35b-a3b', name: 'Qwen3.6 35B-A3B', ours: '$0.10 / $0.925', entry: '$0.05 / $0.70', entrySeller: 'Darkbloom', median: '$0.10 / $0.925', sellers: '10', share: '100%', source: OR('qwen/qwen3.6-35b-a3b') },
   { id: 'smartypants/gpt-oss-20b', name: 'gpt-oss-20b', ours: '$0.03 / $0.15', entry: '$0.015 / $0.076', entrySeller: 'Darkbloom', median: '$0.03 / $0.15', sellers: '11', share: '100%', source: OR('openai/gpt-oss-20b') },
   { id: 'smartypants/muse-glimmer-30b', name: 'Muse Glimmer 30B', ours: '$0.325 / $1.35', entry: '$0.30 / $1.20', entrySeller: 'DeepInfra, ModelRun', median: '$0.325 / $1.35', sellers: '4', share: '100%', source: OR('meta/muse-glimmer-30b') },
-  { id: 'smartypants/wan2.2-5b-video', name: 'Wan 2.2 5B video, 480p clip', ours: '$0.0125 a clip', entry: 'about $0.0113 a clip (half of $0.0225 for 720p)', entrySeller: 'DeepInfra', median: '$0.0125 a clip', sellers: '3', share: '100%', source: { label: 'fal FastWan 480p, DeepInfra and Replicate, 23 Nov 2026', url: 'https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-video/fast-wan' } },
 ];
 
 /** Products we have not re-checked against the market since 19 Nov 2026: priced as before. */
 export const NOT_RECHECKED = [
   { id: 'smartypants/qwen3-reranker-0.6b', name: 'Qwen3 Reranker 0.6B', ours: '$0.0095 in', note: 'DeepInfra $0.01 (9 Nov 2026)' },
-  { id: 'smartypants/whisper-large-v3-turbo', name: 'Whisper large-v3 turbo', ours: 'about $0.011 an hour of audio', note: 'DeepInfra $0.012 an hour (19 Nov 2026)' },
-  { id: 'smartypants/flux.1-schnell', name: 'FLUX.1 schnell picture', ours: '$0.003 a picture', note: 'fal about $0.003 to $0.005 (reported, June 2026)' },
 ];
 
 /** Models nobody else sells yet: priced at the market rate of the nearest comparable model. */

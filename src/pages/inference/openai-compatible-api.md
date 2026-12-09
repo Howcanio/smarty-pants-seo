@@ -99,7 +99,6 @@ Four HTTP endpoints and two MCP servers ([llms.txt](https://smartypants.network/
 | `GET /v1/models` | every model with prices, context size and `is_ready` |
 | `POST /v1/chat/completions` | chat in the OpenAI format: streaming, tools and JSON output |
 | `POST /v1/embeddings` | embeddings in the OpenAI format ([Embeddings API](/inference/embeddings-api/)) |
-| `POST /v1/audio/transcriptions` | speech to text, multipart upload ([Speech to text API](/inference/speech-to-text-api/)); model in testing |
 
 Before sending real traffic, read `is_ready` for your model on `/v1/models`. When it is false, keep your current provider.
 
