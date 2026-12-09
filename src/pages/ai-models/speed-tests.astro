@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import Faq from '../../components/Faq.astro';
+import { MODELS, modelHref, CATALOG_CHECKED, BENCH_URL } from '../../data/models';
+
+const checked = new Date(`${CATALOG_CHECKED}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const title = 'Smarty Pants speed tests on Apple silicon Macs';
+const description = `Our own speed tests: tokens a second and time to first token for the models Smarty Pants serves, with the Mac, build and date. Measured by us, not independently verified.`;
+const live = MODELS.filter((m: any) => m.tokensPerSecond).sort((a: any, b: any) => b.tokensPerSecond - a.tokensPerSecond);
+const benched = MODELS.filter((m) => m.bench);
+const faqs = [
+  { q: 'Who ran these speed tests?', a: 'We did. Smarty Pants measured them itself, so they are not independently verified. We plan to add independent and verified results later and will label them separately.' },
+  { q: 'Why are there two kinds of numbers?', a: `Live speed comes from the public model catalog on ${checked} and changes with the Mac that serves your request. Benchmarks are dated runs on a named Mac with a named build.` },
+  { q: 'Will my speed match these numbers?', a: 'Not exactly. Speed depends on the Mac, how many requests it is running, and the length of your prompt and answer.' },
+  { q: 'Where is the raw data?', a: 'In the Smarty Pants Mac benchmarks dataset on Hugging Face, linked below.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<BaseLayout title={title} description={description} schema={[faqSchema]}>
+  <div class="container"><Breadcrumbs items={[{ label: 'Models', href: '/ai-models/' }, { label: 'Speed tests', href: '/ai-models/speed-tests/' }]} /></div>
+  <section class="hero">
+    <div class="container hero-solo">
+      <p class="eyebrow">Speed tests</p>
+      <h1>Smarty Pants speed tests</h1>
+      <p class="lead">Tokens a second and time to first token for the models we serve, with the Mac, the build and the date. We measure these ourselves, and we say so.</p>
+      <div class="summary"><p><strong>Short answer:</strong> These are Smarty Pants' own measurements, not independently verified. On {checked}, the public catalog listed speeds from {live.length > 0 ? `${live[live.length - 1].tokensPerSecond} to ${live[0].tokensPerSecond}` : 'several'} tokens a second across the chat models we serve. Independent and verified results are planned and will be labeled separately.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>What was the live speed on {checked}?</h2>
+      <p>These come from the public model catalog. They vary with the Mac serving a request.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Model</th><th>Tokens a second</th><th>First token</th></tr></thead>
+          <tbody>
+            {live.map((m: any) => (
+              <tr><td><a href={modelHref(m)}>{m.shortName}</a></td><td>{m.tokensPerSecond}</td><td>{m.firstTokenMs ? `${(m.firstTokenMs / 1000).toFixed(1)} s` : 'n/a'}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="footnote">Source: <code>GET /v1/models</code> data, recorded {checked}. Not independently verified.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2>What did the benchmark runs on named Macs show?</h2>
+      <p>Each run names the Mac, the build and the date.</p>
+      <ul>
+        {benched.map((m) => (<li><strong><a href={modelHref(m)}>{m.shortName}</a>:</strong> {m.bench!.text} <em>Measured {m.bench!.date}.</em></li>))}
+      </ul>
+      <p class="footnote">Raw results: <a href={BENCH_URL}>Smarty Pants Mac benchmarks on Hugging Face</a>. Measured by the Smarty Pants model factory.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container text-block">
+      <h2>What is planned?</h2>
+      <p>Verified results from outside testers are planned. When they exist they will get their own table, labeled with who ran them, so they are never mixed with our own numbers.</p>
+      <Faq faqs={faqs} />
+    </div>
+  </section>
+  <CtaBand audience="buyer" />
+</BaseLayout>
