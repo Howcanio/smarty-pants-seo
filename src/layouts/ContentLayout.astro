@@ -52,7 +52,7 @@ const SECTIONS: Record<string, { label: string; href: string }> = {
 const section = SECTIONS[path.split('/')[1]];
 const crumbs = section && section.href !== path ? [section, { label: h1, href: path }] : [{ label: h1, href: path }];
 
-const modelLabels = Object.fromEntries(MODELS.map((m) => [modelHref(m), `${m.shortName} on Smarty Pants`]));
+const modelLabels = Object.fromEntries(MODELS.map((m) => [modelHref(m), `${m.shortName} on SomeNodes`]));
 const related = (fm.related ?? [])
   .filter((href) => href !== path)
   .map((href) => ({ href, label: LINK_LABELS[href] ?? modelLabels[href] ?? href }));
@@ -68,7 +68,7 @@ const article = {
   description: fm.description,
   datePublished: fm.published,
   dateModified: updated,
-  author: { '@type': 'Organization', name: 'Smarty Pants', url: SITE.coreSite },
+  author: { '@type': 'Organization', name: 'SomeNodes', url: SITE.coreSite },
   publisher: { '@id': `${SITE.coreSite}/#organization` },
   mainEntityOfPage: new URL(path, Astro.site).href,
   ...(fm.primaryKeyword ? { about: fm.primaryKeyword } : {}),
@@ -84,7 +84,7 @@ const article = {
       <h1>{h1}</h1>
       {fm.status && <p class="status-line"><StatusBadge status={fm.status} /></p>}
       <p class="article-meta">
-        Updated <time datetime={updated}>{formatDate(updated)}</time>{fm.readingMinutes && ` · ${fm.readingMinutes} min read`} · By the Smarty Pants team
+        Updated <time datetime={updated}>{formatDate(updated)}</time>{fm.readingMinutes && ` · ${fm.readingMinutes} min read`} · By the SomeNodes team
       </p>
       {fm.summary && <div class="summary"><p><strong>Short answer:</strong> {fm.summary}</p></div>}
     </header>

@@ -1,14 +1,14 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Groups: use your team's own Macs for AI, free"
-description: "A Smarty Pants Group pools Macs your team already owns. Members use them for AI models, workspaces and batches for free, and private work can stay on them."
+description: "A SomeNodes Group pools Macs your team already owns. Members use them for AI models, workspaces and batches for free, and private work can stay on them."
 h1: "Groups: your team's Macs, pooled for AI"
 eyebrow: "For teams"
 audience: "both"
 status: "invite"
 primaryKeyword: "private ai on company macs"
 keywords: ["private ai on company macs", "run ai on our own macs", "team mac ai cluster", "pool macs for ai", "self-hosted llm for team"]
-summary: "A Smarty Pants Group is a set of Macs that one team, family or community owns. Members use the Group's Macs for AI models, workspaces, code runs and batches at no charge. Work can stay on the Group's Macs only, or go there first and spill over to the network. Spare time on the Macs can still earn. Groups are invite only for now; the members' Macs need the Smarty Pants app."
+summary: "A SomeNodes Group is a set of Macs that one team, family or community owns. Members use the Group's Macs for AI models, workspaces, code runs and batches at no charge. Work can stay on the Group's Macs only, or go there first and spill over to the network. Spare time on the Macs can still earn. Groups are invite only for now; the members' Macs need the SomeNodes app."
 published: "2026-11-19"
 updated: "2026-11-23"
 readingMinutes: 4
@@ -22,20 +22,20 @@ faqs:
   - q: "How do people join?"
     a: "The Group's owner shares an invite link. A new member can join and add their Mac in one step. One email belongs to one Group; use a work email for a work Group."
   - q: "Can I open a Group today?"
-    a: "Groups are invite only while Smarty Pants opens in stages. Leave your email on smartypants.network/for-teams and we'll invite you."
+    a: "Groups are invite only while SomeNodes opens in stages. Leave your email on smartypants.network/for-teams and we'll invite you."
 related: ["/workspaces/", "/inference/", "/workspaces/mac-builds/", "/earn/", "/pricing/", "/compare/"]
 sources:
-  - label: "Smarty Pants: For teams"
+  - label: "SomeNodes: For teams"
     url: "https://smartypants.network/for-teams"
-  - label: "Smarty Pants: Agent kit (Workspaces: your own Macs, free)"
+  - label: "SomeNodes: Agent kit (Workspaces: your own Macs, free)"
     url: "https://smartypants.network/docs/agents"
 ---
 
-Many teams already own Macs that sit idle most of the day. A Group puts them to work for the team first: the same API, workspaces and batches as the rest of Smarty Pants, on Macs you own, at no charge.
+Many teams already own Macs that sit idle most of the day. A Group puts them to work for the team first: the same API, workspaces and batches as the rest of SomeNodes, on Macs you own, at no charge.
 
 ## What can a Group's members do on its Macs?
 
-Everything Smarty Pants offers, free, as long as the work runs on the Group's own Macs.
+Everything SomeNodes offers, free, as long as the work runs on the Group's own Macs.
 
 | Product | On the Group's Macs |
 |---|---|
@@ -67,7 +67,7 @@ When a Group's Mac does paid work for people outside the Group, it earns like an
 
 ## How do people join?
 
-The owner shares an invite link; a new member signs in with their email, joins and adds their Mac in one step. The Mac needs the Smarty Pants app (Apple silicon, 16 GB or more, macOS 14 or later). One email belongs to one Group.
+The owner shares an invite link; a new member signs in with their email, joins and adds their Mac in one step. The Mac needs the SomeNodes app (Apple silicon, 16 GB or more, macOS 14 or later). One email belongs to one Group.
 
 ## What are the limits?
 

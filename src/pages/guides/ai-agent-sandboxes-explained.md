@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "AI agent sandboxes explained: code sandbox APIs"
-description: "What an AI agent sandbox is, how code sandbox APIs handle commands, files, snapshots and network access, and how Smarty Pants CPU jobs and workspaces work."
+description: "What an AI agent sandbox is, how code sandbox APIs handle commands, files, snapshots and network access, and how SomeNodes CPU jobs and workspaces work."
 h1: "What is an AI agent sandbox, and how do code sandbox APIs work?"
 eyebrow: "Guide"
 audience: "buyer"
@@ -18,9 +18,9 @@ faqs:
     a: "A one-shot run starts a fresh environment, runs one program, returns the output and is wiped. A session keeps one environment open so an agent can run many commands and keep files between them."
   - q: "Does a sandbox keep my code and data private from the host?"
     a: "No. VM isolation protects the host from the guest's code. Whoever runs the host machine is not kept out of the guest's files or memory, so don't put secrets in a sandbox on hardware you don't trust."
-  - q: "Can I use Smarty Pants CPU jobs today?"
-    a: "Not yet for most people. Smarty Pants runs CPU jobs and workspaces on its own account first, and other accounts get a 403 error until they open."
-  - q: "Do Smarty Pants sandboxes have internet access?"
+  - q: "Can I use SomeNodes CPU jobs today?"
+    a: "Not yet for most people. SomeNodes runs CPU jobs and workspaces on its own account first, and other accounts get a 403 error until they open."
+  - q: "Do SomeNodes sandboxes have internet access?"
     a: "No. CPU jobs and workspace sessions run with no network today. Internet access from a workspace is Planned and not available."
   - q: "Should an agent retry a failed sandbox command automatically?"
     a: "Only when rerunning is safe. A command can have changed files before it failed, so check state first, or use an idempotency key where the API offers one."
@@ -38,13 +38,13 @@ sources:
     url: "https://docs.e2b.dev/network/internet-access.md"
   - label: "Modal Docs: Sandboxes"
     url: "https://modal.com/docs/guide/sandboxes.md"
-  - label: "Smarty Pants: Agent kit and docs"
+  - label: "SomeNodes: Agent kit and docs"
     url: "https://smartypants.network/docs/agents"
-  - label: "Smarty Pants: Python starter kit"
+  - label: "SomeNodes: Python starter kit"
     url: "https://smartypants.network/kits/smartypants.py"
 ---
 
-AI agents that write code need somewhere to run it. Running it on your laptop or server is risky: generated code can delete files, leak keys or loop forever. A sandbox gives the agent its own disposable machine. This guide covers what sandboxes are, the patterns most sandbox APIs share, and how Smarty Pants CPU jobs and workspaces work today.
+AI agents that write code need somewhere to run it. Running it on your laptop or server is risky: generated code can delete files, leak keys or loop forever. A sandbox gives the agent its own disposable machine. This guide covers what sandboxes are, the patterns most sandbox APIs share, and how SomeNodes CPU jobs and workspaces work today.
 
 ## What is an AI agent sandbox?
 
@@ -59,11 +59,11 @@ The isolation layer varies. [Modal](https://modal.com/docs/guide/sandboxes.md) r
 | Feature | What it does | Example |
 |---|---|---|
 | Run commands | Start a program in the sandbox and get its exit code and output | Modal `sb.exec(...)` with an optional timeout |
-| Files | Write files in, read results out | Smarty Pants workspace `/files` requests |
+| Files | Write files in, read results out | SomeNodes workspace `/files` requests |
 | Streamed output | Send stdout and stderr while the program runs | E2B `onStdout` / `onStderr` callbacks |
 | Snapshots | Save the sandbox's state and start new ones from it | E2B snapshots capture filesystem and memory; Modal filesystem snapshots |
 | Egress control | Turn network off or allow only some destinations | E2B can disable internet or use allow and deny lists |
-| Lifetime limits | End the sandbox after a time or idle period | Smarty Pants workspaces: 30 minutes, or 10 minutes idle |
+| Lifetime limits | End the sandbox after a time or idle period | SomeNodes workspaces: 30 minutes, or 10 minutes idle |
 
 Defaults differ. E2B's [internet access page](https://docs.e2b.dev/network/internet-access.md) says "Every sandbox has outbound access to the internet by default," and lets you turn it off. Check each provider's default before running untrusted code.
 
@@ -80,11 +80,11 @@ Defaults differ. E2B's [internet access page](https://docs.e2b.dev/network/inter
 
 ## Why not retry sandbox commands automatically?
 
-**Because a failed command may already have changed something.** A script can write half a file, or a job can finish while the response is lost. Rerunning it blindly can double the effect. Before retrying, check the sandbox state, or send an idempotency key so the service can recognize a repeat. The Smarty Pants Python starter kit sends an `idempotencyKey` with each CPU job.
+**Because a failed command may already have changed something.** A script can write half a file, or a job can finish while the response is lost. Rerunning it blindly can double the effect. Before retrying, check the sandbox state, or send an idempotency key so the service can recognize a repeat. The SomeNodes Python starter kit sends an `idempotencyKey` with each CPU job.
 
-## What is available today on Smarty Pants?
+## What is available today on SomeNodes?
 
-**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple Silicon Mac, and both are open to Smarty Pants' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://smartypants.network/docs/agents):
+**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple Silicon Mac, and both are open to SomeNodes' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://smartypants.network/docs/agents):
 
 ### CPU jobs (one-shot)
 
@@ -101,18 +101,18 @@ More on the [CPU jobs page](/cpu/).
 - Limits: 30 minutes per workspace, 10 minutes idle, 10 minutes per command, files up to 8 KB, 4 KB of output per stream.
 - The Mac's owner comes first. If they come back, the workspace ends within 5 seconds.
 - API: `POST /v1/cpu/sessions`, then `/exec` and `/files`; end it with `DELETE /v1/cpu/sessions/{id}`.
-- Not charged while it is tested on Smarty Pants' own account.
+- Not charged while it is tested on SomeNodes' own account.
 
 More on [Agent workspaces](/workspaces/) and [Workspace sessions](/workspaces/sessions/).
 
-## What is Planned for Smarty Pants workspaces?
+## What is Planned for SomeNodes workspaces?
 
 **These features are Planned and not available.**
 
 | Feature | Status | What it will let you do |
 |---|---|---|
 | [Snapshots and recovery](/workspaces/snapshots-and-recovery/) | Planned | Save a workspace and continue it on another Mac if its Mac goes away |
-| [Model calls from workspaces](/workspaces/model-calls/) | Planned | Call Smarty Pants models from inside a workspace with a key limited to that workspace and a spending budget |
+| [Model calls from workspaces](/workspaces/model-calls/) | Planned | Call SomeNodes models from inside a workspace with a key limited to that workspace and a spending budget |
 | [Fleets and browser work](/workspaces/fleets/) | Planned | Run several sessions at once, and use a web browser in a workspace |
 | [Always-on agents](/workspaces/always-on-agents/) | Planned | Keep an agent working for days |
 | Internet access | Planned | Reach the internet from inside a workspace |
@@ -120,6 +120,6 @@ More on [Agent workspaces](/workspaces/) and [Workspace sessions](/workspaces/se
 
 ## Who does sandbox isolation protect?
 
-**It protects the host from the guest, not the guest from the host.** That is true for any sandbox. On Smarty Pants, VM isolation protects the Mac's owner from guest code. It does not keep the guest's files or memory confidential from the Mac's owner, who controls the hardware.
+**It protects the host from the guest, not the guest from the host.** That is true for any sandbox. On SomeNodes, VM isolation protects the Mac's owner from guest code. It does not keep the guest's files or memory confidential from the Mac's owner, who controls the hardware.
 
-So treat a Smarty Pants workspace like any machine you don't control: don't put API keys, customer data or other secrets in it. If your agent handles sensitive data, run its sandbox on hardware you or a provider you trust controls.
+So treat a SomeNodes workspace like any machine you don't control: don't put API keys, customer data or other secrets in it. If your agent handles sensitive data, run its sandbox on hardware you or a provider you trust controls.

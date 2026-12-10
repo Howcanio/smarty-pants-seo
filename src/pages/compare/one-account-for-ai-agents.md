@@ -1,18 +1,18 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "One account for AI agents instead of five: Smarty Pants"
-description: "What developers stitch together for AI agents today (model API, batch, sandboxes, dev VMs, Mac CI, workers) and what one Smarty Pants account covers, with dated prices."
+title: "One account for AI agents instead of five: SomeNodes"
+description: "What developers stitch together for AI agents today (model API, batch, sandboxes, dev VMs, Mac CI, workers) and what one SomeNodes account covers, with dated prices."
 h1: "One account for your agents, instead of five"
 eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "all in one platform for ai agents"
 keywords: ["all in one platform for ai agents", "ai agent infrastructure", "openrouter e2b alternative", "one api for models and sandboxes", "free ci on your own macs", "agent sandbox and model api", "developer platform for agents"]
-summary: "Teams running AI agents usually stitch together a model API, a batch service, a sandbox provider, a dev VM, Mac CI minutes and a worker host, each with its own key, bill and dashboard. Smarty Pants puts open models, embeddings, reranking, half-price batches, scheduled batches, scheduled jobs on your Group's Macs, a skills shelf and sealed Linux workspaces behind one key and one balance. Work on Macs you or your Group own is free. GitHub Actions runners on your Group's Macs, Linux CI and Docker builds are coming soon, and are marked that way below."
+summary: "Teams running AI agents usually stitch together a model API, a batch service, a sandbox provider, a dev VM, Mac CI minutes and a worker host, each with its own key, bill and dashboard. SomeNodes puts open models, embeddings, reranking, half-price batches, scheduled batches, scheduled jobs on your Group's Macs, a skills shelf and sealed Linux workspaces behind one key and one balance. Work on Macs you or your Group own is free. GitHub Actions runners on your Group's Macs, Linux CI and Docker builds are coming soon, and are marked that way below."
 published: "2026-11-21"
 updated: "2026-11-22"
 readingMinutes: 5
 faqs:
-  - q: "What can I use on Smarty Pants today?"
+  - q: "What can I use on SomeNodes today?"
     a: "Open models through an OpenAI-compatible API (12 listed on /v1/models on 21 Nov 2026), embeddings, reranking, video, batches at half the normal per-token price, saved batches that run on a schedule, an MCP server, a command-line tool and a skills shelf of vetted agent skills. Sign-up is open and new accounts get $10 of free credit. Workspaces and Groups are invite only for now."
   - q: "What is coming soon?"
     a: "GitHub Actions runners on your own or your company's Macs, Linux CI runners, arm64 Docker builds and Mac app builds. None of these are on sale today."
@@ -21,12 +21,12 @@ faqs:
   - q: "Will CI runners run on strangers' Macs?"
     a: "No. Apple's macOS license does not allow renting macOS by the minute, so Mac CI runs only on Macs you or your Group own."
   - q: "When should I keep my current tools?"
-    a: "When you need GPUs, x86 machines, very long context, guaranteed capacity, a SOC 2 report, or always-on services. Smarty Pants depends on Macs that are idle and online."
+    a: "When you need GPUs, x86 machines, very long context, guaranteed capacity, a SOC 2 report, or always-on services. SomeNodes depends on Macs that are idle and online."
 related: ["/compare/", "/groups/", "/workspaces/", "/pricing/", "/compare/smarty-pants-vs-github-codespaces/", "/compare/smarty-pants-vs-cirrus-runners/"]
 sources:
-  - label: "Smarty Pants: GET /v1/models (21 Nov 2026)"
+  - label: "SomeNodes: GET /v1/models (21 Nov 2026)"
     url: "https://smartypants.network/v1/models"
-  - label: "Smarty Pants: llms.txt (batches, MCP, CLI; 21 Nov 2026)"
+  - label: "SomeNodes: llms.txt (batches, MCP, CLI; 21 Nov 2026)"
     url: "https://smartypants.network/llms.txt"
   - label: "GitHub Docs: Actions runner pricing (checked 21 Nov 2026)"
     url: "https://docs.github.com/en/billing/reference/actions-runner-pricing"
@@ -42,7 +42,7 @@ An agent with a real job needs more than a model. It needs somewhere to run code
 
 ## What do developers stitch together today?
 
-| The job | What people often use | Their listed price (checked 21 Nov 2026) | On Smarty Pants |
+| The job | What people often use | Their listed price (checked 21 Nov 2026) | On SomeNodes |
 |---|---|---|---|
 | Open model calls | OpenRouter, Together AI | Varies by model | Live: the median price of hosted sellers of the same model; free on your own and your Group's Macs |
 | Overnight bulk calls | A batch API | Often half price | Live: batches at half the per-token price, plus saved batches that run every 15 minutes or more |
@@ -74,7 +74,7 @@ Coming soon, and not on sale today: GitHub Actions runners on your own or your c
 
 ## When should I keep the stack I have?
 
-Keep a hosted provider when you need GPUs, x86 machines, more than about 16K tokens of context on most models, guaranteed capacity, a SOC 2 report, or a web service that never sleeps. Smarty Pants runs on Macs that are idle and online, so plan a fallback. Many teams start by moving the work that is fine on their own Macs, which is also the work that becomes free.
+Keep a hosted provider when you need GPUs, x86 machines, more than about 16K tokens of context on most models, guaranteed capacity, a SOC 2 report, or a web service that never sleeps. SomeNodes runs on Macs that are idle and online, so plan a fallback. Many teams start by moving the work that is fine on their own Macs, which is also the work that becomes free.
 
 ## How do I start?
 

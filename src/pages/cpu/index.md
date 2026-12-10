@@ -8,13 +8,13 @@ audience: "buyer"
 status: "invite"
 primaryKeyword: "remote code execution api"
 keywords: ["remote code execution api", "code sandbox api", "run code in a sandbox", "run code in a vm", "mcp run code tool", "python sandbox api"]
-summary: "Smarty Pants CPU jobs run a short Python, JavaScript or shell program in a sealed ARM64 Linux VM on a Mac: no network, no disk, wiped after. Each job runs up to 30 seconds and returns up to 4 KB of output, which you can stream while it runs. Listed price: $0.0252 per vCPU-hour plus $0.0081 per GB-hour, about $0.0004 for a 20-second job at the default size of 2 vCPU and 2 GB of memory. Today it runs on Smarty Pants' own account first."
+summary: "SomeNodes CPU jobs run a short Python, JavaScript or shell program in a sealed ARM64 Linux VM on a Mac: no network, no disk, wiped after. Each job runs up to 30 seconds and returns up to 4 KB of output, which you can stream while it runs. Listed price: $0.0252 per vCPU-hour plus $0.0081 per GB-hour, about $0.0004 for a 20-second job at the default size of 2 vCPU and 2 GB of memory. Today it runs on SomeNodes' own account first."
 published: "2026-11-09"
 updated: "2026-11-19"
 readingMinutes: 5
 faqs:
-  - q: "Can I use Smarty Pants CPU jobs today?"
-    a: "Not yet from your own account. Smarty Pants is running CPU jobs on its own account first, and other accounts get a 403 error until it opens. The live agent docs say when it does."
+  - q: "Can I use SomeNodes CPU jobs today?"
+    a: "Not yet from your own account. SomeNodes is running CPU jobs on its own account first, and other accounts get a 403 error until it opens. The live agent docs say when it does."
   - q: "What languages can a CPU job run?"
     a: "Python 3, Node.js and a basic shell are inside the VM. You send the program as text and pick the language, for example \"python\" or \"node\" in the starter kits."
   - q: "Can a CPU job reach the internet or install packages?"
@@ -27,19 +27,19 @@ faqs:
     a: "The VM protects the Mac's owner from your code, not your code from the Mac's owner. Do not send secrets, personal or confidential data in a job."
 related: ["/workspaces/", "/workspaces/sessions/", "/guides/ai-agent-sandboxes-explained/", "/inference/"]
 sources:
-  - label: "Smarty Pants: Agent kit (Run code on a Mac, Workspaces)"
+  - label: "SomeNodes: Agent kit (Run code on a Mac, Workspaces)"
     url: "https://smartypants.network/docs/agents"
 ---
 
-Smarty Pants CPU jobs are a small remote code execution API: your program or your AI agent sends a short piece of code, it runs in a sealed Linux VM on an Apple Silicon Mac, and you get back what it printed and its exit code. It is built for quick, self-contained checks, not long builds. Everything below comes from the live [agent docs](https://smartypants.network/docs/agents).
+SomeNodes CPU jobs are a small remote code execution API: your program or your AI agent sends a short piece of code, it runs in a sealed Linux VM on an Apple Silicon Mac, and you get back what it printed and its exit code. It is built for quick, self-contained checks, not long builds. Everything below comes from the live [agent docs](https://smartypants.network/docs/agents).
 
 ## Can I use it today?
 
-Not from your own account yet. Smarty Pants runs CPU jobs on its own account first; other accounts get a 403 error until it opens, and the [agent docs](https://smartypants.network/docs/agents) will say when that changes.
+Not from your own account yet. SomeNodes runs CPU jobs on its own account first; other accounts get a 403 error until it opens, and the [agent docs](https://smartypants.network/docs/agents) will say when that changes.
 
 | Feature | Status |
 |---|---|
-| CPU jobs on Smarty Pants' own account, with the limits below | Available today |
+| CPU jobs on SomeNodes' own account, with the limits below | Available today |
 | Streamed output by byte offsets | Available today |
 | `run_code` MCP tool, for accounts that have CPU jobs | Available today |
 | Run code in one call (`POST /v1/code/run`): code and files in, output, charts and files back | Available today, in a [workspace](/workspaces/) |
@@ -64,7 +64,7 @@ A short Python, JavaScript or shell program, in a sealed ARM64 Linux VM on a Mac
 | Streaming | Read output while it runs, by byte offsets |
 | Listed price (23 Nov 2026) | $0.0252 per vCPU-hour + $0.0081 per GB-hour |
 | Example cost | About $0.0004 for a 20-second job at the default 2 vCPU and 2 GB (2 × $0.0252 + 2 × $0.0081 = $0.0666 an hour; × 20 ÷ 3,600 = $0.00037) |
-| Status | Smarty Pants' own account first |
+| Status | SomeNodes' own account first |
 
 ## How do I run a job from Python or JavaScript?
 
@@ -93,7 +93,7 @@ const result = await sp.runCode("node", "console.log(process.arch, [...Array(1e6
 console.log(result.stdout, result.exitCode, result.chargeMicros);
 ```
 
-Both examples are copied from the live docs, which say Smarty Pants tests the page's examples every day with the same kits on its own account.
+Both examples are copied from the live docs, which say SomeNodes tests the page's examples every day with the same kits on its own account.
 
 ## How does streamed output work?
 
@@ -105,7 +105,7 @@ Each response gives a `nextOffset` for each stream. Send those back on the next 
 
 Yes, once your account has it. The signed-in MCP server at `https://smartypants.network/mcp/account` has a `run_code` tool that runs a short Python, JavaScript or shell program in a sealed Linux VM on a Mac. It only shows in the tool list once your account has CPU jobs.
 
-The same server also has `run_prompt`, `get_balance` and `add_credit`. Add it as a custom server in an AI app's connector or MCP settings; the app opens a Smarty Pants sign-in page.
+The same server also has `run_prompt`, `get_balance` and `add_credit`. Add it as a custom server in an AI app's connector or MCP settings; the app opens a SomeNodes sign-in page.
 
 ## When is a CPU job a good fit?
 

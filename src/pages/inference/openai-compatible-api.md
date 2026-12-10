@@ -1,46 +1,46 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "OpenAI-compatible API for Qwen and open models"
-description: "Use the Smarty Pants OpenAI-compatible API for Qwen and other open models: change two lines, then call chat, tools, JSON output and streaming."
+description: "Use the SomeNodes OpenAI-compatible API for Qwen and other open models: change two lines, then call chat, tools, JSON output and streaming."
 h1: "OpenAI-compatible API for Qwen and other open models"
 eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "openai compatible api for qwen"
 keywords: ["openai compatible api for qwen", "openai compatible api", "qwen api", "openai sdk base url", "open model api", "mcp server llm"]
-summary: "Smarty Pants has an OpenAI-compatible API at https://smartypants.network/v1 for Qwen and other open models. Keep the OpenAI SDK and change two things: the base URL and the API key. Chat models support streaming, tools, JSON output through response_format, and a reasoning switch. A 402 means low balance; a 429 or 503 means no Mac is free, so wait Retry-After seconds or use your fallback provider."
+summary: "SomeNodes has an OpenAI-compatible API at https://smartypants.network/v1 for Qwen and other open models. Keep the OpenAI SDK and change two things: the base URL and the API key. Chat models support streaming, tools, JSON output through response_format, and a reasoning switch. A 402 means low balance; a 429 or 503 means no Mac is free, so wait Retry-After seconds or use your fallback provider."
 published: "2026-11-09"
 updated: "2026-11-09"
 readingMinutes: 6
 faqs:
-  - q: "What is the base URL for the Smarty Pants API?"
+  - q: "What is the base URL for the SomeNodes API?"
     a: "The base URL is https://smartypants.network/v1. Send your key as Authorization: Bearer <API key>, and keep it in an environment variable such as SMARTYPANTS_API_KEY."
-  - q: "Does the Smarty Pants API support tool calls and JSON output?"
+  - q: "Does the SomeNodes API support tool calls and JSON output?"
     a: "Yes. The chat models list tools, tool_choice and response_format in supported_parameters on /v1/models, along with temperature, top_p, max_tokens, stop, stream and reasoning."
   - q: "How do I turn model thinking on?"
-    a: "Send \"reasoning\": {\"enabled\": true} in the request body. It is a Smarty Pants extension; /v1/models shows default_reasoning as disabled for each chat model."
-  - q: "What does a 429 or 503 from Smarty Pants mean?"
-    a: "No Mac can take the request right now, or the model is not ready. Wait the Retry-After seconds and try again, or send the request to your fallback provider. You are not charged for a request Smarty Pants can't serve."
+    a: "Send \"reasoning\": {\"enabled\": true} in the request body. It is a SomeNodes extension; /v1/models shows default_reasoning as disabled for each chat model."
+  - q: "What does a 429 or 503 from SomeNodes mean?"
+    a: "No Mac can take the request right now, or the model is not ready. Wait the Retry-After seconds and try again, or send the request to your fallback provider. You are not charged for a request SomeNodes can't serve."
   - q: "Is there an MCP server?"
     a: "Yes. https://smartypants.network/mcp needs no sign-in and lists models, finds models, estimates cost and takes model requests. https://smartypants.network/mcp/account adds run_prompt, get_balance and add_credit after an OAuth sign-in."
 related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/qwen3-8-27b/", "/ai-models/qwen3-5-9b/"]
 sources:
-  - label: "Smarty Pants: llms.txt"
+  - label: "SomeNodes: llms.txt"
     url: "https://smartypants.network/llms.txt"
-  - label: "Smarty Pants: Agent kit and docs"
+  - label: "SomeNodes: Agent kit and docs"
     url: "https://smartypants.network/docs/agents"
-  - label: "Smarty Pants: GET /v1/models"
+  - label: "SomeNodes: GET /v1/models"
     url: "https://smartypants.network/v1/models"
-  - label: "Smarty Pants: OpenAPI description"
+  - label: "SomeNodes: OpenAPI description"
     url: "https://smartypants.network/openapi.json"
-  - label: "Smarty Pants: API guide"
+  - label: "SomeNodes: API guide"
     url: "https://smartypants.network/api"
 ---
 
-This is the Smarty Pants how-to: the exact base URL, the parameters each model accepts, and what to do when a request can't be served. For a general explanation of what "OpenAI-compatible" means across providers, read [OpenAI-compatible APIs explained](/guides/openai-compatible-api-explained/).
+This is the SomeNodes how-to: the exact base URL, the parameters each model accepts, and what to do when a request can't be served. For a general explanation of what "OpenAI-compatible" means across providers, read [OpenAI-compatible APIs explained](/guides/openai-compatible-api-explained/).
 
-## How do you switch from OpenAI to Smarty Pants?
+## How do you switch from OpenAI to SomeNodes?
 
-Change two lines: the base URL and the API key. Everything else in your OpenAI SDK code stays the same; only the model name changes to a Smarty Pants one.
+Change two lines: the base URL and the API key. Everything else in your OpenAI SDK code stays the same; only the model name changes to a SomeNodes one.
 
 [[API_ACCESS]] Keep it in `SMARTYPANTS_API_KEY`, never in code.
 
@@ -113,9 +113,9 @@ Each model lists its own `supported_parameters` on [`/v1/models`](https://smarty
 | `stream` | `true` returns a server-sent event stream (`text/event-stream`) |
 | `tools`, `tool_choice` | OpenAI-format tool calls |
 | `response_format` | JSON output (`supported_features` lists `structured_output`) |
-| `reasoning` | Smarty Pants extension: `{"enabled": true}` turns model thinking on; `default_reasoning` is `disabled` |
+| `reasoning` | SomeNodes extension: `{"enabled": true}` turns model thinking on; `default_reasoning` is `disabled` |
 
-Each model also lists `context_length` and `max_completion_tokens`. The released chat models list 16,384 and 4,096. Requests longer than that are not a fit; see [when Smarty Pants is a fit](/inference/#when-is-smarty-pants-a-good-fit).
+Each model also lists `context_length` and `max_completion_tokens`. The released chat models list 16,384 and 4,096. Requests longer than that are not a fit; see [when SomeNodes is a fit](/inference/#when-is-smarty-pants-a-good-fit).
 
 ### Streaming and tools in Python
 
@@ -159,7 +159,7 @@ Handle 402, 429 and 503, and keep a fallback provider. From the [agent docs](htt
 | 429 | rate limited or no Mac free | wait the `Retry-After` seconds, back off, or fall back |
 | 503 | model not ready | same as 429 |
 
-You are not charged for a request Smarty Pants can't serve. Because the Macs belong to their owners and come and go, treat Smarty Pants as one provider in a list, not the only one. A simple pattern: try Smarty Pants, and on 429 or 503 either retry once after `Retry-After` or send the same request to your current provider with the same OpenAI SDK.
+You are not charged for a request SomeNodes can't serve. Because the Macs belong to their owners and come and go, treat SomeNodes as one provider in a list, not the only one. A simple pattern: try SomeNodes, and on 429 or 503 either retry once after `Retry-After` or send the same request to your current provider with the same OpenAI SDK.
 
 ## Can you use it from an AI app through MCP?
 
@@ -172,4 +172,4 @@ Add the address as a custom server in your AI app's connector or MCP settings.
 
 ## What should you not send?
 
-Requests run on Macs other people own, and a serving Mac must decrypt a request in memory to answer it. The live site says: "General network: please don't send sensitive data." Smarty Pants does not show or retain prompt content in its interface or product logs. Keep secrets, personal, customer and regulated data on a provider you have approved for it.
+Requests run on Macs other people own, and a serving Mac must decrypt a request in memory to answer it. The live site says: "General network: please don't send sensitive data." SomeNodes does not show or retain prompt content in its interface or product logs. Keep secrets, personal, customer and regulated data on a provider you have approved for it.

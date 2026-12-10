@@ -1,19 +1,19 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Persistent AI agents that survive host loss (Planned)"
-description: "Planned for Smarty Pants workspaces: agents that keep working for days and continue on another Mac if theirs goes away. Not available yet."
+description: "Planned for SomeNodes workspaces: agents that keep working for days and continue on another Mac if theirs goes away. Not available yet."
 h1: "Always-on agents (Planned)"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "planned"
 primaryKeyword: "persistent ai agents"
 keywords: ["persistent ai agents", "long-running agent sandbox", "scheduled ai agent", "agent that survives host loss"]
-summary: "Always-on agents are Planned for Smarty Pants workspaces and are not available today. They will let an agent keep working for days, waking on a schedule or an event, and continue on another Mac if the Mac it runs on goes away. Today a workspace lasts up to 2 hours, and saves with failover let a long run carry on on another Mac."
+summary: "Always-on agents are Planned for SomeNodes workspaces and are not available today. They will let an agent keep working for days, waking on a schedule or an event, and continue on another Mac if the Mac it runs on goes away. Today a workspace lasts up to 2 hours, and saves with failover let a long run carry on on another Mac."
 published: "2026-11-09"
 updated: "2026-11-19"
 readingMinutes: 3
 faqs:
-  - q: "Can I run a persistent agent on Smarty Pants today?"
+  - q: "Can I run a persistent agent on SomeNodes today?"
     a: "No. Always-on agents are Planned and not available. Today a workspace lasts up to 2 hours; saves and failover carry a run across Macs."
   - q: "What will always-on agents let me do?"
     a: "Keep an agent working for days, waking on a schedule or an event, and continuing on another Mac if its Mac goes away. This is Planned and not available."
@@ -21,7 +21,7 @@ faqs:
     a: "We'll announce it on smartypants.network/docs/agents when it opens."
 related: ["/workspaces/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/sessions/"]
 sources:
-  - label: "Smarty Pants: Agent kit (Workspaces)"
+  - label: "SomeNodes: Agent kit (Workspaces)"
     url: "https://smartypants.network/docs/agents"
 ---
 

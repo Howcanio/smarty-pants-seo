@@ -1,13 +1,13 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "Is Smarty Pants safe to use?"
-description: "What protects your prompts, code and money on Smarty Pants, and what risk remains: your own Macs, Verified Macs, sealed workspaces, spending limits and owner rules."
-h1: "Is Smarty Pants safe to use?"
+title: "Is SomeNodes safe to use?"
+description: "What protects your prompts, code and money on SomeNodes, and what risk remains: your own Macs, Verified Macs, sealed workspaces, spending limits and owner rules."
+h1: "Is SomeNodes safe to use?"
 eyebrow: "Trust"
 audience: "buyer"
 primaryKeyword: "is smarty pants safe"
 keywords: ["is smarty pants safe", "smartypants.network safe", "decentralized inference privacy", "is it safe to run ai on other people's macs"]
-summary: "Smarty Pants (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network, and private when the work runs on your own or your Group's Macs. Protections include Verified Macs, sealed workspaces with no internet unless you allow it, per-key spending limits and a $20 a month cap per connected agent app. On the shared network, the Mac that answers must read your request in memory, so keep secrets and customer data off it."
+summary: "SomeNodes (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network, and private when the work runs on your own or your Group's Macs. Protections include Verified Macs, sealed workspaces with no internet unless you allow it, per-key spending limits and a $20 a month cap per connected agent app. On the shared network, the Mac that answers must read your request in memory, so keep secrets and customer data off it."
 published: "2026-12-07"
 updated: "2026-12-07"
 readingMinutes: 3
@@ -20,13 +20,13 @@ faqs:
     a: "Each workspace is a sealed virtual machine on the Mac, not the Mac itself."
 related: ["/earn/safety-and-controls/", "/groups/", "/guides/decentralized-vs-centralized-inference/", "/workspaces/"]
 sources:
-  - label: "Smarty Pants: llms.txt (privacy, Verified Macs, limits)"
+  - label: "SomeNodes: llms.txt (privacy, Verified Macs, limits)"
     url: "https://smartypants.network/llms.txt"
-  - label: "Smarty Pants: acceptable use"
+  - label: "SomeNodes: acceptable use"
     url: "https://smartypants.network/legal/acceptable-use"
 ---
 
-**Smarty Pants (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network of independently owned Macs, and private when the work runs on your own or your Group's Macs.**
+**SomeNodes (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network of independently owned Macs, and private when the work runs on your own or your Group's Macs.**
 
 ## What protects you
 

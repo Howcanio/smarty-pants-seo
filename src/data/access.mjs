@@ -4,7 +4,7 @@
 export const API_ACCESS = process.env.API_ACCESS === 'invite' ? 'invite' : 'open';
 
 export const API_ACCESS_TEXT = {
-  invite: 'API keys are invite only for now: join the API list at smartypants.network/api and Smarty Pants emails you when access opens.',
+  invite: 'API keys are invite only for now: join the API list at smartypants.network/api and SomeNodes emails you when access opens.',
   open: 'Anyone can sign up with an email at smartypants.network/api and create a key; new accounts get $10 of free credit, usable for 90 days.',
 };
 

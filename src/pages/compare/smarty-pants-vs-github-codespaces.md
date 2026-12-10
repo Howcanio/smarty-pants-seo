@@ -1,21 +1,21 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "Smarty Pants workspaces vs. GitHub Codespaces for agents"
-description: "GitHub Codespaces is a cloud dev box for people. Smarty Pants workspaces are sealed Linux VMs for agents at $0.0666 an hour, free on your own Macs."
-h1: "Smarty Pants workspaces vs. GitHub Codespaces"
+title: "SomeNodes workspaces vs. GitHub Codespaces for agents"
+description: "GitHub Codespaces is a cloud dev box for people. SomeNodes workspaces are sealed Linux VMs for agents at $0.0666 an hour, free on your own Macs."
+h1: "SomeNodes workspaces vs. GitHub Codespaces"
 eyebrow: "Compare"
 audience: "buyer"
 status: "invite"
 primaryKeyword: "codespaces alternative for ai agents"
 keywords: ["codespaces alternative", "codespaces alternative for ai agents", "cheap dev vm for agents", "agent sandbox linux vm", "cloud dev environment for agents"]
-summary: "GitHub Codespaces lists a 2-core machine at $0.18 an hour plus $0.07 per GB-month of storage, with a monthly free allowance for personal accounts (checked 21 Nov 2026). A Smarty Pants workspace is a sealed ARM64 Linux VM with 2 vCPU and 2 GB for $0.0666 an hour, and free on Macs you or your Group own. Codespaces has bigger machines and an editor built for people; Smarty Pants is built for agents and is on our own account first."
+summary: "GitHub Codespaces lists a 2-core machine at $0.18 an hour plus $0.07 per GB-month of storage, with a monthly free allowance for personal accounts (checked 21 Nov 2026). A SomeNodes workspace is a sealed ARM64 Linux VM with 2 vCPU and 2 GB for $0.0666 an hour, and free on Macs you or your Group own. Codespaces has bigger machines and an editor built for people; SomeNodes is built for agents and is on our own account first."
 published: "2026-11-21"
 updated: "2026-11-21"
 readingMinutes: 3
 faqs:
   - q: "Are the machines the same size?"
-    a: "No. A Smarty Pants workspace is 2 vCPU and 2 GB of memory on ARM64. Check GitHub's machine types for how much memory each Codespaces size has."
-  - q: "Can a person use a Smarty Pants workspace like a Codespace?"
+    a: "No. A SomeNodes workspace is 2 vCPU and 2 GB of memory on ARM64. Check GitHub's machine types for how much memory each Codespaces size has."
+  - q: "Can a person use a SomeNodes workspace like a Codespace?"
     a: "It is made for agents: they open it, run commands, read and write files, and close it through the API, MCP server or CLI. There is no editor in the browser."
   - q: "How long does a workspace last?"
     a: "Up to 2 hours today, and saves let a long run continue on another Mac. Always-on workspaces are planned."
@@ -29,7 +29,7 @@ Codespaces is a great place for a person to write code. An agent doesn't need a 
 
 ## How do they compare?
 
-| | Smarty Pants workspace | GitHub Codespaces |
+| | SomeNodes workspace | GitHub Codespaces |
 |---|---|---|
 | Made for | Agents, through the API, MCP or CLI | People, in an editor |
 | Machine | ARM64 Linux VM, 2 vCPU, 2 GB | From 2 cores up |
@@ -44,6 +44,6 @@ Source: [GitHub Codespaces billing](https://docs.github.com/en/billing/concepts/
 
 When a person is doing the work, you need a bigger machine, or you want it today without an invite.
 
-## When does Smarty Pants fit better?
+## When does SomeNodes fit better?
 
 When an agent is doing the work, many times a day. Workspaces open on an idle Mac, keep files across commands, and are free on your own or your [Group's](/groups/) Macs. They share one key and balance with the models your agent calls. Read [workspaces](/workspaces/).

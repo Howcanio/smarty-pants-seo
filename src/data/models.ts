@@ -40,13 +40,13 @@ const EXTRA: Record<string, Extra> = {
   },
   'smartypants/qwen3.5-4b': {
     slug: 'qwen3-5-4b', short: 'Quick everyday chat and short answers.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
-    bench: { text: 'The standard 4-bit build Smarty Pants serves ran at 99.7 tokens a second with 4.13 GB peak memory on an Apple M5 Pro Mac mini with 64 GB, and answered 89.0% of 500 GSM8K math problems correctly with thinking off.', date: '2026-11-05' },
+    bench: { text: 'The standard 4-bit build SomeNodes serves ran at 99.7 tokens a second with 4.13 GB peak memory on an Apple M5 Pro Mac mini with 64 GB, and answered 89.0% of 500 GSM8K math problems correctly with thinking off.', date: '2026-11-05' },
     useFor: ['Short answers and classification', 'High-volume, simple text tasks'],
     avoidFor: ['Inputs longer than 8,192 tokens', 'Multi-step reasoning and harder code'],
   },
   'smartypants/qwen3.8-27b': {
     slug: 'qwen3-8-27b', short: 'Strong chat, writing and coding.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '3.8-bit MLX',
-    bench: { text: 'A standard 4-bit build ran at 35.7 tokens a second with 18.26 GB peak memory (4,096-token prompt) on an Apple M5 Pro Mac mini. Smarty Pants now serves a smaller 3.8-bit build.', date: '2026-11-02' },
+    bench: { text: 'A standard 4-bit build ran at 35.7 tokens a second with 18.26 GB peak memory (4,096-token prompt) on an Apple M5 Pro Mac mini. SomeNodes now serves a smaller 3.8-bit build.', date: '2026-11-02' },
     useFor: ['Writing and editing that needs more care', 'Coding help', 'Agent steps with tool calls'],
     avoidFor: ['Inputs longer than 16,384 tokens', 'Latency-critical chat (it is slower than the small models)'],
   },
@@ -85,13 +85,13 @@ const EXTRA: Record<string, Extra> = {
   },
   'smartypants/arete-27b': {
     slug: 'arete-27b', short: 'Strong chat, writing and agent work.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
-    bench: { text: 'The 4-bit build Smarty Pants serves answered 94.3% of 300 GSM8K math problems correctly (thinking off) at 35.5 tokens a second with 18.26 GB peak memory on an Apple M5 Pro Mac mini with 64 GB.', date: '2026-11-09' },
+    bench: { text: 'The 4-bit build SomeNodes serves answered 94.3% of 300 GSM8K math problems correctly (thinking off) at 35.5 tokens a second with 18.26 GB peak memory on an Apple M5 Pro Mac mini with 64 GB.', date: '2026-11-09' },
     useFor: ['General assistance and agent steps with tool calls', 'Writing and analysis where you want its changed framing on political topics'],
     avoidFor: ['Inputs longer than 16,384 tokens', 'Latency-critical chat (it is slower than the small models)'],
   },
   'smartypants/axion-1.0-35b': {
     slug: 'axion-1-0-35b', short: 'Reasoning, research and tool use.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
-    bench: { text: 'The 4-bit build Smarty Pants serves answered 92.3% of 300 GSM8K math problems correctly (thinking off) at 74.7 tokens a second with 21.09 GB peak memory on an Apple M5 Pro Mac mini with 64 GB.', date: '2026-11-11' },
+    bench: { text: 'The 4-bit build SomeNodes serves answered 92.3% of 300 GSM8K math problems correctly (thinking off) at 74.7 tokens a second with 21.09 GB peak memory on an Apple M5 Pro Mac mini with 64 GB.', date: '2026-11-11' },
     useFor: ['Scientific and multi-step reasoning', 'Agent work with tools and information seeking', 'Fast answers from a larger model (about 3B active)'],
     avoidFor: ['Inputs longer than 16,384 tokens'],
   },
@@ -99,7 +99,7 @@ const EXTRA: Record<string, Extra> = {
     slug: 'muse-glimmer-30b', short: 'Agent work, tool use and many languages.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
     bench: { text: 'A 4-bit build answered 90.7% of 300 GSM8K math problems correctly (thinking off) at 17.5 tokens a second with 15.98 GB peak memory on an Apple M5 Pro Mac mini with 64 GB.', date: '2026-11-10' },
     useFor: ['Multi-step agent tasks with tool calls', 'Text work in many languages'],
-    avoidFor: ['Inputs longer than 16,384 tokens', 'Image input (Smarty Pants serves it for text only)', 'Latency-critical chat'],
+    avoidFor: ['Inputs longer than 16,384 tokens', 'Image input (SomeNodes serves it for text only)', 'Latency-critical chat'],
   },
   'smartypants/qwen3-reranker-0.6b': {
     slug: 'qwen3-reranker-0-6b', short: 'Puts the best search results first.', kindLabel: 'Reranking', endpoint: 'POST /v1/rerank', served: 'bf16',
@@ -127,7 +127,7 @@ export const MODELS = catalog.models
     const x = EXTRA[m.id];
     const f = (facts as Record<string, Fact>)[m.id];
     const minMemoryGB = Number((m.description.match(/(\d+) GB\+/) || [])[1] || 16);
-    const shortName = m.name.replace(/ \(Smarty Pants\)$/, '');
+    const shortName = m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '');
     const priceText =
       x.priceText ??
       (m.kind === 'embedding'

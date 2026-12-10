@@ -1,14 +1,14 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Parallel agent sandboxes: workspace fleets"
-description: "Run many identical Smarty Pants workspaces at once, from a saved setup, and send the same command to all of them. Free on your own Macs."
+description: "Run many identical SomeNodes workspaces at once, from a saved setup, and send the same command to all of them. Free on your own Macs."
 h1: "Fleets: many agent workspaces at once"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "invite"
 primaryKeyword: "parallel agent sandboxes"
 keywords: ["parallel agent sandboxes", "run many sandboxes at once", "agent fleet", "parallel test runs"]
-summary: "A Smarty Pants fleet opens several identical workspaces at once, each a sealed Linux VM on a different Mac where one is free, optionally from a saved setup. Send the same command to all of them, read each result, and end them together. Each workspace is billed at $0.0666 an hour for 2 vCPU and 2 GB, and fleets on your own or your Group's Macs are free. A web browser inside a workspace is not available yet."
+summary: "A SomeNodes fleet opens several identical workspaces at once, each a sealed Linux VM on a different Mac where one is free, optionally from a saved setup. Send the same command to all of them, read each result, and end them together. Each workspace is billed at $0.0666 an hour for 2 vCPU and 2 GB, and fleets on your own or your Group's Macs are free. A web browser inside a workspace is not available yet."
 published: "2026-11-09"
 updated: "2026-11-19"
 readingMinutes: 3
@@ -23,7 +23,7 @@ faqs:
     a: "Not yet. Browser work inside a workspace is being built and is not available."
 related: ["/workspaces/", "/workspaces/snapshots-and-recovery/", "/workspaces/sessions/", "/pricing/"]
 sources:
-  - label: "Smarty Pants: Agent kit (Command line, Workspaces)"
+  - label: "SomeNodes: Agent kit (Command line, Workspaces)"
     url: "https://smartypants.network/docs/agents"
 ---
 
@@ -47,4 +47,4 @@ Each workspace has the [session limits](/workspaces/sessions/): 2 vCPU, 2 GB, up
 
 ## Who can use it?
 
-Free on Macs you own and on your Group's Macs. Paid fleets on Macs other people own are on Smarty Pants' own account first. See the [price page](/pricing/#workspaces).
+Free on Macs you own and on your Group's Macs. Paid fleets on Macs other people own are on SomeNodes' own account first. See the [price page](/pricing/#workspaces).

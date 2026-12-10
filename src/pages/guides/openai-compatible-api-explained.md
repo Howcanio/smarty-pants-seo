@@ -17,13 +17,13 @@ faqs:
   - q: "Do I need a different SDK to use an OpenAI-compatible provider?"
     a: "Usually not. The OpenAI SDK takes a base_url and api_key, so changing those two values is often enough. Model names change too, because each provider lists its own models at /v1/models."
   - q: "Will every OpenAI parameter work on an OpenAI-compatible API?"
-    a: "No. Each provider and model supports its own subset. Smarty Pants lists the supported parameters for each model in supported_parameters on /v1/models, so check there before relying on one."
+    a: "No. Each provider and model supports its own subset. SomeNodes lists the supported parameters for each model in supported_parameters on /v1/models, so check there before relying on one."
   - q: "What should my code do on a 429 error?"
-    a: "Wait at least the number of seconds in the Retry-After header, then retry with backoff, and cap the number of retries. On Smarty Pants a 429 or 503 means no Mac can take the request right now, so a fallback provider is a sensible plan."
-  - q: "What is the Smarty Pants base URL?"
+    a: "Wait at least the number of seconds in the Retry-After header, then retry with backoff, and cap the number of retries. On SomeNodes a 429 or 503 means no Mac can take the request right now, so a fallback provider is a sensible plan."
+  - q: "What is the SomeNodes base URL?"
     a: "https://smartypants.network/v1. Authentication is a Bearer API key, which you get by signing in with your email on smartypants.network/api."
   - q: "Is an OpenAI-compatible API the same model as OpenAI's?"
-    a: "No. Compatibility is about the request and response format, not the model. Smarty Pants serves pinned, quantized builds of open models such as smartypants/qwen3.5-9b, not OpenAI's models."
+    a: "No. Compatibility is about the request and response format, not the model. SomeNodes serves pinned, quantized builds of open models such as smartypants/qwen3.5-9b, not OpenAI's models."
 related: ["/inference/openai-compatible-api/", "/inference/", "/inference/embeddings-api/", "/inference/speech-to-text-api/", "/guides/llm-api-pricing-explained/", "/ai-models/"]
 sources:
   - label: "OpenAI API reference: Create chat completion"
@@ -36,15 +36,15 @@ sources:
     url: "https://developers.openai.com/api/reference/resources/models/methods/list"
   - label: "OpenAI: Rate limits guide"
     url: "https://developers.openai.com/api/docs/guides/rate-limits"
-  - label: "Smarty Pants: Agent kit and docs"
+  - label: "SomeNodes: Agent kit and docs"
     url: "https://smartypants.network/docs/agents"
-  - label: "Smarty Pants: /v1/models (live model list)"
+  - label: "SomeNodes: /v1/models (live model list)"
     url: "https://smartypants.network/v1/models"
-  - label: "Smarty Pants: llms.txt"
+  - label: "SomeNodes: llms.txt"
     url: "https://smartypants.network/llms.txt"
 ---
 
-"OpenAI-compatible" is a promise about format, not about models. A compatible provider accepts the same JSON requests as OpenAI's API and sends back the same response shape, at its own base URL. That lets you keep the OpenAI SDK and your existing code, and change two values: the base URL and the API key. This guide covers what is shared, what usually differs, and how it looks on Smarty Pants.
+"OpenAI-compatible" is a promise about format, not about models. A compatible provider accepts the same JSON requests as OpenAI's API and sends back the same response shape, at its own base URL. That lets you keep the OpenAI SDK and your existing code, and change two values: the base URL and the API key. This guide covers what is shared, what usually differs, and how it looks on SomeNodes.
 
 ## What does an OpenAI-compatible API share with OpenAI?
 
@@ -59,11 +59,11 @@ These four endpoints make up the common core:
 | `POST /v1/audio/transcriptions` | Transcribes audio, sent as multipart form data with `file` and `model` ([reference](https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create)) | response has `text` |
 | `GET /v1/models` | Lists available models with `id`, `object`, `created`, `owned_by` ([reference](https://developers.openai.com/api/reference/resources/models/methods/list)) | providers often add their own fields |
 
-Smarty Pants offers all four at `https://smartypants.network/v1`, with streaming, tools and JSON output on chat ([llms.txt](https://smartypants.network/llms.txt)).
+SomeNodes offers all four at `https://smartypants.network/v1`, with streaming, tools and JSON output on chat ([llms.txt](https://smartypants.network/llms.txt)).
 
 ## How do I point the OpenAI SDK at another provider?
 
-**Set `base_url` and `api_key`, then use that provider's model names.** This is the Python example from the [Smarty Pants agent docs](https://smartypants.network/docs/agents):
+**Set `base_url` and `api_key`, then use that provider's model names.** This is the Python example from the [SomeNodes agent docs](https://smartypants.network/docs/agents):
 
 ```python
 # Already use the OpenAI SDK? Change two lines.
@@ -91,7 +91,7 @@ Keep the key in an environment variable, never in code. [[API_ACCESS]]
 
 ### Supported parameters
 
-Each model supports its own subset of fields. Smarty Pants lists them per model in `supported_parameters` on [/v1/models](https://smartypants.network/v1/models). On 9 Nov 2026, `smartypants/qwen3.5-9b` listed `temperature`, `top_p`, `max_tokens`, `stop`, `stream`, `tools`, `tool_choice`, `response_format` and `reasoning`. OpenAI's reference, by contrast, marks `max_tokens` as "deprecated in favor of `max_completion_tokens`". If your code sends a field a provider doesn't list, test what happens before going live.
+Each model supports its own subset of fields. SomeNodes lists them per model in `supported_parameters` on [/v1/models](https://smartypants.network/v1/models). On 9 Nov 2026, `smartypants/qwen3.5-9b` listed `temperature`, `top_p`, `max_tokens`, `stop`, `stream`, `tools`, `tool_choice`, `response_format` and `reasoning`. OpenAI's reference, by contrast, marks `max_tokens` as "deprecated in favor of `max_completion_tokens`". If your code sends a field a provider doesn't list, test what happens before going live.
 
 ### Tools and JSON output
 
@@ -99,26 +99,26 @@ Tool calling and structured output use the same request fields, but how well a g
 
 ### Reasoning fields
 
-This is where providers diverge most. OpenAI uses `reasoning_effort` and reports `usage.completion_tokens_details.reasoning_tokens`. The listed Smarty Pants chat models accept a `reasoning` parameter instead, with reasoning off by default (`default_reasoning: "disabled"` on /v1/models), and the Smarty Pants starter kit sends `"reasoning": {"enabled": false}` unless you ask for thinking.
+This is where providers diverge most. OpenAI uses `reasoning_effort` and reports `usage.completion_tokens_details.reasoning_tokens`. The listed SomeNodes chat models accept a `reasoning` parameter instead, with reasoning off by default (`default_reasoning: "disabled"` on /v1/models), and the SomeNodes starter kit sends `"reasoning": {"enabled": false}` unless you ask for thinking.
 
 ### Model list fields
 
-Providers add their own fields to `/v1/models`. Smarty Pants adds per-token `pricing`, `context_length`, `max_completion_tokens`, `build_id`, `quantization` and `is_ready`. Its docs say to check `is_ready` before sending real traffic and to keep your current provider when it is false.
+Providers add their own fields to `/v1/models`. SomeNodes adds per-token `pricing`, `context_length`, `max_completion_tokens`, `build_id`, `quantization` and `is_ready`. Its docs say to check `is_ready` before sending real traffic and to keep your current provider when it is false.
 
 ### Context and output limits
 
-Limits are per model and per provider. On 9 Nov 2026 the released Smarty Pants chat models listed 16,384 tokens of context and 4,096 tokens of output.
+Limits are per model and per provider. On 9 Nov 2026 the released SomeNodes chat models listed 16,384 tokens of context and 4,096 tokens of output.
 
 ### Errors and 429 Retry-After
 
-Status codes look alike but can mean different things. OpenAI's [rate limits guide](https://developers.openai.com/api/docs/guides/rate-limits) says a 429 means a temporary rate limit was hit, and recommends waiting at least the `Retry-After` value plus a small random delay, with retries capped by count and total time. On Smarty Pants, the [agent docs](https://smartypants.network/docs/agents) say 402 means not enough balance, and 429 or 503 means no Mac can take the request right now: wait the `Retry-After` seconds and try again, or use your fallback provider.
+Status codes look alike but can mean different things. OpenAI's [rate limits guide](https://developers.openai.com/api/docs/guides/rate-limits) says a 429 means a temporary rate limit was hit, and recommends waiting at least the `Retry-After` value plus a small random delay, with retries capped by count and total time. On SomeNodes, the [agent docs](https://smartypants.network/docs/agents) say 402 means not enough balance, and 429 or 503 means no Mac can take the request right now: wait the `Retry-After` seconds and try again, or use your fallback provider.
 
 ## When is OpenAI compatibility not enough?
 
-**When you depend on a feature only one provider has.** Compatibility covers the core endpoints. It does not cover a provider's newer APIs, its hosted tools, or its specific models. If you need a frontier-size model, more context than an open model lists, or strict latency guarantees, the Smarty Pants docs say to keep your current provider for that work and as a fallback.
+**When you depend on a feature only one provider has.** Compatibility covers the core endpoints. It does not cover a provider's newer APIs, its hosted tools, or its specific models. If you need a frontier-size model, more context than an open model lists, or strict latency guarantees, the SomeNodes docs say to keep your current provider for that work and as a fallback.
 
 A practical pattern: put the base URL, key and model name in configuration, check `/v1/models` at startup, and route to a second provider on 429, 503 or `is_ready: false`.
 
-## Where does Smarty Pants fit?
+## Where does SomeNodes fit?
 
-Smarty Pants runs pinned, quantized builds of upstream open-weight models on Apple Silicon Macs that owners make available when idle, and sells them per token through the OpenAI-compatible API above. Each model is a specific build named in `/v1/models`, for example `build_id` `qwen3.5-9b-mlx-4bit-r938d891` for `smartypants/qwen3.5-9b`. Requests run on Macs other people own, so keep private data off the general network. See the [OpenAI-compatible API page](/inference/openai-compatible-api/) for the product details and [/inference/pricing/](/inference/pricing/) for prices.
+SomeNodes runs pinned, quantized builds of upstream open-weight models on Apple Silicon Macs that owners make available when idle, and sells them per token through the OpenAI-compatible API above. Each model is a specific build named in `/v1/models`, for example `build_id` `qwen3.5-9b-mlx-4bit-r938d891` for `smartypants/qwen3.5-9b`. Requests run on Macs other people own, so keep private data off the general network. See the [OpenAI-compatible API page](/inference/openai-compatible-api/) for the product details and [/inference/pricing/](/inference/pricing/) for prices.

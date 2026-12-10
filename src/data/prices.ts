@@ -1,4 +1,4 @@
-// Every Smarty Pants product price next to the same thing elsewhere: the cheapest seller and the median seller.
+// Every SomeNodes product price next to the same thing elsewhere: the cheapest seller and the median seller.
 // Rule (Nat, 23 Nov 2026): paid use on the network's Macs is priced at the MEDIAN of real sellers; Pro members
 // pay 85% of it; your own and your Group's Macs stay free. Workspaces are at half the median for now.
 // Competitor prices change often: every row names its source and date.
@@ -49,7 +49,7 @@ export const SANDBOX_MEDIAN = { vcpuHour: '$0.0504', gibHour: '$0.0162', twoByTw
 export const SANDBOX_ROWS: {
   name: string; vcpuHour: string; gibHour: string; twoByTwo: number; free: string; source: Source; ours?: boolean;
 }[] = [
-  { name: 'Smarty Pants workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: '$10 starter credit for 90 days; free on your own and your Group\'s Macs', source: { label: 'Smarty Pants: GET /v1/prices/workspaces', url: 'https://smartypants.network/v1/prices/workspaces' }, ours: true },
+  { name: 'SomeNodes workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: '$10 starter credit for 90 days; free on your own and your Group\'s Macs', source: { label: 'SomeNodes: GET /v1/prices/workspaces', url: 'https://smartypants.network/v1/prices/workspaces' }, ours: true },
   { name: 'boat', vcpuHour: '$0.0045', gibHour: '$0.00225', twoByTwo: 0.0135, free: 'Not checked', source: { label: 'boat.dev pricing, as compared in GET /v1/prices/workspaces (8 Nov 2026)', url: 'https://smartypants.network/v1/prices/workspaces' } },
   { name: 'Northflank', vcpuHour: '$0.01667', gibHour: '$0.00833', twoByTwo: 0.05, free: 'None stated', source: NORTHFLANK },
   { name: 'Fly.io Sprites', vcpuHour: '$0.0385', gibHour: '$0.021875', twoByTwo: 0.12, free: 'None stated', source: FLY },

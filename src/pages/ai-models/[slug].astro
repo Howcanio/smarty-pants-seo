@@ -24,8 +24,8 @@ const titleByKind: Record<string, string> = {
   rerank: `${m.shortName} rerank API: price and specs`,
   video_generation: `${m.shortName} API: price, clips and code`,
 };
-const title = titleByKind[m.kind] ?? `${m.shortName} on Smarty Pants`;
-const description = `${m.shortName} on Smarty Pants: ${m.short.toLowerCase().replace(/\.$/, '')}. Listed price, context, memory needed (${m.minMemoryGB} GB+ Macs) and code to call it.`.slice(0, 160);
+const title = titleByKind[m.kind] ?? `${m.shortName} on SomeNodes`;
+const description = `${m.shortName} on SomeNodes: ${m.short.toLowerCase().replace(/\.$/, '')}. Listed price, context, memory needed (${m.minMemoryGB} GB+ Macs) and code to call it.`.slice(0, 160);
 
 // Which chips have at least one memory option big enough for this model.
 const chips = MACS.map((c) => ({ chip: c, fits: c.memoryOptionsGB.filter((g) => g >= m.minMemoryGB) })).filter((x) => x.fits.length);
@@ -40,14 +40,14 @@ const python = {
 }[m.kind as 'text' | 'embedding' | 'speech_to_text' | 'rerank' | 'video_generation'];
 
 const faqs = [
-  { q: `What is the API name for ${m.shortName} on Smarty Pants?`, a: `Use "${m.id}" as the model with the OpenAI-compatible base URL ${SITE.apiBase}.${m.aliases?.length ? ` The older name ${m.aliases.join(', ')} still works.` : ''}` },
-  { q: `How much does ${m.shortName} cost on Smarty Pants?`, a: `The listed price on ${checked} was ${m.priceText}. Prices can change; GET ${SITE.apiBase}/models returns the current price, and you are not charged for a request Smarty Pants can't serve.` },
-  { q: `How much memory does a Mac need to serve ${m.shortName}?`, a: `Smarty Pants serves this ${m.served} build only on qualified Apple silicon Macs with ${m.minMemoryGB} GB of unified memory or more.` },
+  { q: `What is the API name for ${m.shortName} on SomeNodes?`, a: `Use "${m.id}" as the model with the OpenAI-compatible base URL ${SITE.apiBase}.${m.aliases?.length ? ` The older name ${m.aliases.join(', ')} still works.` : ''}` },
+  { q: `How much does ${m.shortName} cost on SomeNodes?`, a: `The listed price on ${checked} was ${m.priceText}. Prices can change; GET ${SITE.apiBase}/models returns the current price, and you are not charged for a request SomeNodes can't serve.` },
+  { q: `How much memory does a Mac need to serve ${m.shortName}?`, a: `SomeNodes serves this ${m.served} build only on qualified Apple silicon Macs with ${m.minMemoryGB} GB of unified memory or more.` },
   ...(m.kind === 'text' || m.kind === 'embedding'
-    ? [{ q: `What context length does ${m.shortName} have on Smarty Pants?`, a: `Smarty Pants accepts up to ${m.contextTokens.toLocaleString('en-US')} tokens per request${m.maxOutputTokens ? ` and writes up to ${m.maxOutputTokens.toLocaleString('en-US')}` : ''}.${f?.nativeContext ? ` The upstream model card lists ${f.nativeContext}; Smarty Pants serves a smaller window so the model fits on Macs.` : ''}` }]
+    ? [{ q: `What context length does ${m.shortName} have on SomeNodes?`, a: `SomeNodes accepts up to ${m.contextTokens.toLocaleString('en-US')} tokens per request${m.maxOutputTokens ? ` and writes up to ${m.maxOutputTokens.toLocaleString('en-US')}` : ''}.${f?.nativeContext ? ` The upstream model card lists ${f.nativeContext}; SomeNodes serves a smaller window so the model fits on Macs.` : ''}` }]
     : []),
   { q: `Is ${m.shortName} available right now?`, a: `On ${checked} it was ${statusText}. How many Macs have it online changes through the day; check is_ready on ${SITE.apiBase}/models before sending real traffic, and keep a fallback provider.` },
-  { q: `Can I send private data to ${m.shortName} on Smarty Pants?`, a: 'Requests on the general network run on Macs other people own, and a serving Mac decrypts a request in memory to answer it. Keep secrets, personal and confidential data off the general network; companies can run work on their own Macs with a Group.' },
+  { q: `Can I send private data to ${m.shortName} on SomeNodes?`, a: 'Requests on the general network run on Macs other people own, and a serving Mac decrypts a request in memory to answer it. Keep secrets, personal and confidential data off the general network; companies can run work on their own Macs with a Group.' },
 ];
 
 const schema = {
@@ -75,8 +75,8 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
         <p class="eyebrow">{m.kindLabel} model</p>
         <h1>{m.shortName} on Apple silicon Macs</h1>
         <p class="status-line"><StatusBadge status={m.status} /></p>
-        <p class="lead">{m.short} Smarty Pants serves a pinned, quantized {m.served} build on qualified Macs with {m.minMemoryGB} GB of memory or more, through an OpenAI-compatible API.</p>
-        {onlyHostedDate && <p>As of {onlyHostedDate}, Smarty Pants is the only hosted API for {m.shortName}: neither the Hugging Face inference router nor OpenRouter lists a provider for it.</p>}
+        <p class="lead">{m.short} SomeNodes serves a pinned, quantized {m.served} build on qualified Macs with {m.minMemoryGB} GB of memory or more, through an OpenAI-compatible API.</p>
+        {onlyHostedDate && <p>As of {onlyHostedDate}, SomeNodes is the only hosted API for {m.shortName}: neither the Hugging Face inference router nor OpenRouter lists a provider for it.</p>}
         <div class="hero-actions">
           {canTry && <a class="btn btn-primary btn-lg" href={tryHref}>Try it free</a>}
           <a class={`btn ${canTry ? 'btn-secondary' : 'btn-primary'} btn-lg`} href={`${SITE.coreSite}/models/${m.id}`}>Live status and price</a>
@@ -95,14 +95,14 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
     <div class="container">
       <div class="section-head">
         <h2>{m.shortName} at a glance</h2>
-        <p>What Smarty Pants serves, from its public catalog, and what the model's developer publishes about it.</p>
+        <p>What SomeNodes serves, from its public catalog, and what the model's developer publishes about it.</p>
       </div>
       <dl class="specs">
         <div><dt>API name</dt><dd><code>{m.id}</code></dd></div>
         <div><dt>Endpoint</dt><dd>{m.endpoint}</dd></div>
         <div><dt>Build served</dt><dd>{m.served}{m.buildId ? ` (${m.buildId})` : ''}</dd></div>
         <div><dt>Mac memory needed</dt><dd>{m.minMemoryGB} GB or more</dd></div>
-        {(m.kind === 'text' || m.kind === 'embedding') && <div><dt>Context on Smarty Pants</dt><dd>{m.contextTokens.toLocaleString('en-US')} tokens</dd></div>}
+        {(m.kind === 'text' || m.kind === 'embedding') && <div><dt>Context on SomeNodes</dt><dd>{m.contextTokens.toLocaleString('en-US')} tokens</dd></div>}
         {m.kind === 'text' && <div><dt>Max output</dt><dd>{m.maxOutputTokens.toLocaleString('en-US')} tokens</dd></div>}
         {speed && <div><dt>Live speed</dt><dd>{speed.tps.toLocaleString('en-US')} tokens a second{speed.first ? `, first token in ${(speed.first / 1000).toFixed(1)} s` : ''} (on {checked})</dd></div>}
         {f?.developer && <div><dt>Developer</dt><dd>{f.developer}</dd></div>}
@@ -112,7 +112,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
         {f?.released && <div><dt>First released</dt><dd>{new Date(`${f.released}-15T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' })}</dd></div>}
         <div><dt>Status</dt><dd>{m.status === 'released' ? 'Released' : 'In testing, opens soon'}</dd></div>
       </dl>
-      <p class="footnote">Smarty Pants catalog checked {checked}.{speed ? ' Live speed is from the public catalog on that date and changes with the Mac serving your request.' : ''} Upstream facts from the developer's model card (sources below).</p>
+      <p class="footnote">SomeNodes catalog checked {checked}.{speed ? ' Live speed is from the public catalog on that date and changes with the Mac serving your request.' : ''} Upstream facts from the developer's model card (sources below).</p>
     </div>
   </section>
 
@@ -122,7 +122,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
         <h2>What {m.shortName} is good for</h2>
         {f?.strengths && <p>{f.strengths}</p>}
         {f?.uniqueFact && <p>{f.uniqueFact}</p>}
-        {m.kind === 'text' && f?.architecture?.includes('vision') && <p>The upstream model also accepts images. Smarty Pants serves it for text in, text out.</p>}
+        {m.kind === 'text' && f?.architecture?.includes('vision') && <p>The upstream model also accepts images. SomeNodes serves it for text in, text out.</p>}
       </div>
       <div class="grid">
         <div class="card">
@@ -142,7 +142,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
       <div class="container text-block">
         <h2>Measured on a real Mac</h2>
         <p>{m.bench.text}</p>
-        <p class="footnote">Measured {m.bench.date} by the Smarty Pants model factory. Full method and results: <a href={BENCH_URL}>Smarty Pants Mac benchmarks on Hugging Face</a>. Live speed depends on the Mac serving your request.</p>
+        <p class="footnote">Measured {m.bench.date} by the SomeNodes model factory. Full method and results: <a href={BENCH_URL}>SomeNodes Mac benchmarks on Hugging Face</a>. Live speed depends on the Mac serving your request.</p>
       </div>
     </section>
   )}
@@ -151,7 +151,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
     <div class="container">
       <div class="section-head">
         <h2>How to call {m.shortName}</h2>
-        <p>Smarty Pants works with OpenAI's libraries: change the base URL and the key, and keep the rest. Get a key at <a href={SITE.buyerCtaUrl}>smartypants.network/api</a>.</p>
+        <p>SomeNodes works with OpenAI's libraries: change the base URL and the key, and keep the rest. Get a key at <a href={SITE.buyerCtaUrl}>smartypants.network/api</a>.</p>
       </div>
       {python ? <pre class="code"><code>{python}</code></pre> : <p>The request format for image making will be in the <a href={`${SITE.coreSite}/docs/agents`}>agent kit and docs</a> when the model opens. Every image is labeled as made by AI, and the use rules forbid sexual content involving minors, sexual or nude images of real people, and deceptive fakes.</p>}
       <p class="footnote">Before sending real traffic, check <code>is_ready</code> for this model on <code>GET /v1/models</code>. A 429 or 503 means no Mac can take the request right now: wait the Retry-After seconds or use your fallback provider.</p>
@@ -163,7 +163,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
       <h2>More ways to use it</h2>
       <ul class="tick-list">
         {m.batchText && <li><strong>Batch at half price.</strong> {m.kind === 'text' ? `Work that can wait, like grading a test set or tagging a catalog, costs half: ${m.batchText}.` : `Embedding a whole library that can wait costs half: ${m.batchText}.`} <a href="/inference/batch-api/">How batches work</a></li>}
-        {m.kind === 'text' && <li><strong>From an agent's workspace.</strong> An agent in a Smarty Pants workspace calls this model with a key that is already there, capped at the budget you set. <a href="/workspaces/model-calls/">Model calls in workspaces</a></li>}
+        {m.kind === 'text' && <li><strong>From an agent's workspace.</strong> An agent in a SomeNodes workspace calls this model with a key that is already there, capped at the budget you set. <a href="/workspaces/model-calls/">Model calls in workspaces</a></li>}
         <li><strong>Free on your Group's Macs.</strong> Put your team's own Macs in a Group, and members' requests that those Macs answer cost nothing. <a href="/groups/">How Groups work</a></li>
       </ul>
     </div>
@@ -173,7 +173,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
     <div class="container">
       <div class="section-head">
         <h2>Which Macs can serve {m.shortName}</h2>
-        <p>Smarty Pants serves this model only on Macs with {m.minMemoryGB} GB of unified memory or more. These Apple silicon chips were sold with at least one memory size that big (memory options from Apple's tech specs).</p>
+        <p>SomeNodes serves this model only on Macs with {m.minMemoryGB} GB of unified memory or more. These Apple silicon chips were sold with at least one memory size that big (memory options from Apple's tech specs).</p>
       </div>
       <div class="table-wrap">
         <table>
@@ -199,10 +199,10 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
       <section class="sources stack-top" aria-labelledby="sources-heading">
         <h2 id="sources-heading">Sources</h2>
         <ol>
-          <li><a href={`${SITE.apiBase}/models`}>Smarty Pants: GET /v1/models (checked {checked})</a></li>
-          <li><a href={`${SITE.coreSite}/api`}>Smarty Pants: API page</a></li>
+          <li><a href={`${SITE.apiBase}/models`}>SomeNodes: GET /v1/models (checked {checked})</a></li>
+          <li><a href={`${SITE.coreSite}/api`}>SomeNodes: API page</a></li>
           {(f?.sources ?? []).map((s) => <li><a href={s.url}>{s.label}</a></li>)}
-          {m.bench && <li><a href={BENCH_URL}>Smarty Pants Mac benchmarks (Hugging Face)</a></li>}
+          {m.bench && <li><a href={BENCH_URL}>SomeNodes Mac benchmarks (Hugging Face)</a></li>}
         </ol>
       </section>
       {others.length > 0 && (

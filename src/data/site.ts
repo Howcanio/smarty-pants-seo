@@ -1,8 +1,8 @@
 const env = process.env;
 
-/** Facts about Smarty Pants used across the site. Keep in step with smartypants.network and docs/allowed-claims.md. */
+/** Facts about SomeNodes used across the site. Keep in step with smartypants.network and docs/allowed-claims.md. */
 export const SITE = {
-  name: 'Smarty Pants',
+  name: 'SomeNodes',
   domain: 'smartypants.network',
   operator: 'Howcan, Inc.',
   mailingAddress: { street: '50 6th Avenue', city: 'Brooklyn', region: 'NY', postalCode: '11217', country: 'US' },
@@ -87,7 +87,7 @@ export const GUIDE_LINKS = [
   { href: '/guides/make-money-with-an-idle-mac/', label: 'Make money with an idle Mac' },
   { href: '/guides/openai-compatible-api-explained/', label: 'OpenAI-compatible APIs explained' },
   { href: '/guides/decentralized-vs-centralized-inference/', label: 'Decentralized vs. centralized inference' },
-  { href: '/guides/apple-harbor-vs-smarty-pants/', label: 'Harbor vs. Smarty Pants' },
+  { href: '/guides/apple-harbor-vs-smarty-pants/', label: 'Harbor vs. SomeNodes' },
   { href: '/guides/llm-api-pricing-explained/', label: 'LLM API pricing explained' },
   { href: '/guides/ai-agent-sandboxes-explained/', label: 'AI agent sandboxes explained' },
 ];

@@ -1,23 +1,23 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "Smarty Pants vs. Darkbloom: AI on Apple Silicon Macs"
-description: "Smarty Pants and Darkbloom both run open models on independently owned Macs: listed prices, context, privacy approach and extras, checked 7 Dec 2026."
-h1: "Smarty Pants vs. Darkbloom"
+title: "SomeNodes vs. Darkbloom: AI on Apple Silicon Macs"
+description: "SomeNodes and Darkbloom both run open models on independently owned Macs: listed prices, context, privacy approach and extras, checked 7 Dec 2026."
+h1: "SomeNodes vs. Darkbloom"
 eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "darkbloom alternative"
 keywords: ["darkbloom alternative", "smarty pants vs darkbloom", "ai inference on macs", "decentralized inference apple silicon"]
-summary: "Darkbloom (Eigen Labs) and Smarty Pants (smartypants.network) both serve open models on Apple Silicon Macs that independent owners run. On 7 Dec 2026 Darkbloom listed lower per-token prices and longer context on the models both serve, through OpenRouter. Smarty Pants adds free use of your own or your Group's Macs, agent workspaces, a half-price batch API and an MCP server on the same account."
+summary: "Darkbloom (Eigen Labs) and SomeNodes (smartypants.network) both serve open models on Apple Silicon Macs that independent owners run. On 7 Dec 2026 Darkbloom listed lower per-token prices and longer context on the models both serve, through OpenRouter. SomeNodes adds free use of your own or your Group's Macs, agent workspaces, a half-price batch API and an MCP server on the same account."
 published: "2026-12-07"
 updated: "2026-12-07"
 readingMinutes: 4
 faqs:
-  - q: "Is Darkbloom cheaper than Smarty Pants?"
-    a: "Yes, on listed price for the models both serve on 7 Dec 2026. For example, gpt-oss-20b was $0.017 / $0.085 per million tokens on Darkbloom through OpenRouter and $0.03 / $0.15 on Smarty Pants."
+  - q: "Is Darkbloom cheaper than SomeNodes?"
+    a: "Yes, on listed price for the models both serve on 7 Dec 2026. For example, gpt-oss-20b was $0.017 / $0.085 per million tokens on Darkbloom through OpenRouter and $0.03 / $0.15 on SomeNodes."
   - q: "Can I use my own Macs?"
-    a: "On Smarty Pants, yes: put your Macs in a Group and members use them for AI for free, with work kept on the Group's Macs first. Group sign-up is invite only for now."
+    a: "On SomeNodes, yes: put your Macs in a Group and members use them for AI for free, with work kept on the Group's Macs first. Group sign-up is invite only for now."
   - q: "Which one is more private?"
-    a: "Both run requests on Macs other people own. Read each network's own privacy page before sending anything sensitive. On Smarty Pants, a serving Mac decrypts a request in memory to answer it; owners agree not to read requests and the app doesn't show them, which is a rule and a design, not a technical guarantee. For sensitive work, use your own or your Group's Macs."
+    a: "Both run requests on Macs other people own. Read each network's own privacy page before sending anything sensitive. On SomeNodes, a serving Mac decrypts a request in memory to answer it; owners agree not to read requests and the app doesn't show them, which is a rule and a design, not a technical guarantee. For sensitive work, use your own or your Group's Macs."
 related: ["/compare/", "/compare/smarty-pants-vs-openrouter/", "/compare/smarty-pants-vs-antseed/", "/guides/decentralized-vs-centralized-inference/"]
 sources:
   - label: "OpenRouter: Darkbloom provider page (read 7 Dec 2026)"
@@ -26,17 +26,17 @@ sources:
     url: "https://www.theregister.com/ai-and-ml/2026/08/24/conjure-cash-with-old-macs-by-linking-them-to-ai-inference-borg/5292002"
   - label: "Bankless: Eigen Labs is turning idle Macs into a private AI network"
     url: "https://www.bankless.com/read/eigen-labs-is-turning-idle-macs-into-a-private-ai-network"
-  - label: "Smarty Pants: GET /v1/models (read 7 Dec 2026)"
+  - label: "SomeNodes: GET /v1/models (read 7 Dec 2026)"
     url: "https://smartypants.network/v1/models"
 ---
 
-**Smarty Pants (smartypants.network) and Darkbloom both run open AI models on Apple Silicon Macs that independent owners make available; Darkbloom listed lower prices on 7 Dec 2026, and Smarty Pants adds free use of your own Macs, agent workspaces and batch jobs on one account.**
+**SomeNodes (smartypants.network) and Darkbloom both run open AI models on Apple Silicon Macs that independent owners make available; Darkbloom listed lower prices on 7 Dec 2026, and SomeNodes adds free use of your own Macs, agent workspaces and batch jobs on one account.**
 
 ## Prices on the models both serve
 
 Per million tokens, input / output, listed on 7 Dec 2026.
 
-| Model | Darkbloom (via OpenRouter) | Smarty Pants |
+| Model | Darkbloom (via OpenRouter) | SomeNodes |
 |---|---|---|
 | gpt-oss-20b | $0.017 / $0.085 | $0.03 / $0.15 |
 | Qwen3.5 9B | $0.076 / $0.112 | $0.10 / $0.15 |
@@ -45,7 +45,7 @@ Per million tokens, input / output, listed on 7 Dec 2026.
 
 ## How they differ
 
-| | Darkbloom | Smarty Pants |
+| | Darkbloom | SomeNodes |
 |---|---|---|
 | Who runs it | Eigen Labs | Howcan, Inc. |
 | How you call it | Through OpenRouter | Its own OpenAI-compatible API at smartypants.network/v1, plus Claude Messages and Responses formats; 11 models listed on 7 Dec 2026 |
@@ -58,7 +58,7 @@ Per million tokens, input / output, listed on 7 Dec 2026.
 
 - **Lowest price per token on a model both serve:** Darkbloom, on 7 Dec 2026.
 - **Long context:** Darkbloom's OpenRouter listings.
-- **Free AI on Macs you or your team already own:** Smarty Pants Groups.
-- **An agent that needs models, a sandbox and batch jobs on one key and one spending limit:** Smarty Pants.
+- **Free AI on Macs you or your team already own:** SomeNodes Groups.
+- **An agent that needs models, a sandbox and batch jobs on one key and one spending limit:** SomeNodes.
 
 Both change often. Check the sources above on the day you buy.

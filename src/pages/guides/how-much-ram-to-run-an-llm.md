@@ -7,7 +7,7 @@ eyebrow: "Guide"
 audience: "both"
 primaryKeyword: "how much ram to run an llm"
 keywords: ["how much ram to run an llm", "llm memory requirements", "vram for llm", "mac unified memory llm", "4-bit model size", "kv cache memory"]
-summary: "Estimate the weights first: parameters × bits per weight ÷ 8 gives bytes. A 4-bit MLX build uses about 4.5 bits per weight once group scales are counted, so a 27-billion-parameter model is about 16 GB on disk. Then add the KV cache, which grows with prompt length, and leave room for macOS. In Smarty Pants measurements, Qwen 3.8 27B peaked at 18.26 GB, which is why it needs a 32 GB Mac."
+summary: "Estimate the weights first: parameters × bits per weight ÷ 8 gives bytes. A 4-bit MLX build uses about 4.5 bits per weight once group scales are counted, so a 27-billion-parameter model is about 16 GB on disk. Then add the KV cache, which grows with prompt length, and leave room for macOS. In SomeNodes measurements, Qwen 3.8 27B peaked at 18.26 GB, which is why it needs a 32 GB Mac."
 published: "2026-11-09"
 updated: "2026-11-09"
 readingMinutes: 7
@@ -15,7 +15,7 @@ faqs:
   - q: "How much RAM does a 7B or 8B model need?"
     a: "At 4-bit, the weights are roughly 4 to 5 GB, so a 16 GB Mac usually has room for the model, a few thousand tokens of context and macOS. At 16-bit the same model needs more than 14 GB for weights alone."
   - q: "Is 16 GB of unified memory enough for an LLM?"
-    a: "For small models, yes. Smarty Pants lists 16 GB+ as the minimum for Qwen3.5-4B and Qwen3.5-9B, and measured Qwen3.5-4B at 4.13 GB peak on a 4,096-token prompt."
+    a: "For small models, yes. SomeNodes lists 16 GB+ as the minimum for Qwen3.5-4B and Qwen3.5-9B, and measured Qwen3.5-4B at 4.13 GB peak on a 4,096-token prompt."
   - q: "Why does a model use more memory than its file size?"
     a: "The running model also needs a KV cache for the prompt and answer, plus working buffers. The cache grows with context length, so long prompts raise peak memory."
   - q: "Can the Mac's GPU use all of its unified memory?"
@@ -24,7 +24,7 @@ faqs:
     a: "Not for storage. All experts must be in memory, so Qwen3.6-35B-A3B still needs room for all 35 billion parameters even though only about 3 billion are active per token."
 related: ["/guides/how-to-run-an-llm-on-a-mac/", "/guides/what-is-mlx/", "/guides/mac-mini-for-ai/", "/ai-models/", "/macs/", "/inference/"]
 sources:
-  - label: "Smarty Pants: Mac benchmarks dataset (README)"
+  - label: "SomeNodes: Mac benchmarks dataset (README)"
     url: "https://huggingface.co/datasets/smartypantsnet/mac-benchmarks"
   - label: "ml-explore: mlx.core.quantize docstring (quantization modes table)"
     url: "https://github.com/ml-explore/mlx/blob/main/python/src/ops.cpp"
@@ -54,7 +54,7 @@ sources:
     url: "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
   - label: "Hugging Face: 4-bit MLX builds (mlx-community/Qwen3.8-27B-4bit, Qwen3.6-35B-A3B-4bit, gpt-oss-20b-MXFP4-Q8; lmstudio-community/Qwen3.5-9B-MLX-4bit)"
     url: "https://huggingface.co/mlx-community"
-  - label: "Smarty Pants: live models and prices (/v1/models)"
+  - label: "SomeNodes: live models and prices (/v1/models)"
     url: "https://smartypants.network/v1/models"
 ---
 
@@ -96,9 +96,9 @@ sudo sysctl iogpu.wired_limit_mb=N
 
 N should be larger than the model in megabytes but smaller than the Mac's memory. Raising it leaves less memory for macOS and your apps, so keep headroom.
 
-## How much memory does each Smarty Pants model need?
+## How much memory does each SomeNodes model need?
 
-The table shows the minimum Mac memory Smarty Pants lists for each model, the estimated 4-bit weight size, a public 4-bit MLX download for comparison, and measured peak memory where the [Smarty Pants Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) have one. Peak memory was measured during a 4,096-token prompt unless noted.
+The table shows the minimum Mac memory SomeNodes lists for each model, the estimated 4-bit weight size, a public 4-bit MLX download for comparison, and measured peak memory where the [SomeNodes Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) have one. Peak memory was measured during a 4,096-token prompt unless noted.
 
 | Model | Parameters | 4-bit estimate | Public MLX file | Measured peak (Mac, date) | Minimum Mac memory |
 |---|---|---|---|---|---|
@@ -115,14 +115,14 @@ The table shows the minimum Mac memory Smarty Pants lists for each model, the es
 Notes on the table:
 
 - Parameter counts come from the safetensors metadata of each base model on Hugging Face ([Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B), [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Nanbeige4.3-33B](https://huggingface.co/Nanbeige/Nanbeige4.3-33B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B)). Active parameter counts are from the model cards.
-- OpenAI says gpt-oss-20b was post-trained with MXFP4 quantization of its expert weights so it can "run within 16GB of memory" ([model card](https://huggingface.co/openai/gpt-oss-20b)). Smarty Pants asks for 24 GB+ to leave room for context and macOS.
+- OpenAI says gpt-oss-20b was post-trained with MXFP4 quantization of its expert weights so it can "run within 16GB of memory" ([model card](https://huggingface.co/openai/gpt-oss-20b)). SomeNodes asks for 24 GB+ to leave room for context and macOS.
 - Peak memory depends on the prompt. The same Qwen 3.8 27B build peaked at 15.80 GB in a separate math test on 6 Nov 2026, and Qwen3.5-4B at 2.90 GB on 5 Nov 2026.
-- Smarty Pants serves each model as a named build; the exact build and quantization are in [`/v1/models`](https://smartypants.network/v1/models). The public files above are for comparison only.
+- SomeNodes serves each model as a named build; the exact build and quantization are in [`/v1/models`](https://smartypants.network/v1/models). The public files above are for comparison only.
 
 For which chips come with which memory, see the [Macs](/macs/) pages.
 
 ## What if the model doesn't fit?
 
-Pick a smaller model, a lower-bit build, or a shorter context, or run it somewhere else. The [Smarty Pants benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) found that below 4 bits "quality drops sharply" for Qwen3.5-4B, so 4-bit is a sensible floor for most chat use.
+Pick a smaller model, a lower-bit build, or a shorter context, or run it somewhere else. The [SomeNodes benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) found that below 4 bits "quality drops sharply" for Qwen3.5-4B, so 4-bit is a sensible floor for most chat use.
 
-If you would rather not buy more memory, a hosted API runs the model for you. [Smarty Pants](/inference/) serves these models from idle Apple Silicon Macs through an OpenAI-compatible API, priced per token. [[API_ACCESS]]
+If you would rather not buy more memory, a hosted API runs the model for you. [SomeNodes](/inference/) serves these models from idle Apple Silicon Macs through an OpenAI-compatible API, priced per token. [[API_ACCESS]]

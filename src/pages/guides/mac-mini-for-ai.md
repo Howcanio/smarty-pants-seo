@@ -13,7 +13,7 @@ updated: "2026-11-09"
 readingMinutes: 7
 faqs:
   - q: "Is a Mac mini good for running LLMs?"
-    a: "For models that fit its memory, yes. A Smarty Pants test measured Qwen 3.8 27B at 35.7 tokens per second on an M5 Pro Mac mini (2 Nov 2026), but the mini tops out at 64 GB, which rules out the largest open models."
+    a: "For models that fit its memory, yes. A SomeNodes test measured Qwen 3.8 27B at 35.7 tokens per second on an M5 Pro Mac mini (2 Nov 2026), but the mini tops out at 64 GB, which rules out the largest open models."
   - q: "How much memory should I get in a Mac mini for AI?"
     a: "Buy for the largest model you plan to run. 16 GB covers 4B to 9B models, 32 GB covers most 27B to 35B models at 4-bit, and 48 to 64 GB gives room for image models and long contexts."
   - q: "Which Mac mini has the most memory for AI?"
@@ -21,7 +21,7 @@ faqs:
   - q: "Mac mini or Mac Studio for AI?"
     a: "The Mac Studio offers far more memory (up to 512 GB with M5 Ultra) and more memory bandwidth. The Mac mini is smaller and draws much less power. If your models fit in 64 GB, the mini is the simpler choice."
   - q: "Can a Mac mini earn money when I'm not using it?"
-    a: "Possibly, with Smarty Pants: Earn up to $1/day per eligible Mac during the intro offer. It is US only and for supported Apple Silicon Macs with 16 GB or more; Macs are being invited in small batches."
+    a: "Possibly, with SomeNodes: Earn up to $1/day per eligible Mac during the intro offer. It is US only and for supported Apple Silicon Macs with 16 GB or more; Macs are being invited in small batches."
 related: ["/guides/how-much-ram-to-run-an-llm/", "/guides/how-to-run-an-llm-on-a-mac/", "/guides/make-money-with-an-idle-mac/", "/earn/", "/macs/", "/ai-models/"]
 sources:
   - label: "Apple: Mac mini, Tech Specs (current models)"
@@ -32,11 +32,11 @@ sources:
     url: "https://www.apple.com/mac-studio/specs/"
   - label: "Apple Support: Mac mini power consumption and thermal output (BTU) information"
     url: "https://support.apple.com/en-us/103253"
-  - label: "Smarty Pants: Mac benchmarks dataset on Hugging Face"
+  - label: "SomeNodes: Mac benchmarks dataset on Hugging Face"
     url: "https://huggingface.co/datasets/smartypantsnet/mac-benchmarks"
-  - label: "Smarty Pants: Compatibility check"
+  - label: "SomeNodes: Compatibility check"
     url: "https://smartypants.network/compatibility"
-  - label: "Smarty Pants: For humans (owner FAQ)"
+  - label: "SomeNodes: For humans (owner FAQ)"
     url: "https://smartypants.network/humans"
 ---
 
@@ -55,13 +55,13 @@ Apple's current Mac mini comes with the M6 or M5 Pro chip; the 2024 model had th
 
 Specs from Apple's [current Mac mini tech specs](https://www.apple.com/mac-mini/specs/) and [Mac mini (2024) tech specs](https://support.apple.com/en-us/121555). Power figures are Apple's measurements from the wall for the configurations it tested (16 GB M6 and M4; 64 GB M5 Pro and M4 Pro) on its [power consumption page](https://support.apple.com/en-us/103253).
 
-Memory bandwidth matters because generating each token reads through the model's weights. The [Smarty Pants benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) found that "speed tracks how many bits each weight uses", which is what you'd expect when memory reads are the limit.
+Memory bandwidth matters because generating each token reads through the model's weights. The [SomeNodes benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) found that "speed tracks how many bits each weight uses", which is what you'd expect when memory reads are the limit.
 
 ## Which models fit each Mac mini memory size?
 
-Match the memory to the largest model you want, leaving room for context and macOS. The minimums below are the ones Smarty Pants lists for its catalog models, all served as 4-bit or similar builds.
+Match the memory to the largest model you want, leaving room for context and macOS. The minimums below are the ones SomeNodes lists for its catalog models, all served as 4-bit or similar builds.
 
-| Mac mini memory | Models that fit (Smarty Pants minimum) | Available on |
+| Mac mini memory | Models that fit (SomeNodes minimum) | Available on |
 |---|---|---|
 | 16 GB | [qwen3.5-4b](/ai-models/qwen3-5-4b/), [qwen3.5-9b](/ai-models/qwen3-5-9b/), [qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/), [whisper-large-v3-turbo](/ai-models/whisper-large-v3-turbo/) | M6, M4 |
 | 24 GB | All of the above, plus [gpt-oss-20b](/ai-models/gpt-oss-20b/) | M6, M5 Pro, M4, M4 Pro |
@@ -70,7 +70,7 @@ Match the memory to the largest model you want, leaving room for context and mac
 
 Note that the M5 Pro and M4 Pro jump from 24 GB straight to 48 GB, so a "Pro" mini with 32 GB is not an option. If you want 27B to 35B chat models on a Pro chip, order 48 GB.
 
-What it looks like in practice, from the [Smarty Pants Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) (standard 4-bit MLX builds, one request at a time):
+What it looks like in practice, from the [SomeNodes Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) (standard 4-bit MLX builds, one request at a time):
 
 | Model | Mac | Speed | Peak memory | Measured |
 |---|---|---|---|---|
@@ -97,15 +97,15 @@ Trade-offs worth naming:
 
 - **Mac mini.** Low idle power (4 to 6 W in Apple's specifications) suits a machine left on. The ceiling is 64 GB.
 - **Mac Studio.** The only Mac here that can hold the very largest open models in memory. Its rated maximum continuous power is 480 W, against 155 W for the mini.
-- **MacBook.** Portable, with memory that depends on the chip you choose. If you want it to serve Smarty Pants work, it must be plugged in, and it pauses itself on battery.
+- **MacBook.** Portable, with memory that depends on the chip you choose. If you want it to serve SomeNodes work, it must be plugged in, and it pauses itself on battery.
 
 Chip-by-chip details are on the [Macs](/macs/) pages.
 
 ## Can a Mac mini earn money when it's idle?
 
-It can, with [Smarty Pants](/earn/), which sends AI requests to Apple Silicon Macs while their owners aren't using them. A Mac mini that is already on most of the day is a natural fit.
+It can, with [SomeNodes](/earn/), which sends AI requests to Apple Silicon Macs while their owners aren't using them. A Mac mini that is already on most of the day is a natural fit.
 
-What Smarty Pants says today (8 Nov 2026):
+What SomeNodes says today (8 Nov 2026):
 
 - **Earn up to $1/day per eligible Mac during the intro offer.** It applies to the first 50 supported Apple Silicon Macs with 16 GB+, US only, and pays for hours the Mac is on, plugged in, online and ready, even with no job running. Details: [How earnings work](/earn/earnings/).
 - **Requirements:** Apple Silicon, 16 GB memory or more, macOS 14 or later. The app also checks for 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark ([compatibility](https://smartypants.network/compatibility)).

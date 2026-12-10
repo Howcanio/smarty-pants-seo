@@ -303,7 +303,7 @@
     "released": "2025-08",
     "license": "Apache-2.0",
     "strengths": "Makes short video clips from a text prompt in 3 steps instead of dozens, which makes it practical on a Mac.",
-    "uniqueFact": "Trained at 704x1280; Smarty Pants serves 480p clips (832x480 or 480x832).",
+    "uniqueFact": "Trained at 704x1280; SomeNodes serves 480p clips (832x480 or 480x832).",
     "sources": [
       {
         "label": "Hugging Face: FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers model card",
