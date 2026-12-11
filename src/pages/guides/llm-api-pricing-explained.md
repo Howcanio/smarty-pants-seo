@@ -13,7 +13,7 @@ updated: "2026-12-11"
 readingMinutes: 8
 faqs:
   - q: "What is the cheapest API for open-source LLMs?"
-    a: "It depends on the model and on how much input versus output you use. On 22 Nov 2026, SomeNodes and the lowest-priced OpenRouter routes for gpt-oss-20b, Qwen3.5 9B and Qwen3.8 27B were within a few cents per million tokens of each other. Compare the same model and build on the same day, and use batch pricing if your work can wait."
+    a: "It depends on the model and on how much input versus output you use. On 10–11 Dec 2026, SomeNodes and the lowest-priced OpenRouter routes for gpt-oss-20b, Qwen3.5 9B and Qwen3.8 27B were within a few cents per million input tokens of each other; output prices differed more for Qwen3.8 27B. Compare the same model and build on the same day, and use batch pricing if your work can wait."
   - q: "How is LLM API pricing calculated?"
     a: "Cost equals input tokens times the input price plus output tokens times the output price. Prices are usually quoted per million tokens, so divide your token counts by 1,000,000 first."
   - q: "Does output cost more than input?"
@@ -23,7 +23,7 @@ faqs:
   - q: "How much does an embeddings API cost?"
     a: "Embeddings charge for input tokens only. smartypants/qwen3-embedding-0.6b listed $0.01 per million input tokens on 8 Nov 2026."
   - q: "Is the same open model the same price everywhere?"
-    a: "No. On 9 Nov 2026, published input prices for Qwen3.5 9B ranged from $0.059 to $0.17 per million tokens across providers, and builds, context limits and capacity differ too."
+    a: "No. On 10 Dec 2026, listed input prices for Qwen3.5 9B on OpenRouter ranged from $0.0425 to $0.17 per million tokens across providers and service tiers, and builds, context limits and capacity differ too."
   - q: "Where can I see current SomeNodes prices?"
     a: "On https://smartypants.network/v1/models, which lists the per-token price for every model, and on the pricing page at /inference/pricing/."
 related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/ai-models/qwen3-5-9b/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
@@ -38,9 +38,9 @@ sources:
     url: "https://smartypants.network/v1/models"
   - label: "SomeNodes: Agent kit and docs (CPU job prices)"
     url: "https://smartypants.network/docs/agents"
-  - label: "OpenRouter: Qwen3.5-9B (checked 9 Nov 2026)"
+  - label: "OpenRouter: Qwen3.5-9B (checked 10 Dec 2026)"
     url: "https://openrouter.ai/qwen/qwen3.5-9b"
-  - label: "Together AI: Pricing (checked 9 Nov 2026)"
+  - label: "Together AI: Pricing (checked 10 Dec 2026)"
     url: "https://www.together.ai/pricing"
 ---
 
@@ -95,33 +95,33 @@ Cost = (2.0 × input price per M) + (0.5 × output price per M).
 | Provider | Build | Context | Input / output per M | Calculation | Total | Price checked |
 |---|---|---|---|---|---|---|
 | SomeNodes (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 11 Dec 2026, [/v1/models](https://smartypants.network/v1/models) |
-| Together AI (Qwen3.5 9B) | Not checked; may differ | Not checked | $0.17 / $0.25 | 2.0 × 0.17 + 0.5 × 0.25 | $0.465 | 9 Nov 2026, [together.ai/pricing](https://www.together.ai/pricing) |
-| OpenRouter (Qwen3.5-9B, lowest listed route) | Varies by route: bf16, fp8 or fp4 | 262,144 tokens | $0.059 / $0.086 | 2.0 × 0.059 + 0.5 × 0.086 | $0.161 | 9 Nov 2026, [openrouter.ai](https://openrouter.ai/qwen/qwen3.5-9b) |
+| Together AI (Qwen3.5 9B) | Not checked; may differ | Not checked | $0.17 / $0.25 | 2.0 × 0.17 + 0.5 × 0.25 | $0.465 | 10 Dec 2026, [together.ai/pricing](https://www.together.ai/pricing) |
+| OpenRouter (Qwen3.5-9B, lowest listed route: Prime Intellect, Flex tier) | Varies by route | 262,144 tokens | $0.0425 / $0.0625 | 2.0 × 0.0425 + 0.5 × 0.0625 | $0.116 | 10 Dec 2026, [openrouter.ai](https://openrouter.ai/qwen/qwen3.5-9b) |
 
-The three rows are the same model name but not the same build, so this is a price comparison, not a like-for-like quality comparison. In this example, the lowest OpenRouter route on 9 Nov cost less than SomeNodes, and Together costs more. SomeNodes sets each price at the median of the sellers it can find on the day it checks, so some sellers are cheaper and some cost more. The totals are small either way. What usually decides it is everything else:
+The three rows are the same model name but not the same build, so this is a price comparison, not a like-for-like quality comparison. In this example, the lowest OpenRouter route on 10 Dec cost less than SomeNodes, and Together costs more. SomeNodes sets each price at the median of the sellers it can find on the day it checks, so some sellers are cheaper and some cost more. The totals are small either way. What usually decides it is everything else:
 
-- **Build.** SomeNodes serves a pinned 4-bit MLX build (`build_id` `qwen3.5-9b-mlx-4bit-r938d891`). OpenRouter's provider list on 9 Nov 2026 showed bf16, fp8 and fp4 routes. Different builds can give different answers.
+- **Build.** SomeNodes serves a pinned 4-bit MLX build (`build_id` `qwen3.5-9b-mlx-4bit-r938d891`). OpenRouter's provider list showed bf16, fp8 and fp4 routes when we first checked on 9 Nov 2026, and routes differ in build. Different builds can give different answers.
 - **Context.** SomeNodes lists 16,384 tokens of context for this model. OpenRouter lists 262,144. If your documents are longer than the context, the cheaper price doesn't help.
 - **Capacity.** Check `is_ready` on SomeNodes before sending traffic, and keep a fallback.
 - **Prices move.** The lowest OpenRouter price for this model changed during the day we checked it. Re-check every provider's own page on the day you compare.
 
 ## Which API is cheapest for popular open models?
 
-**It depends on the model, and the gap is often a few cents per million tokens, so compare the exact model and build on the same day.** Here is one snapshot of SomeNodes listed prices (11 Dec 2026) next to the lowest-priced route (22 Nov 2026) [OpenRouter](https://openrouter.ai/) listed for the same model:
+**It depends on the model, and the gap is often a few cents per million tokens, so compare the exact model and build on the same day.** Here is one snapshot of SomeNodes listed prices (11 Dec 2026) next to the lowest-priced route (10 Dec 2026) [OpenRouter](https://openrouter.ai/) listed for the same model:
 
 | Model | SomeNodes, input / output per M | Lowest OpenRouter route, input / output per M | Builds |
 |---|---|---|---|
-| gpt-oss-20b | $0.03 / $0.15 | $0.017 / $0.085 (Darkbloom) | Ours 4-bit MLX; that route fp8 |
-| Qwen3.5 9B | $0.10 / $0.15 | $0.08 / $0.12 (DeepInfra) | Ours 4-bit MLX; that route bf16 |
-| Qwen3.8 27B | $0.21 / $2.10 | $0.035 / $1.50 (Darkbloom); $0.039 / $1.25 (Chutes) | Ours 4-bit MLX; those routes fp4 and fp8 |
+| gpt-oss-20b | $0.03 / $0.15 | $0.017 / $0.085 (Darkbloom) | Ours 4-bit MLX; that route's build not checked |
+| Qwen3.5 9B | $0.10 / $0.15 | $0.0425 / $0.0625 (Prime Intellect, Flex tier) | Ours 4-bit MLX; that route's build not checked |
+| Qwen3.8 27B | $0.21 / $2.10 | $0.034 / $1.44 (Chutes); $0.175 / $1.05 (StreamLake) | Ours 4-bit MLX; those routes' builds not checked |
 
-So on these models the cheapest route is cheaper than SomeNodes, which charges the median seller's price; how much depends on whether your job is mostly input or mostly output. Three things matter more than the headline price:
+So on these models the cheapest route is cheaper than SomeNodes, which set its price at the median seller's price on 23 Nov 2026; how much depends on whether your job is mostly input or mostly output. Three things matter more than the headline price:
 
 - **Same build?** A 4-bit build and a bf16 build of the same model are not the same thing. SomeNodes names its exact build in `build_id` on [/v1/models](https://smartypants.network/v1/models).
 - **Enough context?** SomeNodes lists 16,384 tokens of context for these three models. Many routes list far more.
 - **Batch discount.** SomeNodes batches cost half the normal per-token price, if your work can wait. See the [batch API](/inference/batch-api/).
 
-Sources: SomeNodes [/v1/models](https://smartypants.network/v1/models) and OpenRouter's provider lists for [gpt-oss-20b](https://openrouter.ai/openai/gpt-oss-20b), [Qwen3.5 9B](https://openrouter.ai/qwen/qwen3.5-9b) and [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b), all checked 22 Nov 2026.
+Sources: SomeNodes [/v1/models](https://smartypants.network/v1/models) and OpenRouter's provider lists for [gpt-oss-20b](https://openrouter.ai/openai/gpt-oss-20b), [Qwen3.5 9B](https://openrouter.ai/qwen/qwen3.5-9b) and [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b), all checked 10 Dec 2026.
 
 ## How do I estimate my own cost?
 

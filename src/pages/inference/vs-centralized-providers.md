@@ -17,7 +17,7 @@ faqs:
   - q: "What does SomeNodes do differently?"
     a: "It serves one exact, pinned build of each open model, named in build_id and quantization on /v1/models, on Macs that owners run. Teams can also put their own Macs in a Group, which is invite only for now."
   - q: "Does SomeNodes offer an SLA?"
-    a: "No. SomeNodes does not offer capacity or latency guarantees, and availability changes hour to hour. Some centralized providers sell reserved capacity with SLAs; Together AI's pricing page listed this when we checked it on 9 Nov 2026."
+    a: "No. SomeNodes does not offer capacity or latency guarantees, and availability changes hour to hour. Some centralized providers sell reserved capacity with SLAs; Together AI's pricing page still listed this when we rechecked it on 10 Dec 2026."
   - q: "How does OpenRouter differ from SomeNodes?"
     a: "OpenRouter is a router: its docs say it gives access to hundreds of models through one endpoint and routes each request across providers by price, throughput, latency and reliability. SomeNodes serves its own catalog on Macs, one pinned build per model."
   - q: "Is SomeNodes cheaper than Groq?"
@@ -38,11 +38,11 @@ sources:
     url: "https://openrouter.ai/docs/quickstart"
   - label: "OpenRouter: Provider routing (checked 9 Nov 2026)"
     url: "https://openrouter.ai/docs/features/provider-routing"
-  - label: "Together AI: Pricing (checked 9 Nov 2026)"
+  - label: "Together AI: Pricing (checked 10 Dec 2026)"
     url: "https://www.together.ai/pricing"
   - label: "Fireworks AI: Pricing (checked 9 Nov 2026)"
     url: "https://fireworks.ai/pricing"
-  - label: "GroqCloud: Supported models (checked 9 Nov 2026)"
+  - label: "GroqCloud: Supported models (checked 10 Dec 2026)"
     url: "https://console.groq.com/docs/models"
   - label: "GroqCloud: OpenAI compatibility (checked 9 Nov 2026)"
     url: "https://console.groq.com/docs/openai"
@@ -80,7 +80,7 @@ Capacity, guarantees, model size and context length. If you need any of these, a
 |---|---|---|
 | Reserved capacity and SLAs | Together AI sells Provisioned Throughput, "token-based capacity with SLAs" ([pricing](https://www.together.ai/pricing)). | No capacity or latency guarantees. A 429 or 503 means no Mac is free. |
 | Frontier-size models | Together AI's [pricing page](https://www.together.ai/pricing) lists models such as Muse Spark Open 816B A42B. | Largest chat model listed is 35B (Qwen3.6 35B-A3B). |
-| Long context | Groq lists 131,072-token context windows for gpt-oss-20b and Qwen3.8 27B ([models](https://console.groq.com/docs/models)). | 16,384 tokens for most chat models; 98,304 for Qwen3.6 35B-A3B. |
+| Long context | Groq lists 131,072-token context windows for gpt-oss-20b and Qwen3.8 27B ([models](https://console.groq.com/docs/models), checked 10 Dec 2026). | 16,384 tokens for most chat models; 98,304 for Qwen3.6 35B-A3B. |
 | Data controls | Fireworks lists "Zero data retention by default" ([pricing](https://fireworks.ai/pricing)). | Requests run on Macs other people own; don't send sensitive data on the general network. |
 | Automatic fallback | OpenRouter's [quickstart](https://openrouter.ai/docs/quickstart) says it "handles fallbacks automatically" across providers. | No built-in fallback to another provider; keep your own. |
 
@@ -90,10 +90,10 @@ SomeNodes' own guidance agrees: it is not a fit yet for work that needs a fronti
 
 On the dates shown, SomeNodes listed lower prices than Groq for all three. The builds are not the same, so read the build and context columns too. These are listed prices on the dates shown, not a promise. Always check both price pages before you decide.
 
-| Model | SomeNodes listed price (11 Dec 2026) | Groq listed price (checked 9 Nov 2026) | Build: SomeNodes / Groq | Context or file limit: SomeNodes / Groq |
+| Model | SomeNodes listed price (11 Dec 2026) | Groq listed price (checked 10 Dec 2026) | Build: SomeNodes / Groq | Context or file limit: SomeNodes / Groq |
 |---|---|---|---|---|
 | Qwen3.8 27B | $0.21 in / $2.10 out per M tokens (Live) | $0.80 in / $4.00 out per M tokens (Groq "preview" model) | 3.8-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
-| gpt-oss-20b | $0.03 in / $0.15 out per M tokens (Live) | $0.075 in / $0.30 out per M tokens | 4-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
+| gpt-oss-20b | $0.03 in / $0.15 out per M tokens (Live) | $0.17 in / $0.36 out per M tokens | 4-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
 | Whisper large-v3 turbo | about $0.011 an hour of audio (Switched off for now) | $0.04 an hour of audio | Core ML / not stated | 25 MB / 100 MB max file |
 
 Sources: [SomeNodes /v1/models](https://smartypants.network/v1/models), [SomeNodes API guide](https://smartypants.network/api), [GroqCloud supported models](https://console.groq.com/docs/models). Groq does not state the quantization of its builds. SomeNodes names the build it serves for each model, and its chat models are quantized MLX builds. So the models in each row are not the same build, and the context windows differ. For more on comparing token prices, see [LLM API pricing explained](/guides/llm-api-pricing-explained/) and [/inference/pricing/](/inference/pricing/).

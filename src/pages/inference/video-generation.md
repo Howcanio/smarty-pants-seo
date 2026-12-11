@@ -22,7 +22,7 @@ faqs:
   - q: "Are there content rules?"
     a: "Yes. No sexual content involving minors, no sexual or nude video of real people, no fakes meant to fool people. Prompts are checked on the Mac before generation, and every clip is labeled as AI-made."
   - q: "How does the price compare?"
-    a: "On 19 Nov 2026 DeepInfra listed the same model at $0.0225 for a 5 second 720p clip and half that at 480p, and fal listed $0.0125 for a 480p clip. SomeNodes is $0.0125, the median of the 480p sellers we checked on 23 Nov 2026."
+    a: "On 10 Dec 2026 DeepInfra listed the same model at $0.0225 for a 5 second 720p clip and half that at 480p, and fal listed $0.0125 for a 480p clip. SomeNodes is $0.0125, the median of the 480p sellers we found on 23 Nov 2026 (fal and DeepInfra were unchanged when rechecked on 10 Dec 2026)."
 related: ["/ai-models/wan2-2-5b-video/", "/inference/image-generation-api/", "/inference/", "/pricing/"]
 sources:
   - label: "SomeNodes: llms.txt (Video)"
