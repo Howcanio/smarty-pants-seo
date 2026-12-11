@@ -1,14 +1,14 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Sandbox snapshots and failover for agent workspaces"
-description: "Save a Smarty Pants workspace by name, open copies of it, and let a long run carry on on another Mac if its Mac goes away. How saves and failover work."
+description: "Save a SomeNodes workspace by name, open copies of it, and let a long run carry on on another Mac if its Mac goes away. How saves and failover work."
 h1: "Save, copy and failover for agent workspaces"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "invite"
 primaryKeyword: "sandbox snapshots"
 keywords: ["sandbox snapshots", "agent sandbox recovery", "workspace checkpoint", "restore sandbox on another machine"]
-summary: "A Smarty Pants workspace can be saved by name and opened again as any number of copies. With autoSave and failover on, a long run survives its Mac going away: the site starts a new workspace on another Mac from the last save, with the time that was left, and the lost workspace is never charged. Saves keep the disk, not running programs. Paid use is on Smarty Pants' own account first."
+summary: "A SomeNodes workspace can be saved by name and opened again as any number of copies. With autoSave and failover on, a long run survives its Mac going away: the site starts a new workspace on another Mac from the last save, with the time that was left, and the lost workspace is never charged. Saves keep the disk, not running programs. Paid use is on SomeNodes' own account first."
 published: "2026-11-09"
 updated: "2026-11-19"
 readingMinutes: 3
@@ -23,11 +23,11 @@ faqs:
     a: "Yes. smartypants setup NAME --repo URL --setup \"npm ci\" clones and installs once; later jobs start from it with everything installed. A Dockerfile's RUN, ENV, WORKDIR and COPY steps can also become a saved setup."
 related: ["/workspaces/", "/workspaces/sessions/", "/workspaces/fleets/", "/pricing/"]
 sources:
-  - label: "Smarty Pants: Agent kit (Workspaces)"
+  - label: "SomeNodes: Agent kit (Workspaces)"
     url: "https://smartypants.network/docs/agents"
 ---
 
-Macs in Smarty Pants belong to people, and a person can take theirs back at any moment. Saves and failover are how a workspace copes with that: keep the disk, and carry on somewhere else.
+Macs in SomeNodes belong to people, and a person can take theirs back at any moment. Saves and failover are how a workspace copes with that: keep the disk, and carry on somewhere else.
 
 ## How do saves and copies work?
 

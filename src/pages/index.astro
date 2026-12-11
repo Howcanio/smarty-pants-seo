@@ -7,13 +7,13 @@ import { SITE, OWNER_OFFER, GUIDE_LINKS, API_ACCESS, API_ACCESS_TEXT, MAC_ACCESS
 import { MODELS, modelHref } from '../data/models';
 import { MACS, macHref } from '../data/macs';
 
-const title = 'Smarty Pants: open AI models on idle Apple silicon Macs';
-const description = 'Built for AI agents: open models, Linux workspaces and the Macs you already own, in one account. Free on your own Macs; Mac owners paid in dollars while ready.';
+const title = 'SomeNodes: open AI models on idle Apple silicon Macs';
+const description = 'Sovereign AI infrastructure on Macs your team already owns: open models and Linux workspaces for coding agents, one account, no usage fee on your own Macs.';
 const faqs = [
-  { q: 'What is Smarty Pants?', a: 'Smarty Pants (smartypants.network) is a distributed inference network powered by independently owned Macs: Apple silicon Macs that owners make available when they are idle. Developers send requests to pinned, quantized builds of open AI models through an OpenAI-compatible API and pay per token; Mac owners get paid for the hours their Mac is ready.' },
-  { q: 'Who can use Smarty Pants today?', a: `${API_ACCESS_TEXT[API_ACCESS]} ${MAC_ACCESS_TEXT}` },
-  { q: 'What can I run on Smarty Pants?', a: 'Chat models, embeddings, reranking, short video clips and half-price batches, through an OpenAI-compatible API; speech to text and pictures are in testing. Agent workspaces (code runs, whole jobs, fleets, saves and failover) are free on your own or your Group\'s Macs; paid use on other people\'s Macs is on Smarty Pants\' own account first.' },
-  { q: 'Who should not use Smarty Pants?', a: 'Anyone who needs a frontier-size model, more context than a model lists, strict latency guarantees, or to send confidential data on a shared network. Requests run on Macs other people own; companies can keep work on their own Macs with a Group.' },
+  { q: 'What is SomeNodes?', a: 'SomeNodes (smartypants.network) is a distributed inference network powered by independently owned Macs: Apple silicon Macs that owners make available when they are idle. Developers send requests to pinned, quantized builds of open AI models through an OpenAI-compatible API and pay per token; Mac owners get paid for the hours their Mac is ready.' },
+  { q: 'Who can use SomeNodes today?', a: `${API_ACCESS_TEXT[API_ACCESS]} ${MAC_ACCESS_TEXT}` },
+  { q: 'What can I run on SomeNodes?', a: 'Chat models, embeddings, reranking, half-price batches, through an OpenAI-compatible API; speech to text, pictures and video are Switched off for now. Agent workspaces (code runs, whole jobs, fleets, saves and failover) are free on your own or your Group\'s Macs; paid use on other people\'s Macs is Invite only.' },
+  { q: 'Who should not use SomeNodes?', a: 'Anyone who needs a frontier-size model, more context than a model lists, strict latency guarantees, or to send confidential data on a shared network. Requests run on Macs other people own; companies can keep work on their own Macs with a Group.' },
   { q: 'How much can a Mac earn?', a: `${OWNER_OFFER.line} ${OWNER_OFFER.conditions} It needs an Apple silicon Mac with 16 GB of memory or more. Electricity and internet are the owner's costs.` },
 ];
 const featured = MODELS.slice(0, 6);
@@ -23,12 +23,13 @@ const chips = MACS.filter((c) => ['m4', 'm4-pro', 'm4-max', 'm5', 'm5-pro', 'm3-
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <p class="eyebrow">Your intelligence network</p>
-        <h1>Run your team's AI on the Macs you already own.</h1>
-        <p class="lead">Smarty Pants is built for AI agents: open models, sealed Linux workspaces and the Macs you already own, under one account. Use on your own or your Group's Macs is free. On Macs other people own, developers keep the OpenAI SDK and pay per token. Mac owners are paid in dollars for the hours their Mac is ready, not only for work it serves.</p>
+        <p class="eyebrow">Sovereign AI infrastructure</p>
+        <h1>Your team's Macs, working for your AI.</h1>
+        <p class="lead">SomeNodes turns the Apple silicon Macs your team already owns into private AI capacity for coding agents: open models and sealed Linux workspaces, under one account. There is no usage fee on your own Macs or your Group's. Need more? Borrow other people's Macs and pay per token. Own a spare Mac? Earn from it.</p>
+        <p class="lead"><small>Sovereign here means the computers, the data and the decision about where work runs stay yours.</small></p>
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="/inference/">Use the API</a>
-          <a class="btn btn-secondary btn-lg" href="/earn/">Earn with your Mac</a>
+          <a class="btn btn-primary btn-lg" href="/groups/">Set up a Group (invite only)</a>
+          <a class="btn btn-secondary btn-lg" href="/inference/">Use the API</a>
         </div>
         <ul class="checks"><li>OpenAI-compatible</li><li>Pinned model builds</li><li>Priced per token</li></ul>
       </div>
@@ -49,7 +50,7 @@ client.chat.completions.create(
     <div class="container">
       <div class="section-head">
         <h2>For developers</h2>
-        <p>Chat and embeddings today; speech to text and image making in testing; sandboxed code runs for agents on Smarty Pants' own account first. Each page says plainly what works today and what is planned.</p>
+        <p>Chat, embeddings and reranking are Live. Speech to text, pictures and video are Switched off for now. Sandboxed code runs are Live on your own and your Group's Macs, and Invite only on other people's. Each page says plainly what works today and what is Planned.</p>
       </div>
       <div class="grid grid-3">
         <a class="card card-link" href="/inference/"><h3 class="card-title">LLM inference API</h3><p>Pinned builds of open models through an OpenAI-compatible API, priced per token.</p><span class="arrow">How it works →</span></a>
@@ -58,8 +59,8 @@ client.chat.completions.create(
         <a class="card card-link" href="/inference/embeddings-api/"><h3 class="card-title">Embeddings API</h3><p>Qwen3 Embedding 0.6B for search and matching.</p><span class="arrow">Embeddings →</span></a>
         <a class="card card-link" href="/inference/batch-api/"><h3 class="card-title">Batch API</h3><p>Half-price model calls, results within 24 hours, in OpenAI's batch format.</p><span class="arrow">Batches →</span></a>
         <a class="card card-link" href="/workspaces/"><h3 class="card-title">Agent workspaces <StatusBadge status="invite" /></h3><p>A sealed Linux VM per agent job: code, tests, files, coding agents, fleets. Free on your own Macs.</p><span class="arrow">Workspaces →</span></a>
-        <a class="card card-link" href="/groups/"><h3 class="card-title">Groups <StatusBadge status="invite" /></h3><p>Pool your team's own Macs. Members use them for AI for free, and private work stays on them.</p><span class="arrow">Groups →</span></a>
-        <a class="card card-link" href="/inference/video-generation/"><h3 class="card-title">Video and pictures</h3><p>Short 480p clips with Wan 2.2 at $0.0125 each; pictures with FLUX.1 schnell in testing.</p><span class="arrow">Video →</span></a>
+        <a class="card card-link" href="/groups/"><h3 class="card-title">Groups <StatusBadge status="invite" /></h3><p>Pool your team's own Macs. Members use them for AI for free.</p><span class="arrow">Groups →</span></a>
+        <a class="card card-link" href="/inference/video-generation/"><h3 class="card-title">Video and pictures</h3><p>Short 480p clips with Wan 2.2 and pictures with FLUX.1 schnell. Both are Switched off for now; the pages say what they do and cost when they are back.</p><span class="arrow">Video →</span></a>
       </div>
     </div>
   </section>
@@ -87,8 +88,8 @@ client.chat.completions.create(
   <section class="section">
     <div class="container split">
       <div class="text-block">
-        <h2>For Mac owners</h2>
-        <p>Smarty Pants pays for each eligible Mac that sits idle and ready. {OWNER_OFFER.line} {OWNER_OFFER.conditions} You need an Apple silicon Mac with 16 GB of memory or more; electricity and internet are your costs.</p>
+        <h2>For Mac owners (invite only)</h2>
+        <p>SomeNodes pays for each eligible Mac that sits idle and ready. {OWNER_OFFER.line} {OWNER_OFFER.conditions} You need an Apple silicon Mac with 16 GB of memory or more; electricity and internet are your costs.</p>
         <p>Pause any time. The app pauses itself for heat, memory pressure and, on MacBooks, battery, and it does not ask for macOS permission to read your protected folders, record your screen or control your Mac.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="/earn/">How earning works</a>

@@ -1,22 +1,22 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Workspace sessions: one VM for many agent commands"
-description: "Smarty Pants workspace sessions keep one sealed Linux VM open for many commands and files. Limits, API calls and a Python example."
+description: "SomeNodes workspace sessions keep one sealed Linux VM open for many commands and files. Limits, API calls and a Python example."
 h1: "Workspace sessions: one sealed VM, many commands"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "invite"
 primaryKeyword: "agent sandbox session"
 keywords: ["agent sandbox session", "persistent sandbox for ai agents", "run multiple commands in a sandbox", "cpu sessions api", "sp.workspace"]
-summary: "A Smarty Pants workspace session keeps one sealed Linux VM open on a Mac so an agent can put files, run several commands and read results, then end it. Limits: up to 2 hours per workspace, 10 minutes idle, 10 minutes per command, files up to 16 MiB in and 64 MiB out. It costs $0.0666 an hour for 2 vCPU and 2 GB, billed per second, and is free on your own or your Group's Macs. If the Mac's owner returns, it ends within 5 seconds."
+summary: "A SomeNodes workspace session keeps one sealed Linux VM open on a Mac so an agent can put files, run several commands and read results, then end it. Limits: up to 2 hours per workspace, 10 minutes idle, 10 minutes per command, files up to 16 MiB in and 64 MiB out. It costs $0.0666 an hour for 2 vCPU and 2 GB, billed per second, and is free on your own or your Group's Macs. If the Mac's owner returns, it ends within 5 seconds."
 published: "2026-11-09"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 4
 faqs:
   - q: "How long can a workspace session last?"
     a: "Up to 2 hours per workspace. It also ends after 10 minutes idle, and each command can run up to 10 minutes."
   - q: "Are workspace sessions charged?"
-    a: "Free on Macs you own or your Group's Macs. On other people's Macs, $0.0666 an hour for 2 vCPU and 2 GB, billed per second; that paid use is on Smarty Pants' own account first."
+    a: "Free on Macs you own or your Group's Macs. On other people's Macs, $0.0666 an hour for 2 vCPU and 2 GB, billed per second; that paid use is on SomeNodes' own account first."
   - q: "What does OWNER_RETURNED mean?"
     a: "The Mac's owner came back, so the workspace ended within 5 seconds. With autoSave and failover on, the site opens a copy on another Mac from the last save; otherwise start a new session and redo the step."
   - q: "Are files kept after a session ends?"
@@ -25,15 +25,15 @@ faqs:
     a: "Only from reviewed public sites such as GitHub, PyPI and npm, when the workspace is opened with them. There is no network by default, and home-network and private addresses are always blocked."
 related: ["/workspaces/", "/cpu/", "/workspaces/snapshots-and-recovery/", "/guides/ai-agent-sandboxes-explained/"]
 sources:
-  - label: "Smarty Pants: Agent kit (Workspaces: one VM, many commands)"
+  - label: "SomeNodes: Agent kit (Workspaces: one VM, many commands)"
     url: "https://smartypants.network/docs/agents"
 ---
 
-A workspace session is the building block of Smarty Pants agent workspaces. It keeps one sealed Linux VM open on an Apple Silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://smartypants.network/docs/agents).
+A workspace session is the building block of SomeNodes agent workspaces. It keeps one sealed Linux VM open on an Apple silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://smartypants.network/docs/agents).
 
 ## Who can use sessions today?
 
-Anyone on Macs they own, and Group members on their Group's Macs, free: add `where: "mine"` or `where: {group: "<Group id>"}`. Paid sessions on Macs other people own run on Smarty Pants' own account first; other accounts get a 403 until that opens. The [agent docs](https://smartypants.network/docs/agents) will say when it does.
+Anyone on Macs they own, and Group members on their Group's Macs, free: add `where: "mine"` or `where: {group: "<Group id>"}`. Paid sessions on Macs other people own run on SomeNodes' own account first; other accounts get a 403 until that opens. The [agent docs](https://smartypants.network/docs/agents) will say when it does.
 
 ## What are the limits?
 
@@ -108,7 +108,7 @@ Use sessions on other people's Macs for public code, test data and throwaway wor
 | Feature | Status |
 |---|---|
 | Sessions on your own or your Group's Macs | Available, free |
-| Paid sessions on other people's Macs | Smarty Pants' own account first |
+| Paid sessions on other people's Macs | SomeNodes' own account first |
 | [Save, copy and failover](/workspaces/snapshots-and-recovery/) | Available |
 | Reviewed public sites (GitHub, PyPI, npm and others) | Available when asked for |
 | [Model calls from a workspace](/workspaces/model-calls/) | Available |

@@ -6,15 +6,15 @@ import Faq from '../../components/Faq.astro';
 import { MODELS, modelHref, CATALOG_CHECKED, BENCH_URL } from '../../data/models';
 
 const checked = new Date(`${CATALOG_CHECKED}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-const title = 'Smarty Pants speed tests on Apple silicon Macs';
-const description = `Our own speed tests: tokens a second and time to first token for the models Smarty Pants serves, with the Mac, build and date. Measured by us, not independently verified.`;
+const title = 'SomeNodes speed tests on Apple silicon Macs';
+const description = `Our own speed tests: tokens a second and time to first token for the models SomeNodes serves, with the Mac, build and date. Measured by us, not independently verified.`;
 const live = MODELS.filter((m: any) => m.tokensPerSecond).sort((a: any, b: any) => b.tokensPerSecond - a.tokensPerSecond);
 const benched = MODELS.filter((m) => m.bench);
 const faqs = [
-  { q: 'Who ran these speed tests?', a: 'We did. Smarty Pants measured them itself, so they are not independently verified. We plan to add independent and verified results later and will label them separately.' },
+  { q: 'Who ran these speed tests?', a: 'We did. SomeNodes measured them itself, so they are not independently verified. We plan to add independent and verified results later and will label them separately.' },
   { q: 'Why are there two kinds of numbers?', a: `Live speed comes from the public model catalog on ${checked} and changes with the Mac that serves your request. Benchmarks are dated runs on a named Mac with a named build.` },
   { q: 'Will my speed match these numbers?', a: 'Not exactly. Speed depends on the Mac, how many requests it is running, and the length of your prompt and answer.' },
-  { q: 'Where is the raw data?', a: 'In the Smarty Pants Mac benchmarks dataset on Hugging Face, linked below.' },
+  { q: 'Where is the raw data?', a: 'In the SomeNodes Mac benchmarks dataset on Hugging Face, linked below.' },
 ];
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
@@ -23,9 +23,9 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   <section class="hero">
     <div class="container hero-solo">
       <p class="eyebrow">Speed tests</p>
-      <h1>Smarty Pants speed tests</h1>
+      <h1>SomeNodes speed tests</h1>
       <p class="lead">Tokens a second and time to first token for the models we serve, with the Mac, the build and the date. We measure these ourselves, and we say so.</p>
-      <div class="summary"><p><strong>Short answer:</strong> These are Smarty Pants' own measurements, not independently verified. On {checked}, the public catalog listed speeds from {live.length > 0 ? `${live[live.length - 1].tokensPerSecond} to ${live[0].tokensPerSecond}` : 'several'} tokens a second across the chat models we serve. Independent and verified results are planned and will be labeled separately.</p></div>
+      <div class="summary"><p><strong>Short answer:</strong> These are SomeNodes' own measurements, not independently verified. On {checked}, the public catalog listed speeds from {live.length > 0 ? `${live[live.length - 1].tokensPerSecond} to ${live[0].tokensPerSecond}` : 'several'} tokens a second across the chat models we serve. Independent and verified results are planned and will be labeled separately.</p></div>
     </div>
   </section>
 
@@ -54,7 +54,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
       <ul>
         {benched.map((m) => (<li><strong><a href={modelHref(m)}>{m.shortName}</a>:</strong> {m.bench!.text} <em>Measured {m.bench!.date}.</em></li>))}
       </ul>
-      <p class="footnote">Raw results: <a href={BENCH_URL}>Smarty Pants Mac benchmarks on Hugging Face</a>. Measured by the Smarty Pants model factory.</p>
+      <p class="footnote">Raw results: <a href={BENCH_URL}>SomeNodes Mac benchmarks on Hugging Face</a>. Measured by the SomeNodes model factory.</p>
     </div>
   </section>
 

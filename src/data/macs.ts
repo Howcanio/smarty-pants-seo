@@ -11,7 +11,7 @@ export type Mac = {
 export const MACS = macs as Mac[];
 export const macHref = (m: { slug: string }) => `/macs/${m.slug}/`;
 
-/** Smarty Pants measured these chips itself (huggingface.co/datasets/smartypantsnet/mac-benchmarks). */
+/** SomeNodes measured these chips itself (huggingface.co/datasets/smartypantsnet/mac-benchmarks). */
 export const MEASURED: Record<string, { text: string; date: string }[]> = {
   'm5-pro': [
     { text: 'Qwen3.5-4B, standard 4-bit build: 99.7 tokens a second, 4.13 GB peak memory (Mac mini, 64 GB).', date: '2026-10-22' },
@@ -23,7 +23,7 @@ export const MEASURED: Record<string, { text: string; date: string }[]> = {
   ],
 };
 
-/** Smarty Pants owner requirements: Apple silicon, 16 GB or more (smartypants.network/compatibility). */
+/** SomeNodes owner requirements: Apple silicon, 16 GB or more (smartypants.network/compatibility). */
 export const OWNER_MIN_GB = 16;
 
 export const modelsFor = (gb: number) => MODELS.filter((m) => m.minMemoryGB <= gb);

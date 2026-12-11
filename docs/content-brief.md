@@ -52,7 +52,7 @@ Body: Markdown, starting with an intro paragraph (no H1 in the body; the layout 
 Hubs: `/` · `/ai-models/` · `/macs/` · `/guides/`
 
 For developers (buyers):
-- `/inference/` LLM inference API on Apple Silicon Macs (hub)
+- `/inference/` LLM inference API on Apple silicon Macs (hub)
 - `/inference/openai-compatible-api/` OpenAI-compatible API
 - `/inference/pricing/` Prices and cost calculator (built by the lead, don't write it)
 - `/inference/vs-centralized-providers/` Smarty Pants vs. centralized providers

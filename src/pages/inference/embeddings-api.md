@@ -1,42 +1,42 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "Embedding API for Qwen3 Embedding 0.6B | Smarty Pants"
-description: "The Smarty Pants embedding API serves Qwen3 Embedding 0.6B: 1,024 dimensions or fewer, 8,192-token input, OpenAI-format POST /v1/embeddings."
-h1: "Embedding API: Qwen3 Embedding 0.6B on Apple Silicon Macs"
+title: "Embedding API for Qwen3 Embedding 0.6B | SomeNodes"
+description: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B: 1,024 dimensions or fewer, 8,192-token input, OpenAI-format POST /v1/embeddings."
+h1: "Embedding API: Qwen3 Embedding 0.6B on Apple silicon Macs"
 eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "embedding api"
 keywords: ["embedding api", "text embedding api", "qwen3 embedding api", "openai compatible embeddings", "semantic search api", "cheap embedding api"]
-summary: "The Smarty Pants embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://smartypants.network/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 8 Nov 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
+summary: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://smartypants.network/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 11 Dec 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
-  - q: "Which embedding model does Smarty Pants offer?"
-    a: "Smarty Pants serves Qwen3 Embedding 0.6B as smartypants/qwen3-embedding-0.6b, a 4-bit MLX build. It is released in the catalog; check is_ready on /v1/models before sending traffic."
+  - q: "Which embedding model does SomeNodes offer?"
+    a: "SomeNodes serves Qwen3 Embedding 0.6B as smartypants/qwen3-embedding-0.6b, a 4-bit MLX build. It is released in the catalog; check is_ready on /v1/models before sending traffic."
   - q: "How many dimensions do the embeddings have?"
     a: "1,024 by default. Pass the dimensions parameter to get shorter vectors; the upstream Qwen model card says the model supports output sizes from 32 to 1,024."
   - q: "How long can the input be?"
-    a: "Smarty Pants lists a context of 8,192 tokens per input for this model. The upstream model supports 32K, but the Smarty Pants build is listed at 8,192, so split longer documents into chunks."
-  - q: "What does the Smarty Pants embedding API cost?"
-    a: "The listed price on 8 Nov 2026 was $0.01 per million input tokens, with no output charge. Check /v1/models for the current price."
+    a: "SomeNodes lists a context of 8,192 tokens per input for this model. The upstream model supports 32K, but the SomeNodes build is listed at 8,192, so split longer documents into chunks."
+  - q: "What does the SomeNodes embedding API cost?"
+    a: "The listed price on 11 Dec 2026 was $0.01 per million input tokens, with no output charge. Check /v1/models for the current price."
   - q: "Can I use the OpenAI SDK for embeddings?"
-    a: "Yes. Set the base URL to https://smartypants.network/v1, use your Smarty Pants key, and call client.embeddings.create with model smartypants/qwen3-embedding-0.6b."
+    a: "Yes. Set the base URL to https://smartypants.network/v1, use your SomeNodes key, and call client.embeddings.create with model smartypants/qwen3-embedding-0.6b."
 related: ["/ai-models/qwen3-embedding-0-6b/", "/inference/", "/inference/openai-compatible-api/", "/inference/pricing/", "/guides/openai-compatible-api-explained/"]
 sources:
-  - label: "Smarty Pants: GET /v1/models"
+  - label: "SomeNodes: GET /v1/models"
     url: "https://smartypants.network/v1/models"
-  - label: "Smarty Pants: llms.txt"
+  - label: "SomeNodes: llms.txt"
     url: "https://smartypants.network/llms.txt"
-  - label: "Smarty Pants: Agent kit and docs"
+  - label: "SomeNodes: Agent kit and docs"
     url: "https://smartypants.network/docs/agents"
   - label: "Hugging Face: Qwen/Qwen3-Embedding-0.6B model card"
     url: "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
 ---
 
-Embeddings turn text into lists of numbers so that texts with similar meaning end up close together. Smarty Pants serves one embedding model, Qwen3 Embedding 0.6B, on Apple Silicon Macs, through the same OpenAI-compatible API as its chat models.
+Embeddings turn text into lists of numbers so that texts with similar meaning end up close together. SomeNodes serves one embedding model, Qwen3 Embedding 0.6B, on Apple silicon Macs, through the same OpenAI-compatible API as its chat models.
 
-## What does the Smarty Pants embedding API offer?
+## What does the SomeNodes embedding API offer?
 
 One released model, `smartypants/qwen3-embedding-0.6b`, at a listed price of $0.01 per million input tokens (8 Nov 2026). The specs from [`/v1/models`](https://smartypants.network/v1/models):
 
@@ -47,18 +47,18 @@ One released model, `smartypants/qwen3-embedding-0.6b`, at a listed price of $0.
 | Dimensions | 1,024, or fewer with `dimensions` |
 | Max input | 8,192 tokens |
 | Parameters | `dimensions`, `encoding_format` |
-| Listed price (8 Nov 2026) | $0.01 per million input tokens |
+| Listed price (11 Dec 2026) | $0.01 per million input tokens |
 | License | Apache-2.0 |
 | Status | Released; check `is_ready` before sending traffic |
-| Served on | qualified 16 GB+ Apple Silicon Macs |
+| Served on | qualified 16 GB+ Apple silicon Macs |
 
-The upstream [Qwen3-Embedding-0.6B model card](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) says the model supports 100+ languages, including programming languages, and output sizes from 32 to 1,024. It also lists a 32K context, but the Smarty Pants build is listed at 8,192 tokens, so plan your chunks for 8,192.
+The upstream [Qwen3-Embedding-0.6B model card](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) says the model supports 100+ languages, including programming languages, and output sizes from 32 to 1,024. It also lists a 32K context, but the SomeNodes build is listed at 8,192 tokens, so plan your chunks for 8,192.
 
 "Released" does not mean a Mac is serving it at this moment. Availability changes hour to hour. See the [model page](/ai-models/qwen3-embedding-0-6b/) for its current state.
 
 ## How do you call POST /v1/embeddings?
 
-Send OpenAI-format requests to `https://smartypants.network/v1/embeddings` with your Smarty Pants key. [[API_ACCESS]]
+Send OpenAI-format requests to `https://smartypants.network/v1/embeddings` with your SomeNodes key. [[API_ACCESS]]
 
 ### Python
 
@@ -86,7 +86,7 @@ curl https://smartypants.network/v1/embeddings \
   -d '{"model": "smartypants/qwen3-embedding-0.6b", "input": ["Refund for a damaged blender", "My blender arrived broken"]}'
 ```
 
-Errors follow the rest of the API: 402 means not enough balance; 429 or 503 means no Mac is free, so wait the `Retry-After` seconds or use your fallback. You are not charged for a request Smarty Pants can't serve. More in the [OpenAI-compatible API how-to](/inference/openai-compatible-api/).
+Errors follow the rest of the API: 402 means not enough balance; 429 or 503 means no Mac is free, so wait the `Retry-After` seconds or use your fallback. You are not charged for a request SomeNodes can't serve. More in the [OpenAI-compatible API how-to](/inference/openai-compatible-api/).
 
 ## What can you build with it?
 

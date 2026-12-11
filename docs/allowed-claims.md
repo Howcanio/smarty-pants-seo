@@ -13,7 +13,7 @@ Never write "available now", "ready now", "always on", "fast", "reliable", "priv
 
 ## What Smarty Pants is
 
-1. Smarty Pants (smartypants.network) connects AI requests to Apple Silicon Macs that owners make available when idle. (live home, /api, README)
+1. Smarty Pants (smartypants.network) connects AI requests to Apple silicon Macs that owners make available when idle. (live home, /api, README)
 2. Developers call exact, pinned, unmodified open models through an OpenAI-compatible API at `https://smartypants.network/v1`: change the base URL and key, keep the OpenAI SDK. (live /api, /docs/agents, llms.txt)
 3. Endpoints that exist: `GET /v1/models`, `POST /v1/chat/completions` (streaming, tools, JSON output), `POST /v1/embeddings`, `POST /v1/audio/transcriptions`. MCP server at `/mcp` (no sign-in: list_models, find_model, estimate_cost, request_model, get_started) and `/mcp/account` (OAuth sign-in: adds run_prompt, get_balance, add_credit). (llms.txt)
 4. Pricing is per token, listed per model in `/v1/models`; you are not charged for a request Smarty Pants can't serve. (live model pages: "You're never charged for a request we can't serve.")
@@ -30,17 +30,8 @@ Never write "available now", "ready now", "always on", "fast", "reliable", "priv
 
 ## Models in the catalog (live /api/public/models, 8 Nov 2026)
 
-| API name | What it does | Minimum Mac memory (from description) | Context / max output | Listed price | Live status |
-|---|---|---|---|---|---|
-| smartypants/qwen3.5-9b | chat | 16 GB+ | 16,384 / 4,096 | $0.10 in / $0.40 out per M tokens | released |
-| smartypants/qwen3.8-27b | chat | 32 GB+ | 16,384 / 4,096 | $0.20 / $1.20 | released |
-| smartypants/nanbeige4.3-33b | chat | 32 GB+ | 16,384 / 4,096 | $0.30 / $2.00 | released |
-| smartypants/qwen3-embedding-0.6b | embeddings, 1,024 dims (or fewer) | 16 GB+ | 8,192 | $0.01 in per M tokens | released |
-| smartypants/qwen3.5-4b (alias smartypants/smarty) | chat | 16 GB+ | 8,192 / 2,048 | $0.10 / $0.25 | in testing, opens soon |
-| smartypants/qwen3.6-35b-a3b | chat, mixture of experts | 32 GB+ | 16,384 / 4,096 | $0.09 / $0.80 | in testing, opens soon |
-| smartypants/gpt-oss-20b | chat, mixture of experts | 24 GB+ | 16,384 / 4,096 | $0.027 / $0.135 | in testing, opens soon |
-| smartypants/whisper-large-v3-turbo | speech to text, up to 30 min or 25 MB per file | 16 GB+ | — | $0.18 an hour of audio (live /api) | in testing, opens soon |
-| smartypants/flux.1-schnell | image making, up to 4 images up to 1536×1024 per request, every image labeled as AI-made | 48 GB+ | — | $0.003 a picture (live /api) | in testing, opens soon |
+**Model prices, context and status are not typed here any more (they went stale).** They come from `src/data/catalog.json`, which `npm run refresh-catalog` reads from the live `/v1/models`. The model table on /inference/ is generated from it (`[[MODEL_TABLE]]`), and `npm run check-facts` fails the build if a page types a different price for a listed model. A model missing from the live list is shown as Switched off (media models on 11 Dec 2026: Whisper, FLUX.1 schnell, Wan 2.2 video).
+
 
 - Always show a price as "listed price on 8 Nov 2026" and link to `/v1/models` for the current price.
 - Do not quote live speed or uptime numbers (they change daily). You MAY quote dated benchmark results from https://huggingface.co/datasets/smartypantsnet/mac-benchmarks with the date and Mac named (e.g. "Qwen3.5-4B standard 4-bit: 99.7 tok/s on an M5 Pro Mac mini, measured 22 Oct 2026").
@@ -50,11 +41,11 @@ Never write "available now", "ready now", "always on", "fast", "reliable", "priv
 
 ## Mac owners (supply)
 
-1. Requirements: Apple Silicon Mac, 16 GB memory or more, macOS 14 or later; the app also checks 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark; MacBooks must be plugged in while serving. (live /compatibility, /download)
+1. Requirements: Apple silicon Mac, 16 GB memory or more, macOS 14 or later; the app also checks 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark; MacBooks must be plugged in while serving. (live /compatibility, /download)
 2. A browser check (about 3 seconds, nothing leaves the Mac) estimates; the signed Mac app verifies the exact chip, memory, disk and real speed before any paid work. No browser result allows paid work. (live /compatibility)
 3. Controls: Pause any time; Pause stops new work and disconnects the Mac, and work in progress is interrupted. The Mac pauses itself for unsafe battery, heat or memory conditions; MacBooks also pause on battery. Owners choose the network: company (Group) only, general network only, or both. (live /humans, /compatibility)
 4. Smarty Pants "cannot browse your files, watch your screen, or control your Mac." (live /humans)
-5. Earnings (state as the CURRENT intro offer, dated, with a link to the live site): "Intro offer: up to $1 a day per idle Mac, until 50 computers join." It applies to the first 50 supported Apple Silicon Macs with 16 GB+; US only; paid for hours the Mac is on, plugged in, online and ready, even with no job running. After the first 50, pay depends on the Mac's memory, speed and how often it's on, and the app tells you before your pay changes. Paid out through Stripe; payout fee 3% with a $3.00 minimum. Electricity and internet are the owner's costs; displayed earnings are gross (no electricity or tax deducted). (live home, /humans FAQ, /download)
+5. Earnings (state as the CURRENT intro offer, dated, with a link to the live site): "Intro offer: up to $1 a day per idle Mac, until 50 computers join." It applies to the first 50 supported Apple silicon Macs with 16 GB+; US only; paid for hours the Mac is on, plugged in, online and ready, even with no job running. After the first 50, pay depends on the Mac's memory, speed and how often it's on, and the app tells you before your pay changes. Paid out through Stripe; payout fee 3% with a $3.00 minimum. Electricity and internet are the owner's costs; displayed earnings are gross (no electricity or tax deducted). (live home, /humans FAQ, /download)
 6. Never promise income, never give monthly or yearly earnings beyond "$1 a day ≈ $30 a month if ready all day" as stated live, and never claim earnings after the intro offer.
 7. Mac app: windowed app (not menu bar), signed, updates itself via "Check for updates…". (README, live /download)
 

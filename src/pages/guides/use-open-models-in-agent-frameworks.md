@@ -7,9 +7,9 @@ eyebrow: "Guide"
 audience: "buyer"
 primaryKeyword: "use open models in langchain"
 keywords: ["langchain openai compatible", "openai agents sdk other provider", "vercel ai sdk openai compatible", "llamaindex openai like", "claude code mcp server", "open model api for agents"]
-summary: "Most agent frameworks talk to models through an OpenAI client, so any OpenAI-compatible API works by changing the base URL, the API key and the model name. For Smarty Pants the base URL is https://smartypants.network/v1 and model ids look like smartypants/qwen3.5-9b. LangChain uses ChatOpenAI(base_url=...), the OpenAI Agents SDK uses OpenAIChatCompletionsModel with an AsyncOpenAI client, the Vercel AI SDK uses createOpenAICompatible, and Claude Code connects to the MCP server at https://smartypants.network/mcp."
+summary: "Most agent frameworks talk to models through an OpenAI client, so any OpenAI-compatible API works by changing the base URL, the API key and the model name. For SomeNodes the base URL is https://smartypants.network/v1 and model ids look like smartypants/qwen3.5-9b. LangChain uses ChatOpenAI(base_url=...), the OpenAI Agents SDK uses OpenAIChatCompletionsModel with an AsyncOpenAI client, the Vercel AI SDK uses createOpenAICompatible, and Claude Code connects to the MCP server at https://smartypants.network/mcp."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Does LangChain work with an OpenAI-compatible API?"
@@ -24,11 +24,11 @@ faqs:
     a: "[[API_ACCESS]]"
 related: ["/guides/openai-compatible-api-explained/", "/inference/openai-compatible-api/", "/inference/pricing/", "/inference/embeddings-api/", "/guides/llm-api-pricing-explained/"]
 sources:
-  - label: "Smarty Pants: Agent frameworks (copy-ready setups)"
+  - label: "SomeNodes: Agent frameworks (copy-ready setups)"
     url: "https://smartypants.network/docs/agents#frameworks"
-  - label: "Smarty Pants: /v1/models (live model list and prices)"
+  - label: "SomeNodes: /v1/models (live model list and prices)"
     url: "https://smartypants.network/v1/models"
-  - label: "Smarty Pants: llms-full.txt"
+  - label: "SomeNodes: llms-full.txt"
     url: "https://smartypants.network/llms-full.txt"
   - label: "LangChain: ChatOpenAI integration"
     url: "https://python.langchain.com/docs/integrations/chat/openai/"
@@ -38,13 +38,13 @@ sources:
     url: "https://ai-sdk.dev/providers/openai-compatible-providers"
 ---
 
-Agent frameworks rarely need a special plug-in for a new model provider. If the provider speaks the OpenAI API, the framework's OpenAI client already works: change the **base URL**, the **API key** and the **model name**. Below are the setups for the frameworks agents use most, pointed at Smarty Pants, which serves exact, pinned builds of open models on Apple Silicon Macs and prices them per token.
+Agent frameworks rarely need a special plug-in for a new model provider. If the provider speaks the OpenAI API, the framework's OpenAI client already works: change the **base URL**, the **API key** and the **model name**. Below are the setups for the frameworks agents use most, pointed at SomeNodes, which serves exact, pinned builds of open models on Apple silicon Macs and prices them per token.
 
 Keep the key in an environment variable, `SMARTYPANTS_API_KEY`, never in code. [[API_ACCESS]]
 
 ## Which model id should I use?
 
-**Pick one from `GET https://smartypants.network/v1/models`, and only send traffic when its `is_ready` is true.** Each entry lists the exact build, the context size and the price. Listed prices on 19 Nov 2026 (check `/v1/models` for today's):
+**Pick one from `GET https://smartypants.network/v1/models`, and only send traffic when its `is_ready` is true.** Each entry lists the exact build, the context size and the price. Listed prices on 11 Dec 2026 (check `/v1/models` for today's):
 
 | Model id | What it does | Listed price per million tokens |
 |---|---|---|
@@ -132,7 +132,7 @@ mkdir -p ~/.claude/skills/smartypants
 curl -o ~/.claude/skills/smartypants/SKILL.md https://smartypants.network/kits/skills/smartypants/SKILL.md
 ```
 
-The skill file tells Claude when Smarty Pants fits (cheap, exact open-model calls) and when it doesn't (work that needs a frontier-size model).
+The skill file tells Claude when SomeNodes fits (cheap, exact open-model calls) and when it doesn't (work that needs a frontier-size model).
 
 ## What should my agent do when no Mac is free?
 
