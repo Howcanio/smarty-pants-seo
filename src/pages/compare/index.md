@@ -20,9 +20,9 @@ faqs:
     a: "It runs on Macs people already own, so using your own or your Group's Macs is free, private work can stay on them, and spare time can earn. It also serves some open models nobody else hosts yet."
 related: ["/pricing/", "/inference/vs-centralized-providers/", "/groups/", "/workspaces/"]
 sources:
-  - label: "OpenRouter: model and seller list (19 Nov 2026)"
+  - label: "OpenRouter: model and seller list (8–10 Dec 2026)"
     url: "https://openrouter.ai/models"
-  - label: "Fly.io: AI sandbox pricing compared (prices checked 5 Oct 2026)"
+  - label: "Fly.io: AI sandbox pricing compared (rates checked 5 Oct 2026; rechecked on each vendor's page 10 Dec 2026)"
     url: "https://fly.io/learn/ai-sandbox-pricing/"
 ---
 

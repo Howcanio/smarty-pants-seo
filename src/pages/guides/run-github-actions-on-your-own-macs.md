@@ -16,7 +16,7 @@ faqs:
   - q: "Can I do this with SomeNodes today?"
     a: "Not yet. Mac builds and the savings report are Planned. This guide explains the idea and the numbers."
   - q: "How much does a hosted macOS runner cost?"
-    a: "GitHub lists $0.062 per minute for a standard macOS runner, as checked on 21 November 2026 on docs.github.com. Check GitHub's page for the current price."
+    a: "GitHub lists $0.062 per minute for a standard macOS runner, as checked on 11 December 2026 on docs.github.com. Check GitHub's page for the current price."
   - q: "Is it safe to run CI on my own Mac?"
     a: "For private repositories you control, it is a common setup. For public repositories, outside pull requests can run code on your Mac, so public repos need extra guards."
   - q: "Do you run my macOS builds on other people's Macs?"

@@ -28,13 +28,13 @@ sources:
     url: "https://smartypants.network/v1/models"
   - label: "SomeNodes: llms.txt (batches, MCP, CLI; 21 Nov 2026)"
     url: "https://smartypants.network/llms.txt"
-  - label: "GitHub Docs: Actions runner pricing (checked 21 Nov 2026)"
+  - label: "GitHub Docs: Actions runner pricing (checked 11 Dec 2026)"
     url: "https://docs.github.com/en/billing/reference/actions-runner-pricing"
-  - label: "GitHub Docs: Codespaces billing (checked 21 Nov 2026)"
+  - label: "GitHub Docs: Codespaces billing (checked 11 Dec 2026)"
     url: "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
-  - label: "Render: pricing (checked 21 Nov 2026)"
+  - label: "Render: pricing (checked 10 Dec 2026)"
     url: "https://render.com/pricing"
-  - label: "Depot: pricing (checked 21 Nov 2026)"
+  - label: "Depot: pricing (checked 10 Dec 2026)"
     url: "https://depot.dev/pricing"
 ---
 
@@ -42,7 +42,7 @@ An agent with a real job needs more than a model. It needs somewhere to run code
 
 ## What do developers stitch together today?
 
-| The job | What people often use | Their listed price (checked 21 Nov 2026) | On SomeNodes |
+| The job | What people often use | Their listed price (checked 10–11 Dec 2026) | On SomeNodes |
 |---|---|---|---|
 | Open model calls | OpenRouter, Together AI | Varies by model | Live: the median price of hosted sellers of the same model; free on your own and your Group's Macs |
 | Overnight bulk calls | A batch API | Often half price | Live: batches at half the per-token price, plus saved batches that run every 15 minutes or more |
@@ -55,7 +55,7 @@ An agent with a real job needs more than a model. It needs somewhere to run code
 | Background workers and cron | Render | From $7 a month per worker | Live: scheduled code runs and background jobs on your own or your Group's Macs, free, plus scheduled batches |
 | Docker builds | Depot, Docker Build Cloud | Depot $20 a month for 500 build minutes | Planned: arm64 builds on your Group's Macs |
 
-Sources: [GitHub runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing), [Codespaces billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), [Cirrus Runners](https://cirrus-runners.app/), [Render pricing](https://render.com/pricing), [Depot pricing](https://depot.dev/pricing), all checked 21 Nov 2026. The products differ in size and features; each comparison page has the details.
+Sources: [GitHub runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing), [Codespaces billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), [Cirrus Runners](https://cirrus-runners.app/), [Render pricing](https://render.com/pricing), [Depot pricing](https://depot.dev/pricing), GitHub checked 11 Dec 2026, the rest 10 Dec 2026. The products differ in size and features; each comparison page has the details.
 
 ## Why is one account easier?
 

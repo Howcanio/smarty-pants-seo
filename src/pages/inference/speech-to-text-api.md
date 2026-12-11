@@ -35,7 +35,7 @@ sources:
     url: "https://smartypants.network/api"
   - label: "Hugging Face: openai/whisper-large-v3-turbo model card"
     url: "https://huggingface.co/openai/whisper-large-v3-turbo"
-  - label: "GroqCloud: Supported models (checked 9 Nov 2026)"
+  - label: "GroqCloud: Supported models (checked 10 Dec 2026)"
     url: "https://console.groq.com/docs/models"
 ---
 
@@ -93,7 +93,7 @@ While the model is switched off or in testing, `is_ready` on [`/v1/models`](http
 
 The listed price on 19 Nov 2026 is about $0.011 an hour of audio, billed per whole second ([/v1/models](https://smartypants.network/v1/models)). Prices can change; [`/v1/models`](https://smartypants.network/v1/models) has the current one, and [/inference/pricing/](/inference/pricing/) has a calculator.
 
-That is not the lowest listed price for this model. On 9 Nov 2026 Groq's [supported models page](https://console.groq.com/docs/models) listed Whisper Large V3 Turbo at $0.04 an hour, with files up to 100 MB. If price per hour is what matters most, compare both before choosing. See [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).
+That is not the lowest listed price for this model. On 10 Dec 2026 Groq's [supported models page](https://console.groq.com/docs/models) listed Whisper Large V3 Turbo at $0.04 an hour, with files up to 100 MB. If price per hour is what matters most, compare both before choosing. See [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).
 
 ## What is it good for?
 
