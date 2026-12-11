@@ -8,9 +8,9 @@ audience: "buyer"
 status: "invite"
 primaryKeyword: "codespaces alternative for ai agents"
 keywords: ["codespaces alternative", "codespaces alternative for ai agents", "cheap dev vm for agents", "agent sandbox linux vm", "cloud dev environment for agents"]
-summary: "GitHub Codespaces lists a 2-core machine at $0.18 an hour plus $0.07 per GB-month of storage, with a monthly free allowance for personal accounts (checked 21 Nov 2026). A SomeNodes workspace is a sealed ARM64 Linux VM with 2 vCPU and 2 GB for $0.0666 an hour, and free on Macs you or your Group own. Codespaces has bigger machines and an editor built for people; SomeNodes is built for agents and is on our own account first."
+summary: "GitHub Codespaces lists a 2-core machine at $0.18 an hour plus $0.07 per GB-month of storage, with a monthly free allowance for personal accounts (checked 11 Dec 2026). A SomeNodes workspace is a sealed ARM64 Linux VM with 2 vCPU and 2 GB for $0.0666 an hour, and free on Macs you or your Group own. Codespaces has bigger machines and an editor built for people; SomeNodes is built for agents and paid use on other people's Macs is Invite only."
 published: "2026-11-21"
-updated: "2026-11-21"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Are the machines the same size?"
@@ -21,7 +21,7 @@ faqs:
     a: "Up to 2 hours today, and saves let a long run continue on another Mac. Always-on workspaces are planned."
 related: ["/compare/", "/workspaces/", "/compare/one-account-for-ai-agents/", "/compare/smarty-pants-vs-e2b/"]
 sources:
-  - label: "GitHub Docs: Codespaces billing (checked 21 Nov 2026)"
+  - label: "GitHub Docs: Codespaces billing (checked 11 Dec 2026)"
     url: "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
 ---
 
@@ -36,9 +36,11 @@ Codespaces is a great place for a person to write code. An agent doesn't need a 
 | Price | $0.0666 an hour, billed per second | $0.18 an hour for 2-core, plus $0.07 per GB-month storage |
 | On your own Macs | Free | n/a |
 | Free allowance | $10 credit for new accounts | A monthly allowance for personal accounts (no free quota for organizations) |
-| Status on 21 Nov 2026 | Our own account first | Available |
+| Status on 21 Nov 2026 | Invite only on other people's Macs; Live on your own and your Group's | Available |
 
-Source: [GitHub Codespaces billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), checked 21 Nov 2026.
+Source: [GitHub Codespaces billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), checked 11 Dec 2026.
+
+**Why pick SomeNodes anyway?** Workspaces are made for agents and are free on your own and your Group's Macs. Codespaces is the better pick when a person needs an editor.
 
 ## When should I pick Codespaces?
 

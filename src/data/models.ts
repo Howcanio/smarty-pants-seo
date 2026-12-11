@@ -45,24 +45,24 @@ const EXTRA: Record<string, Extra> = {
     avoidFor: ['Inputs longer than 8,192 tokens', 'Multi-step reasoning and harder code'],
   },
   'smartypants/qwen3.8-27b': {
-    slug: 'qwen3-8-27b', short: 'Strong chat, writing and coding.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '3.8-bit MLX',
+    slug: 'qwen3-8-27b', short: 'Coding, research and long agent tasks, with thinking you can turn down per request.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '3.8-bit MLX',
     bench: { text: 'A standard 4-bit build ran at 35.7 tokens a second with 18.26 GB peak memory (4,096-token prompt) on an Apple M5 Pro Mac mini. SomeNodes now serves a smaller 3.8-bit build.', date: '2026-11-02' },
     useFor: ['Writing and editing that needs more care', 'Coding help', 'Agent steps with tool calls'],
     avoidFor: ['Inputs longer than 16,384 tokens', 'Latency-critical chat (it is slower than the small models)'],
   },
   'smartypants/nanbeige4.3-33b': {
-    slug: 'nanbeige4-3-33b', short: 'Strong chat, writing and coding.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
+    slug: 'nanbeige4-3-33b', short: 'Agentic coding and multi-turn tool use in English and Chinese. Text only.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
     useFor: ['Agent-style coding and multi-turn tool use', 'English and Chinese text work'],
     avoidFor: ['Inputs longer than 16,384 tokens', 'Image input (text only)'],
   },
   'smartypants/qwen3.6-35b-a3b': {
-    slug: 'qwen3-6-35b-a3b', short: 'Strong chat, writing and coding.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
+    slug: 'qwen3-6-35b-a3b', short: 'Repository-level coding, with the longest context on SomeNodes.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
     bench: { text: 'A standard 4-bit build ran at 61.4 tokens a second with 21.52 GB peak memory on an Apple M3 Max MacBook Pro with 36 GB, one request at a time (193 tokens a second in total with 8 at once). Speed only; no quality test yet.', date: '2026-09-08' },
     useFor: ['Coding and agent work where speed matters', 'Longer answers at a mid-range price'],
     avoidFor: ['Inputs longer than 16,384 tokens'],
   },
   'smartypants/gpt-oss-20b': {
-    slug: 'gpt-oss-20b', short: 'Strong chat, writing and coding.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
+    slug: 'gpt-oss-20b', short: 'The lowest price per token for chat, tool calls and structured output.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',
     useFor: ['Reasoning and tool use at a low listed price', 'Structured output'],
     avoidFor: ['Inputs longer than 16,384 tokens'],
   },
@@ -133,10 +133,13 @@ export const MODELS = catalog.models
       (m.kind === 'embedding'
         ? `${money(m.inputPricePerMillionUsd)} per million input tokens`
         : `${money(m.inputPricePerMillionUsd)} per million input tokens, ${money(m.outputPricePerMillionUsd)} per million output tokens`);
-    const status: 'released' | 'testing' = m.released ? 'released' : 'testing';
+    // Not in the live /v1/models list = switched off today, whatever its earlier status was.
+    const status: 'released' | 'testing' | 'off' = (m as { listed?: boolean }).listed === false ? 'off' : m.released ? 'released' : 'testing';
     const batchText = m.kind === 'text'
       ? `${money(m.inputPricePerMillionUsd * BATCH_PERCENT / 100)} per million tokens in and ${money(m.outputPricePerMillionUsd * BATCH_PERCENT / 100)} per million tokens out`
       : m.kind === 'embedding' ? `${money(m.inputPricePerMillionUsd * BATCH_PERCENT / 100)} per million tokens` : null;
+    const ctx = Number(m.contextTokens).toLocaleString('en-US');
+    x.avoidFor = x.avoidFor.map((a) => a.replace('16,384', ctx));
     return { ...m, ...x, facts: f, shortName, minMemoryGB, priceText, status, batchText, onlyHostedSince: ONLY_HOSTED[m.id] ?? null };
   })
   .sort((a, b) => Number(b.released) - Number(a.released) || a.minMemoryGB - b.minMemoryGB);

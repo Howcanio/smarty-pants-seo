@@ -7,9 +7,9 @@ eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "smarty pants alternatives"
 keywords: ["smarty pants vs openrouter", "smarty pants vs antseed", "antseed alternative", "smarty pants vs e2b", "cheap agent sandbox", "cheapest open model api", "e2b alternative", "openrouter alternative", "codespaces alternative", "cirrus runners alternative", "depot alternative"]
-summary: "SomeNodes runs open AI models and agent workspaces on idle Apple Silicon Macs, priced at the median seller of the same thing and free on Macs you own. Hosted providers offer things it does not: GPUs, x86 machines, longer context, guaranteed capacity and compliance reports. Each page below compares one provider with listed prices, dated, and says when to choose them instead."
+summary: "SomeNodes runs open AI models and agent workspaces on idle Apple silicon Macs, priced at the median seller of the same thing and free on Macs you own. Hosted providers offer things it does not: GPUs, x86 machines, longer context, guaranteed capacity and compliance reports. Each page below compares one provider with listed prices, dated, and says when to choose them instead."
 published: "2026-11-19"
-updated: "2026-11-21"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Is SomeNodes always the cheapest?"
@@ -20,9 +20,9 @@ faqs:
     a: "It runs on Macs people already own, so using your own or your Group's Macs is free, private work can stay on them, and spare time can earn. It also serves some open models nobody else hosts yet."
 related: ["/pricing/", "/inference/vs-centralized-providers/", "/groups/", "/workspaces/"]
 sources:
-  - label: "OpenRouter: model and seller list (19 Nov 2026)"
+  - label: "OpenRouter: model and seller list (8–10 Dec 2026)"
     url: "https://openrouter.ai/models"
-  - label: "Fly.io: AI sandbox pricing compared (prices checked 5 Oct 2026)"
+  - label: "Fly.io: AI sandbox pricing compared (rates checked 5 Oct 2026; rechecked on each vendor's page 10 Dec 2026)"
     url: "https://fly.io/learn/ai-sandbox-pricing/"
 ---
 
@@ -30,7 +30,7 @@ Every comparison here uses listed prices on a stated date and links to the sourc
 
 ## Using five of these at once?
 
-Most teams running agents stitch together a model API, a batch service, sandboxes, a dev VM, Mac CI and a worker host. SomeNodes puts models, embeddings, batches and scheduled jobs behind one key and one balance today, adds workspaces for agents (invite only for now), and has CI and Docker builds coming soon. All of it is free on your Group's Macs. Read [one account instead of five](/compare/one-account-for-ai-agents/).
+Most teams running agents stitch together a model API, a batch service, sandboxes, a dev VM, Mac CI and a worker host. SomeNodes puts models, embeddings, batches and scheduled jobs behind one key and one balance today, adds workspaces for agents (invite only for now), and has CI and Docker builds Planned. All of it is free on your Group's Macs. Read [one account instead of five](/compare/one-account-for-ai-agents/).
 
 ## Which comparison do you need?
 
@@ -44,7 +44,7 @@ Most teams running agents stitch together a model API, a batch service, sandboxe
 | Daytona | Sandboxes for AI agents | [SomeNodes vs. Daytona](/compare/smarty-pants-vs-daytona/) |
 | Modal | Sandboxes and serverless compute | [SomeNodes vs. Modal](/compare/smarty-pants-vs-modal/) |
 | GitHub's macOS runners | Mac and iPhone app builds, Mac CI | [SomeNodes vs. GitHub macOS runners](/compare/smarty-pants-vs-github-actions-macos-runners/) |
-| Cirrus Runners | Hosted Apple Silicon CI runners | [SomeNodes vs. Cirrus Runners](/compare/smarty-pants-vs-cirrus-runners/) |
+| Cirrus Runners | Hosted Apple silicon CI runners | [SomeNodes vs. Cirrus Runners](/compare/smarty-pants-vs-cirrus-runners/) |
 | GitHub Codespaces | Cloud dev machines | [SomeNodes vs. Codespaces](/compare/smarty-pants-vs-github-codespaces/) |
 | Render workers and cron | Background and scheduled work | [SomeNodes vs. Render workers](/compare/smarty-pants-vs-render-background-workers/) |
 | Depot or Docker Build Cloud | Remote Docker builds | [SomeNodes vs. Depot and Docker Build Cloud](/compare/smarty-pants-vs-docker-build-cloud-and-depot/) |

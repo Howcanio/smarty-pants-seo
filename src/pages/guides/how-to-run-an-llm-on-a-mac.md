@@ -1,23 +1,23 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Run an LLM on a Mac: MLX, LM Studio, Ollama, llama.cpp"
-description: "How to run an LLM on a Mac with Apple Silicon: the four main tools, how to pick a model size for your memory, and a full mlx-lm walkthrough."
+description: "How to run an LLM on a Mac with Apple silicon: the four main tools, how to pick a model size for your memory, and a full mlx-lm walkthrough."
 h1: "How to run an LLM on a Mac"
 eyebrow: "Guide"
 audience: "buyer"
 primaryKeyword: "run llm on mac"
 keywords: ["run llm on mac", "local llm mac", "mlx-lm", "lm studio mac", "ollama mac", "llama.cpp apple silicon", "run ai model locally mac"]
-summary: "To run an LLM on a Mac, use an Apple Silicon Mac and one of four free tools: mlx-lm (Apple's MLX in Python), LM Studio (a desktop app), Ollama (a command-line app with a local API) or llama.cpp (C/C++). Pick a 4-bit model whose file is well under your Mac's memory, since the model, its working memory and macOS all share the same RAM. If your Mac is too small, call a hosted API instead."
+summary: "To run an LLM on a Mac, use an Apple silicon Mac and one of four free tools: mlx-lm (Apple's MLX in Python), LM Studio (a desktop app), Ollama (a command-line app with a local API) or llama.cpp (C/C++). Pick a 4-bit model whose file is well under your Mac's memory, since the model, its working memory and macOS all share the same RAM. If your Mac is too small, call a hosted API instead."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 7
 faqs:
   - q: "Can I run an LLM on a Mac with 8 GB of memory?"
     a: "Sometimes, with small models. LM Studio says 8 GB Macs may still work if you stick to smaller models and modest context sizes, and recommends 16 GB or more."
   - q: "Which is better on a Mac, MLX or llama.cpp?"
     a: "Both use the Apple GPU. MLX is Apple's own framework and reads MLX-format models; llama.cpp reads GGUF files and runs on many platforms. Try the same model in both on your Mac and keep the one that suits you."
-  - q: "Do I need an Apple Silicon Mac?"
-    a: "For these tools, yes in practice. LM Studio lists Apple Silicon as its macOS requirement, and MLX is built for Apple silicon."
+  - q: "Do I need an Apple silicon Mac?"
+    a: "For these tools, yes in practice. LM Studio lists Apple silicon as its macOS requirement, and MLX is built for Apple silicon."
   - q: "Can my local model work with code written for the OpenAI API?"
     a: "Often, yes. mlx-lm's server, llama.cpp's server and LM Studio's server all offer OpenAI-style endpoints, so you point your client at the local address instead."
   - q: "When should I use a hosted API instead of a local model?"
@@ -44,7 +44,7 @@ sources:
     url: "https://huggingface.co/datasets/smartypantsnet/mac-benchmarks"
 ---
 
-An Apple Silicon Mac can run open language models on its own GPU, with no cloud account. The CPU and GPU share one pool of memory, so the main question is not "do I have a graphics card" but "does the model fit in my Mac's memory". This guide compares the four common tools, shows how to pick a model size, walks through one setup end to end, and says when a hosted API is the better choice.
+An Apple silicon Mac can run open language models on its own GPU, with no cloud account. The CPU and GPU share one pool of memory, so the main question is not "do I have a graphics card" but "does the model fit in my Mac's memory". This guide compares the four common tools, shows how to pick a model size, walks through one setup end to end, and says when a hosted API is the better choice.
 
 ## Which tools can run an LLM on a Mac?
 
@@ -60,7 +60,7 @@ Four free tools cover most people: mlx-lm, LM Studio, Ollama and llama.cpp. They
 A few details from each project's own pages:
 
 - **mlx-lm** is "a Python package for generating text and fine-tuning large language models on Apple silicon with MLX". It can also quantize a model and upload it to Hugging Face. See [What is MLX?](/guides/what-is-mlx/) for how MLX works.
-- **LM Studio** asks for an Apple Silicon Mac (M1/M2/M3/M4) and macOS 14.0 or newer, and recommends 16 GB+ of RAM. It says 8 GB Macs may still work "but stick to smaller models and modest context sizes" ([system requirements](https://lmstudio.ai/docs/app/system-requirements)).
+- **LM Studio** asks for an Apple silicon Mac (M1/M2/M3/M4) and macOS 14.0 or newer, and recommends 16 GB+ of RAM. It says 8 GB Macs may still work "but stick to smaller models and modest context sizes" ([system requirements](https://lmstudio.ai/docs/app/system-requirements)).
 - **Ollama** installs on macOS with one command or a `.dmg`, then `ollama run <model>` starts a chat ([README](https://github.com/ollama/ollama)).
 - **llama.cpp** calls Apple silicon "a first-class citizen", optimized with ARM NEON, Accelerate and Metal, and supports 1.5-bit to 8-bit integer quantization ([README](https://github.com/ggml-org/llama.cpp)).
 
@@ -128,7 +128,7 @@ A note on newer models: several recent Qwen builds on Hugging Face, such as [Qwe
 
 Use a hosted API when the model doesn't fit your Mac, when you need answers while your Mac is asleep or busy, or when many users send requests at once. A local model is the better choice when your data must not leave your machine and the model fits.
 
-Options include the large centralized providers and [SomeNodes](/inference/), which serves pinned, quantized builds of open models from other people's idle Apple Silicon Macs through an OpenAI-compatible API at `https://smartypants.network/v1`. You keep the OpenAI SDK and change the base URL and key. Each model runs as a named build (for example 4-bit MLX), listed with its price in [`/v1/models`](https://smartypants.network/v1/models).
+Options include the large centralized providers and [SomeNodes](/inference/), which serves pinned, quantized builds of open models from other people's idle Apple silicon Macs through an OpenAI-compatible API at `https://smartypants.network/v1`. You keep the OpenAI SDK and change the base URL and key. Each model runs as a named build (for example 4-bit MLX), listed with its price in [`/v1/models`](https://smartypants.network/v1/models).
 
 Trade-offs to know before you pick SomeNodes:
 

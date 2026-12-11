@@ -8,13 +8,13 @@ audience: "supplier"
 status: "invite"
 primaryKeyword: "how much can my mac earn"
 keywords: ["how much can my mac earn", "mac mini passive income how much", "smarty pants earnings", "smarty pants $1 a day"]
-summary: "Earn up to $1/day per eligible Mac during the intro offer. Eligible means a supported Apple Silicon Mac with 16 GB of memory or more, in the US, among the first 50 to join. A Mac earns only for hours it is on, plugged in, online and ready. Payouts go through Stripe with a 3% fee and a $3 minimum. Electricity, internet and tax are your costs."
+summary: "Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Eligible means a supported Apple silicon Mac with 16 GB of memory or more, in the US, among the first 50 to join. A Mac earns only for hours it is on, plugged in, online and ready. Payouts go through Stripe with a 3% fee and a $3 minimum. Electricity, internet and tax are your costs."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "How much can my Mac earn on SomeNodes?"
-    a: "Earn up to $1/day per eligible Mac during the intro offer. It is for supported Apple Silicon Macs with 16 GB of memory or more, in the US, and closes once 50 computers have joined. No income is promised."
+    a: "Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. It is for supported Apple silicon Macs with 16 GB of memory or more, in the US, and closes once 50 computers have joined. No income is promised."
   - q: "Do I need a job running to earn?"
     a: "Not during the intro offer. You are paid for hours the Mac is on, plugged in, online and ready, even with no job running."
   - q: "What is the payout fee?"
@@ -35,14 +35,16 @@ This page sets out what SomeNodes offers Mac owners today and what comes out of 
 
 ## What does the intro offer pay?
 
-Earn up to $1/day per eligible Mac during the intro offer. Check [smartypants.network](https://smartypants.network/) for the current terms.
+Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Check [smartypants.network](https://smartypants.network/) for the current terms.
 
-| Term | What the live site says (8 Nov 2026) |
+| Term | The offer |
 |---|---|
 | Rate | Up to $1 a day per eligible Mac, before withdrawal fees |
-| Who | The first 50 supported Apple Silicon Macs with 16 GB of memory or more, MacBooks included |
+| Who | The first 50 supported Apple silicon Macs with 16 GB of memory or more, MacBooks included |
 | Where | US only for now |
 | Paid for | Hours the Mac is on, plugged in, online and ready, even with no job running |
+| How long | One month for each Mac. After that, what you earn may change. |
+| Access | Invite only: Macs are invited in small batches |
 | Closes | Once 50 Macs have joined, the offer closes to new Macs |
 
 A Mac that is off, asleep, unplugged or paused part of the day earns less. Full terms are shown in the app before your Mac starts earning.

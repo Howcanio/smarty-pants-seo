@@ -10,7 +10,7 @@ primaryKeyword: "agent sandbox session"
 keywords: ["agent sandbox session", "persistent sandbox for ai agents", "run multiple commands in a sandbox", "cpu sessions api", "sp.workspace"]
 summary: "A SomeNodes workspace session keeps one sealed Linux VM open on a Mac so an agent can put files, run several commands and read results, then end it. Limits: up to 2 hours per workspace, 10 minutes idle, 10 minutes per command, files up to 16 MiB in and 64 MiB out. It costs $0.0666 an hour for 2 vCPU and 2 GB, billed per second, and is free on your own or your Group's Macs. If the Mac's owner returns, it ends within 5 seconds."
 published: "2026-11-09"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 4
 faqs:
   - q: "How long can a workspace session last?"
@@ -29,7 +29,7 @@ sources:
     url: "https://smartypants.network/docs/agents"
 ---
 
-A workspace session is the building block of SomeNodes agent workspaces. It keeps one sealed Linux VM open on an Apple Silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://smartypants.network/docs/agents).
+A workspace session is the building block of SomeNodes agent workspaces. It keeps one sealed Linux VM open on an Apple silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://smartypants.network/docs/agents).
 
 ## Who can use sessions today?
 

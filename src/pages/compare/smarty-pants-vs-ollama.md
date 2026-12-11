@@ -9,7 +9,7 @@ primaryKeyword: "ollama alternative for teams"
 keywords: ["ollama alternative for teams", "ollama vs smarty pants", "run llm on team macs", "self-hosted llm for team"]
 summary: "Ollama is open source software that runs models on one computer, and its page says running on your own hardware is unlimited. SomeNodes pools the Macs a team already owns into a Group with one OpenAI-compatible API, and adds paid use on other people's Macs. Pick Ollama for one machine you control. Pick SomeNodes when a team wants several Macs to act as one private AI. Facts checked 9 Dec 2026."
 published: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Is Ollama free?"
@@ -20,7 +20,7 @@ faqs:
     a: "Yes. Both speak an API that OpenAI-style clients understand, so you can keep Ollama on a laptop and use a Group for the shared Macs."
   - q: "Does SomeNodes have a free plan?"
     a: "Members of a Group use the Group's Macs free. A free Entry seat and a Pro seat at about $49 per person a month are planned, and Pro is not on sale."
-related: ["/compare/", "/groups/", "/groups/pro/", "/guides/private-ai-for-your-team-on-your-own-macs/", "/compare/team-ai-free-plans-and-pro-compared/"]
+related: ["/compare/", "/groups/", "/groups/#roadmap", "/guides/private-ai-for-your-team-on-your-own-macs/", "/compare/team-ai-free-plans-and-pro-compared/"]
 sources:
   - label: "Ollama: pricing (9 Dec 2026)"
     url: "https://ollama.com/pricing"
@@ -43,6 +43,8 @@ Ollama and SomeNodes both put open models on Macs. The difference is how many Ma
 | Data | Prompts "never stored or trained on" for its cloud models | Ordinary API calls store no prompts, only content-free records; Group only keeps work on the Group's Macs |
 
 Sources: [Ollama pricing](https://ollama.com/pricing), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt).
+
+**Why pick SomeNodes anyway?** Several Macs act as one private AI for a team, with an API and shared workspaces. Ollama is the right pick for one machine, and it is free.
 
 ## When is Ollama the better choice?
 

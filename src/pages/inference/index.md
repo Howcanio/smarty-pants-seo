@@ -1,21 +1,21 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "LLM inference API on Apple Silicon Macs | SomeNodes"
-description: "SomeNodes is an LLM inference API that runs pinned, quantized builds of open models on Apple Silicon Macs, priced per token, behind an OpenAI-compatible endpoint."
-h1: "LLM inference API on Apple Silicon Macs"
+title: "LLM inference API on Apple silicon Macs | SomeNodes"
+description: "SomeNodes is an LLM inference API that runs pinned, quantized builds of open models on Apple silicon Macs, priced per token, behind an OpenAI-compatible endpoint."
+h1: "LLM inference API on Apple silicon Macs"
 eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "llm inference api"
 keywords: ["llm inference api", "apple silicon inference", "open model api", "openai compatible api", "mlx inference api", "qwen api"]
-summary: "SomeNodes is an LLM inference API that sends your requests to Apple Silicon Macs their owners make available when idle. You call pinned, quantized builds of upstream open-weight models through an OpenAI-compatible endpoint at https://smartypants.network/v1 and pay per token. It fits everyday text work and embeddings where an open model is good enough and price matters. It is not a fit for frontier-size models, long context or strict latency guarantees."
+summary: "SomeNodes is an LLM inference API that sends your requests to Apple silicon Macs their owners make available when idle. You call pinned, quantized builds of upstream open-weight models through an OpenAI-compatible endpoint at https://smartypants.network/v1 and pay per token. It fits everyday text work and embeddings where an open model is good enough and price matters. It is not a fit for frontier-size models, long context or strict latency guarantees."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is the SomeNodes inference API?"
-    a: "It is an OpenAI-compatible API at https://smartypants.network/v1 that runs pinned, quantized builds of open models on Apple Silicon Macs that owners make available when idle. You pay per token, at the price listed for each model in /v1/models."
+    a: "It is an OpenAI-compatible API at https://smartypants.network/v1 that runs pinned, quantized builds of open models on Apple silicon Macs that owners make available when idle. You pay per token, at the price listed for each model in /v1/models."
   - q: "Which models can I call?"
-    a: "The catalog lists chat models (Qwen3.5 9B, Qwen3.8 27B, Nanbeige4.3 33B), an embedding model (Qwen3 Embedding 0.6B), and several models in testing, including gpt-oss-20b, Whisper large-v3 turbo and FLUX.1 schnell. Check is_ready on /v1/models before you send traffic, because availability changes hour to hour."
+    a: "On [[CATALOG_DATE]] the live catalog listed ten Live chat, embedding and reranking models (Qwen3.5 9B, Qwen3.8 27B, Qwen3.6 35B-A3B, gpt-oss-20b, Nanbeige4.3 33B, Arete 27B, Axion 1.0 35B, Muse Glimmer 30B, Qwen3 Embedding 0.6B, Qwen3 Reranker 0.6B) and Qwen3.5 4B in testing. Speech to text, pictures and video are switched off for now. Check is_ready on /v1/models before you send traffic, because availability changes hour to hour."
   - q: "Can I use the OpenAI SDK?"
     a: "Yes. Change the base URL to https://smartypants.network/v1 and the API key to your SomeNodes key, and keep the rest of your OpenAI SDK code."
   - q: "Am I charged if a request fails?"
@@ -42,7 +42,7 @@ sources:
     url: "https://smartypants.network/for-teams"
 ---
 
-SomeNodes is an inference API for open models that run on Apple Silicon Macs. Owners make their Macs available when idle, and your requests go to one of them. This page covers what you can call, how to call it, and when another provider is the better choice.
+SomeNodes is an inference API for open models that run on Apple silicon Macs. Owners make their Macs available when idle, and your requests go to one of them. This page covers what you can call, how to call it, and when another provider is the better choice.
 
 ## What is SomeNodes inference?
 
@@ -50,30 +50,15 @@ It is an OpenAI-compatible API for pinned, quantized builds of upstream open-wei
 
 Each model is served as one specific build, for example a 4-bit MLX build. [`/v1/models`](https://smartypants.network/v1/models) names it in `build_id` and `quantization`, so you know exactly what answered your request. You pay per token at the price listed for each model, and you are not charged for a request SomeNodes can't serve.
 
-Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Group sign-up is invite only for now ("Opening soon").
+Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Groups are invite only today.
 
 ## Which models can you call?
 
-Most models are released; a few are in testing. Prices below are the listed price on 19 Nov 2026, and every model and product is on the [price page](/pricing/); [`/v1/models`](https://smartypants.network/v1/models) always has the current price.
+Statuses use one set of labels: Live (listed and priced on the live catalog), In testing, Invite only, Planned and Switched off. Prices below are the listed prices read from the live catalog on [[CATALOG_DATE]], and every model and product is on the [price page](/pricing/); [`/v1/models`](https://smartypants.network/v1/models) always has the current price.
 
-| Model (API name) | What it does | Context / max output | Listed price (19 Nov 2026) | Status |
-|---|---|---|---|---|
-| [smartypants/qwen3.5-9b](/ai-models/qwen3-5-9b/) | chat | 16,384 / 4,096 | $0.10 in / $0.15 out per M tokens | Released |
-| [smartypants/qwen3.8-27b](/ai-models/qwen3-8-27b/) | chat | 16,384 / 4,096 | $0.21 / $2.10 per M tokens | Released |
-| [smartypants/nanbeige4.3-33b](/ai-models/nanbeige4-3-33b/) | chat | 16,384 / 4,096 | $0.30 / $2.00 per M tokens | Released |
-| [smartypants/qwen3-embedding-0.6b](/ai-models/qwen3-embedding-0-6b/) | embeddings, 1,024 dims or fewer | 8,192 | $0.01 in per M tokens | Released |
-| [smartypants/qwen3.5-4b](/ai-models/qwen3-5-4b/) | chat | 8,192 / 2,048 | $0.10 / $0.25 per M tokens | In testing, opens soon |
-| [smartypants/qwen3.6-35b-a3b](/ai-models/qwen3-6-35b-a3b/) | chat, mixture of experts | 98,304 / 4,096 | $0.10 / $0.925 per M tokens | Released |
-| [smartypants/gpt-oss-20b](/ai-models/gpt-oss-20b/) | chat, mixture of experts | 16,384 / 4,096 | $0.03 / $0.15 per M tokens | Released |
-| [smartypants/whisper-large-v3-turbo](/ai-models/whisper-large-v3-turbo/) | speech to text, up to 30 min or 25 MB per file | n/a | about $0.011 an hour of audio | In testing, opens soon |
-| [smartypants/flux.1-schnell](/ai-models/flux-1-schnell/) | images, up to 4 per request, up to 1536×1024 | n/a | $0.003 a picture | In testing, opens soon |
-| [smartypants/arete-27b](/ai-models/arete-27b/) | chat | 16,384 / 4,096 | $0.20 / $1.20 per M tokens | Released |
-| [smartypants/axion-1.0-35b](/ai-models/axion-1-0-35b/) | chat, mixture of experts | 16,384 / 4,096 | $0.09 / $0.80 per M tokens | Released |
-| [smartypants/muse-glimmer-30b](/ai-models/muse-glimmer-30b/) | chat | 16,384 / 4,096 | $0.325 / $1.35 per M tokens | Released |
-| [smartypants/qwen3-reranker-0.6b](/ai-models/qwen3-reranker-0-6b/) | reranking | n/a | $0.0095 in per M tokens | Released |
-| [smartypants/wan2.2-5b-video](/ai-models/wan2-2-5b-video/) | video, 2 to 5 second clips at 480p | n/a | $0.0125 a clip | Released |
+[[MODEL_TABLE]]
 
-"Released" does not mean a model is online right now. Availability changes hour to hour, because it depends on which Macs are idle. Check `is_ready` on `/v1/models` before you send traffic; when it is false, keep your current provider. See all models on [/ai-models/](/ai-models/) and costs on [/inference/pricing/](/inference/pricing/).
+"Live" does not mean a model is online right now. Availability changes hour to hour, because it depends on which Macs are idle. Check `is_ready` on `/v1/models` before you send traffic; when it is false, keep your current provider. See all models on [/ai-models/](/ai-models/) and costs on [/inference/pricing/](/inference/pricing/).
 
 ## How do you call it?
 
@@ -98,10 +83,10 @@ The endpoints that exist today ([llms.txt](https://smartypants.network/llms.txt)
 | `GET /v1/models` | models, prices, context size, `is_ready` | [OpenAI-compatible API](/inference/openai-compatible-api/) |
 | `POST /v1/chat/completions` | chat, with streaming, tools and JSON output | [OpenAI-compatible API](/inference/openai-compatible-api/) |
 | `POST /v1/embeddings` | text embeddings | [Embeddings API](/inference/embeddings-api/) |
-| `POST /v1/audio/transcriptions` | speech to text (model in testing) | [Speech to text API](/inference/speech-to-text-api/) |
+| `POST /v1/audio/transcriptions` | speech to text (switched off for now) | [Speech to text API](/inference/speech-to-text-api/) |
 | `/mcp` and `/mcp/account` | MCP servers for AI apps and agents | [OpenAI-compatible API](/inference/openai-compatible-api/#can-you-use-it-from-an-ai-app-through-mcp) |
 
-Image generation with FLUX.1 schnell is in testing; see [/inference/image-generation-api/](/inference/image-generation-api/). Video generation is Planned and not available; see [/inference/video-generation/](/inference/video-generation/).
+Pictures with FLUX.1 schnell, speech to text and video with Wan 2.2 are Switched off for now; see [pictures](/inference/image-generation-api/), [speech to text](/inference/speech-to-text-api/) and [video](/inference/video-generation/) for what each will do and its price when it is back on.
 
 [[API_ACCESS]]
 
@@ -112,7 +97,7 @@ It fits everyday text work where an open model is good enough and price matters.
 - **Good fit:** summaries, extraction, classification, drafting, tool calls, JSON output, and embeddings. Measure quality on your own non-sensitive examples first.
 - **Not a fit yet:** work that needs a frontier-size model, more context than a model lists, or strict latency guarantees. Keep your current provider for those, and as a fallback.
 
-The listed context is 16,384 tokens or less for every chat model. If your prompts are longer, a hosted provider with a larger context window is the better choice today. For a side-by-side view, see [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).
+Most chat models list a 16,384-token context; Qwen3.6 35B-A3B lists 98,304. If your prompts are longer, a hosted provider with a larger context window is the better choice today. For a side-by-side view, see [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).
 
 ## What should you know about data?
 

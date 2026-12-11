@@ -9,7 +9,7 @@ primaryKeyword: "apple harbor app"
 keywords: ["apple harbor app", "claris harbor", "harbor local ai mac", "mac cluster ai", "thunderbolt 5 mac cluster", "local ai server mac"]
 summary: "Harbor is a Mac app from Claris, Apple's subsidiary, that news reports describe as turning Apple silicon Macs you own into a private AI server. It is in early access, with no price or release date. SomeNodes is available today. It also runs open models on Apple silicon Macs: models you keep on your own Mac, your team's Macs through a Group, or a network of member Macs when you need capacity on demand. Developers pay per token through an OpenAI-compatible API, and Mac owners can earn from idle time."
 published: "2026-11-11"
-updated: "2026-11-21"
+updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is Apple's Harbor app?"
@@ -61,7 +61,7 @@ On 10 November 2026, [MacRumors reported](https://www.macrumors.com/2026/11/10/a
 - **For developers:** call pinned open models through an OpenAI-compatible API at `https://smartypants.network/v1` and pay per token. Each model's exact build is listed at [/v1/models](https://smartypants.network/v1/models). You are not charged for a request SomeNodes can't serve. [[API_ACCESS]]
 - **For teams:** put your company's own Macs in a Group. Members use them for AI at no charge, and you can set the Group so its work runs only on your Group's Macs ([For teams](https://smartypants.network/for-teams)). Group sign-up is invite only for now.
 - **Keep a model on your own Mac:** if your Mac is in SomeNodes, pick a model in the Mac app to keep on it (one model per account for now), and your own requests for them run on that Mac for free. If it is busy or off, the request goes to the network at the normal price. Kept models also work with no internet: apps on the Mac call them at `http://127.0.0.1:7777/v1`, or you can use the Chat on this Mac window, and nothing leaves the Mac.
-- **For Mac owners:** earn from a Mac that would otherwise sit idle. Earn up to $1/day per eligible Mac during the intro offer. Eligible means a supported Apple silicon Mac with 16 GB of memory or more, in the US. Mac owner sign-up is invite only for now.
+- **For Mac owners:** earn from a Mac that would otherwise sit idle. Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Eligible means a supported Apple silicon Mac with 16 GB of memory or more, in the US. Mac owner sign-up is invite only for now.
 
 ## What is Harbor?
 

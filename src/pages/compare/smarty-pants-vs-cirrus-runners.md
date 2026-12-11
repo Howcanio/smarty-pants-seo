@@ -1,16 +1,16 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "SomeNodes vs. Cirrus Runners for macOS CI"
-description: "Cirrus Runners rents Apple Silicon GitHub Actions runners for a flat monthly fee. SomeNodes runners on your own or your company's Macs are coming soon, and free."
+description: "Cirrus Runners rents Apple silicon GitHub Actions runners for a flat monthly fee. SomeNodes runners on your own or your company's Macs are Planned, and free."
 h1: "SomeNodes vs. Cirrus Runners"
 eyebrow: "Compare"
 audience: "buyer"
 status: "planned"
 primaryKeyword: "cirrus runners alternative"
 keywords: ["cirrus runners alternative", "macos github actions runner", "free macos ci", "self-hosted mac runner", "apple silicon ci"]
-summary: "Cirrus Runners rents macOS M4 Pro runners for GitHub Actions at a fixed $150 a month per concurrent runner with unlimited minutes (listed 21 Nov 2026). SomeNodes GitHub Actions runners, coming soon and not on sale today, will run jobs on Macs you or your company already own, free, in a fresh VM per job. Cirrus is the choice if you don't own spare Macs or need runners today."
+summary: "Cirrus Runners rents macOS M4 Pro runners for GitHub Actions at a fixed $150 a month per concurrent runner with unlimited minutes (listed 10 Dec 2026). SomeNodes GitHub Actions runners, Planned and not on sale today, will run jobs on Macs you or your company already own, free, in a fresh VM per job. Cirrus is the choice if you don't own spare Macs or need runners today."
 published: "2026-11-21"
-updated: "2026-11-21"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Can I use SomeNodes runners today?"
@@ -21,7 +21,7 @@ faqs:
     a: "The plan is that your GitHub token stays encrypted on SomeNodes, each runner gets a one-job pass that expires, the VM is thrown away after the job, and signing keys are never sent to a Mac."
 related: ["/compare/", "/compare/smarty-pants-vs-github-actions-macos-runners/", "/compare/one-account-for-ai-agents/", "/groups/"]
 sources:
-  - label: "Cirrus Runners (checked 21 Nov 2026)"
+  - label: "Cirrus Runners (checked 10 Dec 2026)"
     url: "https://cirrus-runners.app/"
 ---
 
@@ -35,9 +35,11 @@ Cirrus Runners and GitHub's own macOS runners solve the same problem: you need m
 | Price | Free | $150 a month per concurrent runner, unlimited minutes |
 | A fresh VM per job | Yes | See Cirrus's docs |
 | Same account as models and workspaces | Yes | No |
-| Status on 21 Nov 2026 | Coming soon | Available |
+| Status on 21 Nov 2026 | Planned | Available |
 
-Source: [Cirrus Runners](https://cirrus-runners.app/), checked 21 Nov 2026.
+Source: [Cirrus Runners](https://cirrus-runners.app/), checked 10 Dec 2026.
+
+**Why pick SomeNodes anyway?** CI would run on Macs you already own at no per-minute charge, under the same account as your models. Cirrus is the one to pick today: it is available and SomeNodes runners are Planned.
 
 ## When should I pick Cirrus?
 

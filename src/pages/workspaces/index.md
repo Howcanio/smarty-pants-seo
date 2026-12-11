@@ -1,16 +1,16 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Agent sandbox: SomeNodes agent workspaces"
-description: "Agent workspaces on Apple Silicon Macs: a sealed Linux VM per job for code, files, tests and coding agents. Free on your own Macs, $0.0666 an hour elsewhere."
+description: "Agent workspaces on Apple silicon Macs: a sealed Linux VM per job for code, files, tests and coding agents. Free on your own Macs, $0.0666 an hour elsewhere."
 h1: "Agent workspaces: a sealed Linux VM for each agent job"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "invite"
 primaryKeyword: "agent sandbox"
 keywords: ["agent sandbox", "cloud sandbox for ai agents", "ai agent workspace", "sandbox for ai agents", "code execution sandbox"]
-summary: "A SomeNodes workspace is a sealed ARM64 Linux VM on an Apple Silicon Mac where an agent can clone a repo, run commands and tests, keep files, call models and hand back results. It is billed per second for the size you pick and free while paused: $0.0666 an hour for 2 vCPU and 2 GB, $0.083 for 2 vCPU and 4 GB, and nothing on Macs you or your Group own. Paid use on other people's Macs is on SomeNodes' own account first. The Mac's owner always comes first."
+summary: "A SomeNodes workspace is a sealed ARM64 Linux VM on an Apple silicon Mac where an agent can clone a repo, run commands and tests, keep files, call models and hand back results. It is billed per second for the size you pick and free while paused: $0.0666 an hour for 2 vCPU and 2 GB, $0.083 for 2 vCPU and 4 GB, and nothing on Macs you or your Group own. Paid use on other people's Macs is on SomeNodes' own account first. The Mac's owner always comes first."
 published: "2026-11-09"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Can I use SomeNodes agent workspaces today?"
@@ -31,7 +31,7 @@ sources:
     url: "https://smartypants.network/v1/prices/workspaces"
 ---
 
-An agent sandbox is a place where an AI agent can run code, keep files and try things without touching your own machine. A SomeNodes workspace puts that sandbox in a sealed Linux VM on an Apple Silicon Mac. One workspace can take a whole job: clone a repo, install, let a coding agent change it, run the tests and hand back the files.
+An agent sandbox is a place where an AI agent can run code, keep files and try things without touching your own machine. A SomeNodes workspace puts that sandbox in a sealed Linux VM on an Apple silicon Mac. One workspace can take a whole job: clone a repo, install, let a coding agent change it, run the tests and hand back the files.
 
 ## What can a workspace do?
 
@@ -48,7 +48,7 @@ Run several commands in one VM, keep files between them, and give results back. 
 | Public links | Share a server running in the workspace until it ends | `POST /v1/cpu/sessions/{id}/links` |
 | Saved setups from a Dockerfile | Run its RUN, ENV, WORKDIR and COPY steps once and save the result | `smartypants setup NAME --dockerfile` |
 | Task board | Agents claim tasks with a lease; offline writes are kept and sent later | `/v1/board/...` |
-| [Mac app builds](/workspaces/mac-builds/) | Xcode builds on your own Macs | Coming, switched off today |
+| [Mac app builds](/workspaces/mac-builds/) | Xcode builds on your own Macs | Planned |
 | [Always-on agents](/workspaces/always-on-agents/) | An agent that keeps working for days | Planned |
 
 ## Who can use it, and what does it cost?

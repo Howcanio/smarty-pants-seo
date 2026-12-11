@@ -16,8 +16,8 @@ export const SITE = {
   /** Pages stay noindexed unless INDEXABLE=true, so a staging copy never competes with smartypants.network. */
   indexable: env.INDEXABLE === 'true',
   /** Date the facts on this site were last checked against the live product. */
-  checked: '2026-11-19',
-  checkedLabel: 'November 19, 2026',
+  checked: '2026-12-11',
+  checkedLabel: 'December 11, 2026',
 };
 
 /** The current Mac owner offer, word for word from the live home page and FAQ (checked 9 Nov 2026). */
@@ -30,9 +30,9 @@ export const OWNER_OFFER = {
   requirements: 'Apple silicon Mac with 16 GB of memory or more, macOS 14 or later',
   region: 'US only for now',
   /** The one approved earnings line (Nat, 10 Nov 2026). */
-  line: 'Earn up to $1/day per eligible Mac during the intro offer.',
+  line: 'Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change.',
   /** The conditions that go with it. */
-  conditions: 'It is for the first 50 supported Macs, US only, and pays only for hours the Mac is on, plugged in, online and ready.',
+  conditions: 'The intro offer is invite only, for the first 50 supported Macs, US only, and lasts one month for each Mac. It pays only for hours the Mac is on, plugged in, online and ready.',
 };
 
 export { API_ACCESS, API_ACCESS_TEXT, MAC_ACCESS_TEXT, PRIVACY_TEXT, expandTokens } from './access.mjs';
@@ -66,7 +66,7 @@ export const COMPUTE_LINKS = [
   { href: '/workspaces/model-calls/', label: 'Model calls from workspaces' },
   { href: '/workspaces/fleets/', label: 'Fleets' },
   { href: '/cpu/', label: 'Short code jobs' },
-  { href: '/workspaces/mac-builds/', label: 'Mac app builds (coming)' },
+  { href: '/workspaces/mac-builds/', label: 'Mac app builds (Planned)' },
   { href: '/workspaces/always-on-agents/', label: 'Always-on agents (planned)' },
   { href: '/groups/', label: 'Groups: your team\'s own Macs' },
 ];

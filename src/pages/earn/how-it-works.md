@@ -10,7 +10,7 @@ primaryKeyword: "how to rent out my mac for ai"
 keywords: ["how to rent out my mac for ai", "smarty pants mac app", "share mac compute", "mac ai node setup", "which ai models can my mac run"]
 summary: "You run a 3-second browser check, leave your email and wait for an invite. Then you install the signed SomeNodes app, connect the Mac, and the app verifies its chip, memory, disk, power, temperature and real model speed. Once ready, the Mac serves AI requests while idle and you are paid through Stripe. Which models it can hold depends on its memory."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Do I have to install anything to see if my Mac qualifies?"
@@ -101,7 +101,7 @@ Each Mac's owner chooses its network:
 | General network only | Requests from the wider SomeNodes network |
 | Both | Its Group and the general network |
 
-SomeNodes is candid that this is not for everyone: "Use a hosted small model if the cheapest, least-effort AI is your only goal." Group sign-up is invite only and listed as "Opening soon."
+SomeNodes is candid that this is not for everyone: "Use a hosted small model if the cheapest, least-effort AI is your only goal." Group sign-up is invite only and listed as Invite only.
 
 ## What should I do next?
 

@@ -8,19 +8,19 @@ audience: "supplier"
 status: "invite"
 primaryKeyword: "earn money with my mac"
 keywords: ["earn money with my mac", "passive income mac mini", "make money with idle mac", "rent out my mac for ai", "mac mini side income"]
-summary: "SomeNodes pays owners of eligible Apple Silicon Macs (16 GB memory or more, macOS 14 or later) to keep them available for AI work while idle. Earn up to $1/day per eligible Mac during the intro offer (US only, first 50 Macs, paid only for hours the Mac is on, idle and ready). You pay for electricity and internet. Owners are invited in small batches; start with the 3-second browser check."
+summary: "SomeNodes pays owners of eligible Apple silicon Macs (16 GB memory or more, macOS 14 or later) to keep them available for AI work while idle. Earn up to $1/day per eligible Mac during the one-month intro offer (invite only, US only, first 50 Macs, paid only for hours the Mac is on, idle and ready). You pay for electricity and internet. Owners are invited in small batches; start with the 3-second browser check."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Can I earn money with my Mac on SomeNodes today?"
     a: "Only if you are invited. SomeNodes is inviting Macs in small batches, and the Mac app download is for invited testers for now. Run the 3-second check at smartypants.network and leave your email to get in line."
   - q: "Which Macs qualify?"
-    a: "An Apple Silicon Mac with 16 GB of memory or more and macOS 14 or later. The app also checks for 15 GB or more of free disk, power, temperature, system pressure, network and a model benchmark, and MacBooks must be plugged in while serving."
+    a: "An Apple silicon Mac with 16 GB of memory or more and macOS 14 or later. The app also checks for 15 GB or more of free disk, power, temperature, system pressure, network and a model benchmark, and MacBooks must be plugged in while serving."
   - q: "How much does the intro offer pay?"
-    a: "Earn up to $1/day per eligible Mac during the intro offer. It is US only, for the first 50 supported Macs, and pays only for hours the Mac is on, plugged in, online and ready. It is not a promise of income."
+    a: "Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. It is US only, for the first 50 supported Macs, and pays only for hours the Mac is on, plugged in, online and ready. It is not a promise of income."
   - q: "Is a Mac mini a good fit?"
-    a: "SomeNodes says Apple Silicon Mac minis with 16 GB or more of memory are a primary launch target. The app checks the exact machine before any paid work."
+    a: "SomeNodes says Apple silicon Mac minis with 16 GB or more of memory are a primary launch target. The app checks the exact machine before any paid work."
   - q: "Can SomeNodes see my files or screen?"
     a: "The app does not ask for macOS file, screen-recording or accessibility permissions; that is a design, not a technical guarantee. You can pause at any time."
 related: ["/earn/how-it-works/", "/earn/safety-and-controls/", "/earn/earnings/", "/macs/", "/guides/make-money-with-an-idle-mac/"]
@@ -37,21 +37,21 @@ sources:
     url: "https://smartypants.network/legal"
 ---
 
-SomeNodes (smartypants.network) connects AI requests to Apple Silicon Macs that their owners make available when idle. If your Mac qualifies and you are invited, the Mac app runs approved open AI models while you are away, and you are paid for the hours it is ready. This page covers who qualifies, what the current offer is, what it costs you and how to get in line.
+**Joining is invite only today.** SomeNodes (smartypants.network) connects AI requests to Apple silicon Macs that their owners make available when idle. If your Mac qualifies and you are invited, the Mac app runs approved open AI models while you are away, and you are paid for the hours it is ready. This page covers who qualifies, what the current offer is, what it costs you and how to get in line.
 
 ## What is SomeNodes for Mac owners?
 
 It is a signed Mac app that lets an idle, eligible Mac answer AI requests for the SomeNodes network. Developers send requests through an API, and a Mac in the network runs the model and sends back the answer.
 
-The live home page puts it simply: "Your Mac earns money while you're not using it." The app is a normal windowed app, not a menu bar item, and it updates itself through **Check for updates…** inside the app.
+Owning the Mac is the whole job: it earns while you are not using it. The app is a normal windowed app, not a menu bar item, and it updates itself through **Check for updates…** inside the app.
 
 ## Does my Mac qualify?
 
-You need an Apple Silicon Mac with 16 GB of memory or more, running macOS 14 or later. The app then checks the rest before any paid work, according to the [qualification page](https://smartypants.network/compatibility).
+You need an Apple silicon Mac with 16 GB of memory or more, running macOS 14 or later. The app then checks the rest before any paid work, according to the [qualification page](https://smartypants.network/compatibility).
 
 | Requirement | What SomeNodes checks |
 |---|---|
-| Chip | Apple Silicon (M-series) |
+| Chip | Apple silicon (M-series) |
 | Memory | 16 GB unified memory or more |
 | macOS | macOS 14 or later |
 | Free disk | 15 GB or more |
@@ -63,7 +63,7 @@ Mac minis with 16 GB or more are "a primary launch target," and MacBooks are inc
 
 ## What does the current intro offer pay?
 
-**Earn up to $1/day per eligible Mac during the intro offer.** It is US only and applies to the first 50 supported Apple Silicon Macs with 16 GB or more.
+**Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change.** It lasts one month for each Mac. It is invite only, US only and applies to the first 50 supported Apple silicon Macs with 16 GB or more.
 
 You are paid only for the hours the Mac is on, plugged in, online and ready. Nothing here is a promise of income. The [Node Operator Agreement](https://smartypants.network/legal) says no demand, work, availability or earnings are promised. The full details, including the payout fee, are on [how earnings work](/earn/earnings/).
 
@@ -87,6 +87,6 @@ When you run the check and leave your email, your test result travels with your 
 
 ## What is the next step?
 
-Run the 3-second check at [smartypants.network](https://smartypants.network/). There is no download. The check runs in your browser. SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
+Run the 3-second check at [smartypants.network](https://smartypants.network/). There is no download. The check runs in your browser, then SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
 
 The browser result is only an estimate. No browser result allows paid work: the signed app verifies the exact chip, memory, disk and real speed first. Read [how it works](/earn/how-it-works/) for every step from check to payout, or the guide to [making money with an idle Mac](/guides/make-money-with-an-idle-mac/) for a wider view of the options.

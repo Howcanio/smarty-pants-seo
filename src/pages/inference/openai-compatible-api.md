@@ -9,7 +9,7 @@ primaryKeyword: "openai compatible api for qwen"
 keywords: ["openai compatible api for qwen", "openai compatible api", "qwen api", "openai sdk base url", "open model api", "mcp server llm"]
 summary: "SomeNodes has an OpenAI-compatible API at https://smartypants.network/v1 for Qwen and other open models. Keep the OpenAI SDK and change two things: the base URL and the API key. Chat models support streaming, tools, JSON output through response_format, and a reasoning switch. A 402 means low balance; a 429 or 503 means no Mac is free, so wait Retry-After seconds or use your fallback provider."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is the base URL for the SomeNodes API?"
@@ -99,7 +99,7 @@ Four HTTP endpoints and two MCP servers ([llms.txt](https://smartypants.network/
 | `GET /v1/models` | every model with prices, context size and `is_ready` |
 | `POST /v1/chat/completions` | chat in the OpenAI format: streaming, tools and JSON output |
 | `POST /v1/embeddings` | embeddings in the OpenAI format ([Embeddings API](/inference/embeddings-api/)) |
-| `POST /v1/audio/transcriptions` | speech to text, multipart upload ([Speech to text API](/inference/speech-to-text-api/)); model in testing |
+| `POST /v1/audio/transcriptions` | speech to text, multipart upload ([Speech to text API](/inference/speech-to-text-api/)); model switched off for now |
 
 Before sending real traffic, read `is_ready` for your model on `/v1/models`. When it is false, keep your current provider.
 
@@ -115,7 +115,7 @@ Each model lists its own `supported_parameters` on [`/v1/models`](https://smarty
 | `response_format` | JSON output (`supported_features` lists `structured_output`) |
 | `reasoning` | SomeNodes extension: `{"enabled": true}` turns model thinking on; `default_reasoning` is `disabled` |
 
-Each model also lists `context_length` and `max_completion_tokens`. The released chat models list 16,384 and 4,096. Requests longer than that are not a fit; see [when SomeNodes is a fit](/inference/#when-is-smarty-pants-a-good-fit).
+Each model also lists `context_length` and `max_completion_tokens`. Most Live chat models list 16,384 and 4,096; Qwen3.6 35B-A3B lists 98,304 and 16,384. Requests longer than that are not a fit; see [when SomeNodes is a fit](/inference/#when-is-smarty-pants-a-good-fit).
 
 ### Streaming and tools in Python
 
