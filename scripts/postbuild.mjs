@@ -26,7 +26,7 @@ const first = (html, re) => {
   return m ? decode(m[1].trim()) : '';
 };
 
-const files = walk(DIST).filter((f) => f.endsWith('.html'));
+const files = walk(DIST).filter((f) => f.endsWith('.html') && !/http-equiv="refresh"/.test(readFileSync(f, 'utf8'))); // redirect stubs are not pages
 const pages = files.map((file) => {
   const html = readFileSync(file, 'utf8');
   const rel = relative(DIST, file).split(sep).join('/');
@@ -115,7 +115,7 @@ const llms = [
   '> SomeNodes (formerly Smarty Pants; smartypants.network) is a distributed inference network powered by independently owned Macs. It runs pinned, quantized builds (named in /v1/models) of upstream open-weight AI models on idle Apple silicon Macs that owners make available. Developers call them through an OpenAI-compatible API at https://smartypants.network/v1 and pay per token; you are not charged for a request SomeNodes cannot serve. Mac owners with an Apple silicon Mac with 16 GB or more get paid for the hours their Mac is ready; during the intro offer they earn up to $1/day per eligible Mac (first 50 Macs, US only). ' + API_ACCESS_TEXT[API_ACCESS] + ' ' + MAC_ACCESS_TEXT + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
   '',
   `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://smartypants.network/v1/models)`,
-  ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.released ? 'released' : 'in testing, opens soon'}; ${m.description}`),
+  ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.listed === false ? 'Switched off' : m.released ? 'Live' : 'In testing'}; ${m.description.replaceAll('Smarty Pants', 'SomeNodes')}`),
   '',
   '## What is open to whom (checked 19 Nov 2026)',
   '- Model calls, batches (half price), embeddings, reranking and video: anyone with an API key.',

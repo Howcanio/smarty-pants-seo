@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "How much RAM to run an LLM: Mac memory guide"
-description: "How much RAM you need to run an LLM: the parameters × bits ÷ 8 rule, KV cache and macOS headroom, plus measured peak memory on Apple Silicon Macs."
+description: "How much RAM you need to run an LLM: the parameters × bits ÷ 8 rule, KV cache and macOS headroom, plus measured peak memory on Apple silicon Macs."
 h1: "How much RAM do you need to run an LLM?"
 eyebrow: "Guide"
 audience: "both"
@@ -9,7 +9,7 @@ primaryKeyword: "how much ram to run an llm"
 keywords: ["how much ram to run an llm", "llm memory requirements", "vram for llm", "mac unified memory llm", "4-bit model size", "kv cache memory"]
 summary: "Estimate the weights first: parameters × bits per weight ÷ 8 gives bytes. A 4-bit MLX build uses about 4.5 bits per weight once group scales are counted, so a 27-billion-parameter model is about 16 GB on disk. Then add the KV cache, which grows with prompt length, and leave room for macOS. In SomeNodes measurements, Qwen 3.8 27B peaked at 18.26 GB, which is why it needs a 32 GB Mac."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 7
 faqs:
   - q: "How much RAM does a 7B or 8B model need?"
@@ -58,7 +58,7 @@ sources:
     url: "https://smartypants.network/v1/models"
 ---
 
-The memory a language model needs comes from three things: the weights, the working memory for your prompt and answer, and everything else your computer is running. On an Apple Silicon Mac all three share one pool of unified memory, so you can add them up against the number on About This Mac. Here is the rule of thumb, the limits macOS adds, and real measured numbers.
+The memory a language model needs comes from three things: the weights, the working memory for your prompt and answer, and everything else your computer is running. On an Apple silicon Mac all three share one pool of unified memory, so you can add them up against the number on About This Mac. Here is the rule of thumb, the limits macOS adds, and real measured numbers.
 
 ## How do you estimate the size of an LLM's weights?
 
@@ -125,4 +125,4 @@ For which chips come with which memory, see the [Macs](/macs/) pages.
 
 Pick a smaller model, a lower-bit build, or a shorter context, or run it somewhere else. The [SomeNodes benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks) found that below 4 bits "quality drops sharply" for Qwen3.5-4B, so 4-bit is a sensible floor for most chat use.
 
-If you would rather not buy more memory, a hosted API runs the model for you. [SomeNodes](/inference/) serves these models from idle Apple Silicon Macs through an OpenAI-compatible API, priced per token. [[API_ACCESS]]
+If you would rather not buy more memory, a hosted API runs the model for you. [SomeNodes](/inference/) serves these models from idle Apple silicon Macs through an OpenAI-compatible API, priced per token. [[API_ACCESS]]

@@ -9,7 +9,7 @@ primaryKeyword: "ai agent sandbox"
 keywords: ["ai agent sandbox", "code sandbox api", "sandbox for llm generated code", "remote code execution api", "agent workspace vm"]
 summary: "An AI agent sandbox is an isolated VM or container where an agent can run code, read and write files, and see the output, without touching the machine it runs on. Sandbox APIs offer one-shot runs or long-lived sessions, stream output as it arrives, and often control network access. Isolation protects the host from the guest's code. It does not hide the guest's data from whoever runs the host."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 7
 faqs:
   - q: "What is an AI agent sandbox?"
@@ -84,7 +84,7 @@ Defaults differ. E2B's [internet access page](https://docs.e2b.dev/network/inter
 
 ## What is available today on SomeNodes?
 
-**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple Silicon Mac, and both are open to SomeNodes' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://smartypants.network/docs/agents):
+**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple silicon Mac, and both are open to SomeNodes' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://smartypants.network/docs/agents):
 
 ### CPU jobs (one-shot)
 

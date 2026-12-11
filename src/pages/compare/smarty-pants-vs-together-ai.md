@@ -7,9 +7,9 @@ eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "together ai alternative"
 keywords: ["together ai alternative", "smarty pants vs together ai", "cheap open model api", "qwen3.5 9b api price"]
-summary: "Together AI runs open models on its own GPU cloud, with a large catalog, fine-tuning and dedicated endpoints. SomeNodes runs a smaller set of open models on idle Apple Silicon Macs. On 19 Nov 2026, SomeNodes listed Qwen3.5 9B at $0.10 / $0.15 per million tokens against Together's $0.17 / $0.25, and Muse Glimmer 30B at $0.325 / $1.35 against $0.35 / $1.50. Pick Together for GPUs, fine-tuning and guaranteed capacity."
+summary: "Together AI runs open models on its own GPU cloud, with a large catalog, fine-tuning and dedicated endpoints. SomeNodes runs a smaller set of open models on idle Apple silicon Macs. On 19 Nov 2026, SomeNodes listed Qwen3.5 9B at $0.10 / $0.15 per million tokens against Together's $0.17 / $0.25, and Muse Glimmer 30B at $0.325 / $1.35 against $0.35 / $1.50. Pick Together for GPUs, fine-tuning and guaranteed capacity."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Is SomeNodes cheaper than Together AI?"
@@ -28,7 +28,7 @@ sources:
     url: "https://smartypants.network/v1/models"
 ---
 
-Together AI and SomeNodes both sell open models per token through an OpenAI-compatible API. Together runs them on its own GPU cloud; SomeNodes runs them on Apple Silicon Macs that people own and lend when idle.
+Together AI and SomeNodes both sell open models per token through an OpenAI-compatible API. Together runs them on its own GPU cloud; SomeNodes runs them on Apple silicon Macs that people own and lend when idle.
 
 ## How do listed prices compare?
 
@@ -38,6 +38,8 @@ Together AI and SomeNodes both sell open models per token through an OpenAI-comp
 | Muse Glimmer 30B | $0.325 / $1.35 | $0.35 / $1.50 |
 
 Together's prices are as listed for Together on [OpenRouter's seller pages](https://openrouter.ai/qwen/qwen3.5-9b) on 19 Nov 2026; check [together.ai/pricing](https://www.together.ai/pricing) for its own current list. The builds are not the same, so test quality on your own examples.
+
+**Why pick SomeNodes anyway?** Prices are lower on the models both serve, your own and your Group's Macs cost nothing, and workspaces share the account. Together wins on GPUs, catalog and context.
 
 ## What does Together AI do better?
 

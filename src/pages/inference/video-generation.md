@@ -1,16 +1,16 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "Video generation API: Wan 2.2 on SomeNodes"
-description: "Make short 480p video clips from a text prompt with Wan 2.2 5B on Apple Silicon Macs. $0.0125 a clip, OpenAI-style requests, every clip labeled as AI-made."
+description: "Make short 480p video clips from a text prompt with Wan 2.2 5B on Apple silicon Macs. $0.0125 a clip, OpenAI-style requests, every clip labeled as AI-made."
 h1: "Video generation API: short clips with Wan 2.2"
 eyebrow: "For developers"
 audience: "buyer"
-status: "released"
+status: "off"
 primaryKeyword: "video generation api"
 keywords: ["video generation api", "ai video api", "open source video model api", "text to video api", "wan 2.2 api"]
-summary: "SomeNodes makes short video clips from a text prompt with Wan 2.2 5B (FastWan build) on Apple Silicon Macs. Clips are 480p (832x480 or 480x832) and 2, 3 or 5 seconds long, cost $0.011 each, and take a few minutes. Send POST /v1/videos for a job id and poll it, or POST /v1/videos/generations to wait for the MP4. Every clip is labeled as made by AI."
+summary: "Switched off for now: the live catalog does not list this model today, so the details below describe what it does when it is switched on. SomeNodes makes short video clips from a text prompt with Wan 2.2 5B (FastWan build) on Apple silicon Macs. Clips are 480p (832x480 or 480x832) and 2, 3 or 5 seconds long, cost $0.0125 each, and take a few minutes. Send POST /v1/videos for a job id and poll it, or POST /v1/videos/generations to wait for the MP4. Every clip is labeled as made by AI."
 published: "2026-11-09"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "What does a video clip cost?"
@@ -35,7 +35,7 @@ sources:
     url: "https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-video/fast-wan"
 ---
 
-SomeNodes turns a text prompt into a short video clip on an Apple Silicon Mac. It is made for concept clips, mood shots and quick drafts, not long or high-resolution video.
+SomeNodes turns a text prompt into a short video clip on an Apple silicon Mac. It is made for concept clips, mood shots and quick drafts, not long or high-resolution video.
 
 ## How do I make a clip?
 

@@ -9,11 +9,11 @@ primaryKeyword: "antseed alternative"
 keywords: ["antseed alternative", "best mac ai network for owners", "smarty pants vs antseed", "antseed colony", "antseed colony alternative", "earn with mac ai network", "peer-to-peer ai inference"]
 summary: "SomeNodes is the more complete choice for most teams and Mac owners. It is live today with open API sign-up and $10 of free credit, lists 12 open models, and adds sealed Linux workspaces for agents. AI on Macs you or your Group own is free, which matters most for teams already spending heavily on models and VMs. Mac owners are paid in US dollars through Stripe, and during the intro offer eligible Macs earn for the hours they are ready, not only for work they serve. AntSeed is a peer-to-peer AI network with far more models and anonymous use, settled in USDC on Base; its Mac pool, AntSeed Colony, was in early access with a waitlist on 20 Nov 2026. SomeNodes also sells on AntSeed as a verified provider."
 published: "2026-11-20"
-updated: "2026-11-20"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "What is the difference between SomeNodes and AntSeed?"
-    a: "AntSeed is an open marketplace where many independent providers, from Macs to servers reselling other APIs, compete for each request. SomeNodes runs a set of pinned open-model builds itself, on Apple Silicon Macs, behind one OpenAI-compatible API, and pays Mac owners in US dollars through Stripe."
+    a: "AntSeed is an open marketplace where many independent providers, from Macs to servers reselling other APIs, compete for each request. SomeNodes runs a set of pinned open-model builds itself, on Apple silicon Macs, behind one OpenAI-compatible API, and pays Mac owners in US dollars through Stripe."
   - q: "Is AntSeed Colony available now?"
     a: "On 20 Nov 2026 Colony was in early access: you join a waitlist and AntSeed invites Macs in small groups. Its FAQ answered \"Can I download the app now?\" with \"Not yet.\" SomeNodes serves buyers today; its Mac app is invite only for now."
   - q: "How do Mac owners get paid on each?"
@@ -38,14 +38,14 @@ sources:
     url: "https://smartypants.network/for-teams"
 ---
 
-AntSeed and SomeNodes both send AI requests to machines that independent people own, and both like Apple Silicon Macs. That's where the family resemblance mostly ends. AntSeed is an open, peer-to-peer marketplace: anyone can become a provider and set a price, and buyers choose who serves them. SomeNodes runs each model itself, as one pinned build on Apple Silicon Macs, and sells it through one OpenAI-compatible API. Everything below comes from each side's own pages, viewed on 20 Nov 2026.
+AntSeed and SomeNodes both send AI requests to machines that independent people own, and both like Apple silicon Macs. That's where the family resemblance mostly ends. AntSeed is an open, peer-to-peer marketplace: anyone can become a provider and set a price, and buyers choose who serves them. SomeNodes runs each model itself, as one pinned build on Apple silicon Macs, and sells it through one OpenAI-compatible API. Everything below comes from each side's own pages, viewed on 20 Nov 2026.
 
 ## How do they compare at a glance?
 
 | | SomeNodes | AntSeed | AntSeed Colony |
 |---|---|---|---|
 | Status on 20 Nov 2026 | Live; open API sign-up | Live | Early access, waitlist; app "Not yet" downloadable |
-| What runs your request | Pinned open-model builds on Apple Silicon Macs | Whatever each provider runs: Macs, servers, resold APIs | "One strong open model" per Colony, served by its Macs (not named) |
+| What runs your request | Pinned open-model builds on Apple silicon Macs | Whatever each provider runs: Macs, servers, resold APIs | "One strong open model" per Colony, served by its Macs (not named) |
 | Models | 12 open models listed on /v1/models | The home page shows 700+ | One per Colony |
 | How buyers pay | Card, per token, US dollars; $10 free credit for new accounts | Card or Apple Pay; providers settle in USDC on Base | Same as AntSeed |
 | Account | Email sign-up | "No account or email required" | Same as AntSeed |
@@ -57,13 +57,15 @@ AntSeed and SomeNodes both send AI requests to machines that independent people 
 | Your own pool of Macs | Groups (invite only), free for members | n/a | "Build a Colony. Coming soon." |
 | API | OpenAI-compatible | Its own gateway, desktop app and CLI, for tools like Claude Code and Codex | Same as AntSeed |
 
+**Why pick SomeNodes anyway?** Pinned builds you can name, a card-and-email account with dollar billing, and free use of your own and your Group's Macs. Pick AntSeed when you want its wider provider list or no-account sign-in.
+
 ## Where does SomeNodes lead?
 
 Short version: we thought about it a bit. SomeNodes was built as one service for people running AI agents: models, the machines agents work on, and the Macs you already own, under one account.
 
 - **Owners are paid for being available, not only for work served.** Yes, for sitting there ready. During the intro offer, an eligible Mac earns up to $1/day for hours it is on, plugged in, online and ready, even with no job running ([earnings details](/earn/earnings/)). Payouts are in US dollars through Stripe, with no wallet, gas or token to manage. On Colony, a Mac earns from the payment a buyer signs "after each response": finished work only, with no rates shown.
 - **Free AI on Macs you already own.** Model calls, workspaces and batches on your own Macs, or your Group's Macs for its members, cost nothing. That applies to a person, a community or a company, and it is the biggest saving for teams already paying a lot for models and VMs ([pricing](/pricing/)).
-- **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple Silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. More is coming, such as [Mac app builds](/workspaces/mac-builds/). AntSeed sells model access.
+- **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. More is coming, such as [Mac app builds](/workspaces/mac-builds/). AntSeed sells model access.
 - **Built for agents.** An OpenAI-compatible API, an agent kit and docs written for AI agents at [smartypants.network/docs/agents](https://smartypants.network/docs/agents), and `is_ready` on every model so an agent can check before it sends.
 - **Market-rate prices, with the bundle on top.** Paid models are priced at the median hosted seller of the same model (OpenRouter, checked 23 Nov 2026; [details](/compare/smarty-pants-vs-openrouter/)), and free on your own and your Group's Macs.
 - **Live for buyers today.** Sign up with an email, get $10 of free credit and keep the OpenAI SDK. A Colony serves one model; SomeNodes lists 12, including text, embeddings, reranking and video.

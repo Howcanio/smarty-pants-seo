@@ -9,7 +9,7 @@ primaryKeyword: "modal sandbox alternative"
 keywords: ["modal sandbox alternative", "smarty pants vs modal", "modal sandbox pricing", "cheap code sandbox"]
 summary: "Modal Sandboxes list $0.1419 per physical core-hour (2 vCPU) plus $0.024 per GB-hour, about $0.19 an hour for 2 vCPU and 2 GB, with $30 a month of free credit. A SomeNodes workspace of the same size is $0.0666 an hour and free on your own Macs. Choose Modal for GPUs, big machines and serverless Python at scale; choose SomeNodes for low-cost CPU agent jobs and work on Macs you already own."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "How do Modal and SomeNodes sandbox prices compare?"
@@ -28,7 +28,7 @@ sources:
     url: "https://smartypants.network/v1/prices/workspaces"
 ---
 
-Modal is a serverless cloud for Python, GPUs and sandboxes. SomeNodes is narrower: CPU workspaces and open AI models on Apple Silicon Macs that people lend while idle, or on your own.
+Modal is a serverless cloud for Python, GPUs and sandboxes. SomeNodes is narrower: CPU workspaces and open AI models on Apple silicon Macs that people lend while idle, or on your own.
 
 ## How do prices compare?
 
@@ -40,6 +40,8 @@ Modal is a serverless cloud for Python, GPUs and sandboxes. SomeNodes is narrowe
 | Free credit | $10 for 90 days; free on your own Macs | $30 a month (Starter) |
 
 Modal rates as compared by [Fly.io](https://fly.io/learn/ai-sandbox-pricing/) (checked 5 Oct 2026); check [modal.com/pricing](https://modal.com/pricing) for today's.
+
+**Why pick SomeNodes anyway?** Small CPU jobs cost less per hour, your own and your Group's Macs cost nothing, and models share the account. Modal wins on GPUs, scale and any container image.
 
 ## What does Modal do better?
 

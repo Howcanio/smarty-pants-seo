@@ -2,14 +2,14 @@
 layout: ../../layouts/ContentLayout.astro
 title: "Embedding API for Qwen3 Embedding 0.6B | SomeNodes"
 description: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B: 1,024 dimensions or fewer, 8,192-token input, OpenAI-format POST /v1/embeddings."
-h1: "Embedding API: Qwen3 Embedding 0.6B on Apple Silicon Macs"
+h1: "Embedding API: Qwen3 Embedding 0.6B on Apple silicon Macs"
 eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "embedding api"
 keywords: ["embedding api", "text embedding api", "qwen3 embedding api", "openai compatible embeddings", "semantic search api", "cheap embedding api"]
-summary: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://smartypants.network/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 8 Nov 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
+summary: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://smartypants.network/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 11 Dec 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Which embedding model does SomeNodes offer?"
@@ -19,7 +19,7 @@ faqs:
   - q: "How long can the input be?"
     a: "SomeNodes lists a context of 8,192 tokens per input for this model. The upstream model supports 32K, but the SomeNodes build is listed at 8,192, so split longer documents into chunks."
   - q: "What does the SomeNodes embedding API cost?"
-    a: "The listed price on 8 Nov 2026 was $0.01 per million input tokens, with no output charge. Check /v1/models for the current price."
+    a: "The listed price on 11 Dec 2026 was $0.01 per million input tokens, with no output charge. Check /v1/models for the current price."
   - q: "Can I use the OpenAI SDK for embeddings?"
     a: "Yes. Set the base URL to https://smartypants.network/v1, use your SomeNodes key, and call client.embeddings.create with model smartypants/qwen3-embedding-0.6b."
 related: ["/ai-models/qwen3-embedding-0-6b/", "/inference/", "/inference/openai-compatible-api/", "/inference/pricing/", "/guides/openai-compatible-api-explained/"]
@@ -34,7 +34,7 @@ sources:
     url: "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
 ---
 
-Embeddings turn text into lists of numbers so that texts with similar meaning end up close together. SomeNodes serves one embedding model, Qwen3 Embedding 0.6B, on Apple Silicon Macs, through the same OpenAI-compatible API as its chat models.
+Embeddings turn text into lists of numbers so that texts with similar meaning end up close together. SomeNodes serves one embedding model, Qwen3 Embedding 0.6B, on Apple silicon Macs, through the same OpenAI-compatible API as its chat models.
 
 ## What does the SomeNodes embedding API offer?
 
@@ -47,10 +47,10 @@ One released model, `smartypants/qwen3-embedding-0.6b`, at a listed price of $0.
 | Dimensions | 1,024, or fewer with `dimensions` |
 | Max input | 8,192 tokens |
 | Parameters | `dimensions`, `encoding_format` |
-| Listed price (8 Nov 2026) | $0.01 per million input tokens |
+| Listed price (11 Dec 2026) | $0.01 per million input tokens |
 | License | Apache-2.0 |
 | Status | Released; check `is_ready` before sending traffic |
-| Served on | qualified 16 GB+ Apple Silicon Macs |
+| Served on | qualified 16 GB+ Apple silicon Macs |
 
 The upstream [Qwen3-Embedding-0.6B model card](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) says the model supports 100+ languages, including programming languages, and output sizes from 32 to 1,024. It also lists a 32K context, but the SomeNodes build is listed at 8,192 tokens, so plan your chunks for 8,192.
 

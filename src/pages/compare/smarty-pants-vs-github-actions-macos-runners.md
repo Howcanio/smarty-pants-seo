@@ -1,16 +1,16 @@
 ---
 layout: ../../layouts/ContentLayout.astro
 title: "SomeNodes vs. GitHub macOS runners for Mac builds"
-description: "Run Xcode builds on Macs your team already owns with SomeNodes (coming soon, free) or on GitHub's hosted macOS runners (per minute). Cost, limits and fit."
+description: "Run Xcode builds on Macs your team already owns with SomeNodes (Planned, free) or on GitHub's hosted macOS runners (per minute). Cost, limits and fit."
 h1: "SomeNodes vs. GitHub's macOS runners"
 eyebrow: "Compare"
 audience: "buyer"
 status: "planned"
 primaryKeyword: "github actions macos runner alternative"
 keywords: ["github actions macos runner alternative", "self-hosted macos runner", "cheap macos ci", "xcode build on own mac"]
-summary: "GitHub's hosted macOS runners charge per minute (listed at $0.062 a minute for the standard runner on 19 Nov 2026). SomeNodes Mac app builds, coming soon, will run Xcode builds in macOS VMs on Macs you or your company own, free, two at a time per Mac. They do not run on strangers' Macs, because Apple's license does not allow renting macOS VMs by the minute. GitHub stays the choice if you don't own spare Macs."
+summary: "GitHub's hosted macOS runners charge per minute (listed at $0.062 a minute for the standard runner on 19 Nov 2026). SomeNodes Mac app builds, Planned, will run Xcode builds in macOS VMs on Macs you or your company own, free, two at a time per Mac. They do not run on strangers' Macs, because Apple's license does not allow renting macOS VMs by the minute. GitHub stays the choice if you don't own spare Macs."
 published: "2026-11-19"
-updated: "2026-11-21"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Can I use SomeNodes for Mac builds today?"
@@ -37,13 +37,15 @@ Building Mac and iPhone apps needs macOS, and macOS CI minutes are among the mos
 | Price | Free | $0.062 a minute (standard runner, 19 Nov 2026) |
 | Builds at once | Up to 2 per Mac | Per plan |
 | Signing keys | Never sent to a Mac | Stored as GitHub secrets |
-| Status | Coming soon | Available |
+| Status | Planned | Available |
 
 Source: [GitHub's runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing), checked 19 Nov 2026.
 
+**Why pick SomeNodes anyway?** Planned Mac builds would run on Macs you or your company own, with no per-minute charge. GitHub's hosted runners are available today and need no Mac of your own.
+
 ## What about GitHub Actions runners on my own Macs?
 
-Coming soon. SomeNodes is building GitHub Actions runners that run your jobs on Macs you or your company own, free, in a fresh VM per job. Your GitHub token stays encrypted on SomeNodes, each runner gets a one-job pass that expires, and signing keys never go to a Mac. They are built and switched off today. Linux runners are coming soon after that; GitHub lists its 2-core Linux runner at $0.006 a minute (21 Nov 2026). For a flat-fee hosted option, see [SomeNodes vs. Cirrus Runners](/compare/smarty-pants-vs-cirrus-runners/).
+Planned. SomeNodes is building GitHub Actions runners that run your jobs on Macs you or your company own, free, in a fresh VM per job. Your GitHub token stays encrypted on SomeNodes, each runner gets a one-job pass that expires, and signing keys never go to a Mac. They are built and switched off today. Linux runners are Planned after that; GitHub lists its 2-core Linux runner at $0.006 a minute (21 Nov 2026). For a flat-fee hosted option, see [SomeNodes vs. Cirrus Runners](/compare/smarty-pants-vs-cirrus-runners/).
 
 ## When should I stay with GitHub's runners?
 

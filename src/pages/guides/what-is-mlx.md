@@ -9,7 +9,7 @@ primaryKeyword: "what is mlx"
 keywords: ["what is mlx", "apple mlx", "mlx framework", "mlx-lm", "mlx quantization", "mlx 4-bit", "mlx unified memory"]
 summary: "MLX is an open-source array framework for machine learning on Apple silicon, made by Apple machine learning research. Its Python API follows NumPy, and arrays live in unified memory, so the CPU and GPU work on the same data without copying. mlx-lm, built on MLX, runs and fine-tunes language models and makes quantized builds, usually 4-bit with a group size of 64. SomeNodes serves MLX builds of open models."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "Who makes MLX?"
@@ -90,7 +90,7 @@ mlx-lm is the MLX team's Python package "for generating text and fine-tuning lar
 
 It also has tools for long prompts (a rotating KV cache, prompt caching and a configurable prefill step) and supports distributed inference and fine-tuning with `mx.distributed`. Thousands of ready-made builds are on the [MLX Community](https://huggingface.co/mlx-community) Hugging Face page. For a step-by-step setup, see [How to run an LLM on a Mac](/guides/how-to-run-an-llm-on-a-mac/).
 
-Other tools use MLX too. LM Studio added "an MLX engine for running on-device LLMs super efficiently on Apple Silicon Macs" in version 0.3.4, alongside its llama.cpp engine ([LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.4)).
+Other tools use MLX too. LM Studio added "an MLX engine for running on-device LLMs super efficiently on Apple silicon Macs" in version 0.3.4, alongside its llama.cpp engine ([LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.4)).
 
 ## How does MLX quantization work?
 
@@ -114,6 +114,6 @@ The [SomeNodes Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/ma
 
 ## Does SomeNodes use MLX?
 
-Yes. [SomeNodes](/inference/) runs open models on idle Apple Silicon Macs, and each model is served as a specific build, for example 4-bit MLX. The build is named in [`/v1/models`](https://smartypants.network/v1/models) with a `build_id` and a `quantization` field, so you know exactly which weights answer your request.
+Yes. [SomeNodes](/inference/) runs open models on idle Apple silicon Macs, and each model is served as a specific build, for example 4-bit MLX. The build is named in [`/v1/models`](https://smartypants.network/v1/models) with a `build_id` and a `quantization` field, so you know exactly which weights answer your request.
 
 You call those models through an [OpenAI-compatible API](/inference/openai-compatible-api/) at `https://smartypants.network/v1`, priced per token. [[API_ACCESS]] If you have a Mac with enough memory and want full control, running MLX yourself is free and keeps your data on your machine.

@@ -7,9 +7,9 @@ eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "smarty pants vs centralized inference providers"
 keywords: ["decentralized inference vs centralized", "openrouter alternative", "together ai alternative", "fireworks ai alternative", "groq alternative", "llm inference provider comparison"]
-summary: "SomeNodes is a distributed inference network powered by independently owned Macs. It serves named, pinned, quantized builds of open models on Apple Silicon Macs, priced per token, and lets a team keep work on its own Macs through Groups (invite only). Centralized providers offer what SomeNodes does not, such as reserved capacity with SLAs, frontier-size models and longer context windows. Use SomeNodes for everyday open-model work on data that is not sensitive, with a centralized provider as your fallback."
+summary: "SomeNodes is a distributed inference network powered by independently owned Macs. It serves named, pinned, quantized builds of open models on Apple silicon Macs, priced per token, and lets a team keep work on its own Macs through Groups (invite only). Centralized providers offer what SomeNodes does not, such as reserved capacity with SLAs, frontier-size models and longer context windows. Use SomeNodes for everyday open-model work on data that is not sensitive, with a centralized provider as your fallback."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 7
 faqs:
   - q: "Is SomeNodes a replacement for a centralized inference provider?"
@@ -63,8 +63,9 @@ Four things: pinned builds, Apple silicon Macs, owner-run hardware, and Groups. 
 
 | Feature | Status |
 |---|---|
-| OpenAI-compatible API, per-token prices, released models such as Qwen3.8 27B | Available today |
-| Models marked "in testing, opens soon", such as gpt-oss-20b and Whisper large-v3 turbo | Not open yet |
+| OpenAI-compatible API, per-token prices, Live models such as Qwen3.8 27B and gpt-oss-20b | Available today |
+| Whisper large-v3 turbo, FLUX.1 schnell and Wan 2.2 video | Switched off for now |
+| Qwen3.5 4B | In testing |
 | Groups for a team's own Macs | Invite only |
 
 ## What happens to my requests?
@@ -78,8 +79,8 @@ Capacity, guarantees, model size and context length. If you need any of these, a
 | Need | Centralized providers (from their own pages, checked 9 Nov 2026) | SomeNodes |
 |---|---|---|
 | Reserved capacity and SLAs | Together AI sells Provisioned Throughput, "token-based capacity with SLAs" ([pricing](https://www.together.ai/pricing)). | No capacity or latency guarantees. A 429 or 503 means no Mac is free. |
-| Frontier-size models | Together AI's [pricing page](https://www.together.ai/pricing) lists models such as Muse Spark Open 816B A42B. | Largest chat model listed is 35B (Qwen3.6 35B-A3B, in testing). |
-| Long context | Groq lists 131,072-token context windows for gpt-oss-20b and Qwen3.8 27B ([models](https://console.groq.com/docs/models)). | 16,384 tokens or less for every chat model. |
+| Frontier-size models | Together AI's [pricing page](https://www.together.ai/pricing) lists models such as Muse Spark Open 816B A42B. | Largest chat model listed is 35B (Qwen3.6 35B-A3B). |
+| Long context | Groq lists 131,072-token context windows for gpt-oss-20b and Qwen3.8 27B ([models](https://console.groq.com/docs/models)). | 16,384 tokens for most chat models; 98,304 for Qwen3.6 35B-A3B. |
 | Data controls | Fireworks lists "Zero data retention by default" ([pricing](https://fireworks.ai/pricing)). | Requests run on Macs other people own; don't send sensitive data on the general network. |
 | Automatic fallback | OpenRouter's [quickstart](https://openrouter.ai/docs/quickstart) says it "handles fallbacks automatically" across providers. | No built-in fallback to another provider; keep your own. |
 
@@ -89,11 +90,11 @@ SomeNodes' own guidance agrees: it is not a fit yet for work that needs a fronti
 
 On the dates shown, SomeNodes listed lower prices than Groq for all three. The builds are not the same, so read the build and context columns too. These are listed prices on the dates shown, not a promise. Always check both price pages before you decide.
 
-| Model | SomeNodes listed price (19 Nov 2026) | Groq listed price (checked 9 Nov 2026) | Build: SomeNodes / Groq | Context or file limit: SomeNodes / Groq |
+| Model | SomeNodes listed price (11 Dec 2026) | Groq listed price (checked 9 Nov 2026) | Build: SomeNodes / Groq | Context or file limit: SomeNodes / Groq |
 |---|---|---|---|---|
-| Qwen3.8 27B | $0.21 in / $2.10 out per M tokens (released) | $0.80 in / $4.00 out per M tokens (Groq "preview" model) | 3.8-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
-| gpt-oss-20b | $0.03 in / $0.15 out per M tokens (released) | $0.075 in / $0.30 out per M tokens | 4-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
-| Whisper large-v3 turbo | about $0.011 an hour of audio (in testing, opens soon) | $0.04 an hour of audio | Core ML / not stated | 25 MB / 100 MB max file |
+| Qwen3.8 27B | $0.21 in / $2.10 out per M tokens (Live) | $0.80 in / $4.00 out per M tokens (Groq "preview" model) | 3.8-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
+| gpt-oss-20b | $0.03 in / $0.15 out per M tokens (Live) | $0.075 in / $0.30 out per M tokens | 4-bit MLX / quantization not stated | 16,384 / 131,072 tokens |
+| Whisper large-v3 turbo | about $0.011 an hour of audio (Switched off for now) | $0.04 an hour of audio | Core ML / not stated | 25 MB / 100 MB max file |
 
 Sources: [SomeNodes /v1/models](https://smartypants.network/v1/models), [SomeNodes API guide](https://smartypants.network/api), [GroqCloud supported models](https://console.groq.com/docs/models). Groq does not state the quantization of its builds. SomeNodes names the build it serves for each model, and its chat models are quantized MLX builds. So the models in each row are not the same build, and the context windows differ. For more on comparing token prices, see [LLM API pricing explained](/guides/llm-api-pricing-explained/) and [/inference/pricing/](/inference/pricing/).
 

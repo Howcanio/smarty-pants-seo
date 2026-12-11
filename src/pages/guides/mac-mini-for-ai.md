@@ -9,7 +9,7 @@ primaryKeyword: "mac mini for ai"
 keywords: ["mac mini for ai", "mac mini llm", "mac mini m4 pro llm", "mac mini m5 pro ai", "mac mini vs mac studio for ai", "best mac for local llm"]
 summary: "For local AI, the Mac mini's memory decides what it can run. Apple's current Mac mini comes with the M6 chip (16 GB, up to 32 GB) or M5 Pro (24 GB, up to 64 GB). 16 GB fits small 4B to 9B models, 24 GB adds 20B models, 32 GB fits 27B to 35B models at 4-bit, and 48 GB or more fits image models like FLUX.1 schnell. For more than 64 GB you need a Mac Studio."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 7
 faqs:
   - q: "Is a Mac mini good for running LLMs?"
@@ -21,7 +21,7 @@ faqs:
   - q: "Mac mini or Mac Studio for AI?"
     a: "The Mac Studio offers far more memory (up to 512 GB with M5 Ultra) and more memory bandwidth. The Mac mini is smaller and draws much less power. If your models fit in 64 GB, the mini is the simpler choice."
   - q: "Can a Mac mini earn money when I'm not using it?"
-    a: "Possibly, with SomeNodes: Earn up to $1/day per eligible Mac during the intro offer. It is US only and for supported Apple Silicon Macs with 16 GB or more; Macs are being invited in small batches."
+    a: "Possibly, with SomeNodes: Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. It is US only and for supported Apple silicon Macs with 16 GB or more; Macs are being invited in small batches."
 related: ["/guides/how-much-ram-to-run-an-llm/", "/guides/how-to-run-an-llm-on-a-mac/", "/guides/make-money-with-an-idle-mac/", "/earn/", "/macs/", "/ai-models/"]
 sources:
   - label: "Apple: Mac mini, Tech Specs (current models)"
@@ -103,12 +103,12 @@ Chip-by-chip details are on the [Macs](/macs/) pages.
 
 ## Can a Mac mini earn money when it's idle?
 
-It can, with [SomeNodes](/earn/), which sends AI requests to Apple Silicon Macs while their owners aren't using them. A Mac mini that is already on most of the day is a natural fit.
+It can, with [SomeNodes](/earn/), which sends AI requests to Apple silicon Macs while their owners aren't using them. A Mac mini that is already on most of the day is a natural fit.
 
 What SomeNodes says today (8 Nov 2026):
 
-- **Earn up to $1/day per eligible Mac during the intro offer.** It applies to the first 50 supported Apple Silicon Macs with 16 GB+, US only, and pays for hours the Mac is on, plugged in, online and ready, even with no job running. Details: [How earnings work](/earn/earnings/).
-- **Requirements:** Apple Silicon, 16 GB memory or more, macOS 14 or later. The app also checks for 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark ([compatibility](https://smartypants.network/compatibility)).
+- **Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change.** It applies to the first 50 supported Apple silicon Macs with 16 GB+, US only, and pays for hours the Mac is on, plugged in, online and ready, even with no job running. Details: [How earnings work](/earn/earnings/).
+- **Requirements:** Apple silicon, 16 GB memory or more, macOS 14 or later. The app also checks for 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark ([compatibility](https://smartypants.network/compatibility)).
 - **Controls:** Pause any time; the Mac also pauses itself for unsafe heat, memory or battery conditions. The app does not ask for macOS file, screen-recording or accessibility permissions; that is a design, not a technical guarantee.
 - **Access:** [[MAC_ACCESS]]
 

@@ -9,7 +9,7 @@ primaryKeyword: "use open models in langchain"
 keywords: ["langchain openai compatible", "openai agents sdk other provider", "vercel ai sdk openai compatible", "llamaindex openai like", "claude code mcp server", "open model api for agents"]
 summary: "Most agent frameworks talk to models through an OpenAI client, so any OpenAI-compatible API works by changing the base URL, the API key and the model name. For SomeNodes the base URL is https://smartypants.network/v1 and model ids look like smartypants/qwen3.5-9b. LangChain uses ChatOpenAI(base_url=...), the OpenAI Agents SDK uses OpenAIChatCompletionsModel with an AsyncOpenAI client, the Vercel AI SDK uses createOpenAICompatible, and Claude Code connects to the MCP server at https://smartypants.network/mcp."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Does LangChain work with an OpenAI-compatible API?"
@@ -38,13 +38,13 @@ sources:
     url: "https://ai-sdk.dev/providers/openai-compatible-providers"
 ---
 
-Agent frameworks rarely need a special plug-in for a new model provider. If the provider speaks the OpenAI API, the framework's OpenAI client already works: change the **base URL**, the **API key** and the **model name**. Below are the setups for the frameworks agents use most, pointed at SomeNodes, which serves exact, pinned builds of open models on Apple Silicon Macs and prices them per token.
+Agent frameworks rarely need a special plug-in for a new model provider. If the provider speaks the OpenAI API, the framework's OpenAI client already works: change the **base URL**, the **API key** and the **model name**. Below are the setups for the frameworks agents use most, pointed at SomeNodes, which serves exact, pinned builds of open models on Apple silicon Macs and prices them per token.
 
 Keep the key in an environment variable, `SMARTYPANTS_API_KEY`, never in code. [[API_ACCESS]]
 
 ## Which model id should I use?
 
-**Pick one from `GET https://smartypants.network/v1/models`, and only send traffic when its `is_ready` is true.** Each entry lists the exact build, the context size and the price. Listed prices on 19 Nov 2026 (check `/v1/models` for today's):
+**Pick one from `GET https://smartypants.network/v1/models`, and only send traffic when its `is_ready` is true.** Each entry lists the exact build, the context size and the price. Listed prices on 11 Dec 2026 (check `/v1/models` for today's):
 
 | Model id | What it does | Listed price per million tokens |
 |---|---|---|

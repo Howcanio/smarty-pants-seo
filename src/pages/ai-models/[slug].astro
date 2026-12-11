@@ -14,7 +14,7 @@ export function getStaticPaths() {
 const { model: m } = Astro.props as { model: Model };
 const f = m.facts;
 const checked = new Date(`${CATALOG_CHECKED}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-const statusText = m.status === 'released' ? 'released' : 'in testing and opens soon';
+const statusText = m.status === 'released' ? 'released' : 'in testing';
 
 const titleByKind: Record<string, string> = {
   text: `${m.shortName} API: price, specs and Macs`,
@@ -110,7 +110,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
         {f?.license && <div><dt>License</dt><dd>{f.license}</dd></div>}
         {f?.nativeContext && <div><dt>Upstream context</dt><dd>{f.nativeContext}</dd></div>}
         {f?.released && <div><dt>First released</dt><dd>{new Date(`${f.released}-15T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' })}</dd></div>}
-        <div><dt>Status</dt><dd>{m.status === 'released' ? 'Released' : 'In testing, opens soon'}</dd></div>
+        <div><dt>Status</dt><dd>{m.status === 'released' ? 'Live (check is_ready for online now)' : 'In testing'}</dd></div>
       </dl>
       <p class="footnote">SomeNodes catalog checked {checked}.{speed ? ' Live speed is from the public catalog on that date and changes with the Mac serving your request.' : ''} Upstream facts from the developer's model card (sources below).</p>
     </div>

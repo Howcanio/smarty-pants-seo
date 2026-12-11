@@ -9,7 +9,7 @@ primaryKeyword: "render background worker alternative"
 keywords: ["render background worker alternative", "cheap cron jobs for ai", "scheduled ai batch", "background jobs for agents"]
 summary: "Render lists background workers from $7 a month (under 1 CPU, 512 MB) and cron jobs from $0.00016 a minute (checked 21 Nov 2026). SomeNodes is not a web host. It runs agent work when it is needed: saved batches of model calls or code jobs that run every 15 minutes or more are live today, and so are scheduled code runs and background jobs on your own or your Group's Macs, free. Keep Render for services that must always be on."
 published: "2026-11-21"
-updated: "2026-11-22"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Can SomeNodes replace my Render worker?"
@@ -39,6 +39,8 @@ We like Render enough to run our own site on it. But a worker that waits all nig
 | On your own Macs | Free | n/a |
 
 Source: [Render pricing](https://render.com/pricing), checked 21 Nov 2026.
+
+**Why pick SomeNodes anyway?** When the job is mostly AI, it runs on the same account as the models and at no usage fee on your own and your Group's Macs. Render wins for always-on workers.
 
 ## When should I keep Render?
 

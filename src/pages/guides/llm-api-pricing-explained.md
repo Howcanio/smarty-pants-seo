@@ -9,7 +9,7 @@ primaryKeyword: "llm api pricing"
 keywords: ["llm api pricing", "price per million tokens", "input vs output tokens", "reasoning tokens cost", "embeddings api pricing", "open model api price", "cheapest llm api", "cheapest open source llm api"]
 summary: "LLM APIs charge per token, usually quoted in dollars per million tokens, with separate prices for input (your prompt) and output (the model's answer). Output usually costs more. Reasoning tokens are billed as output on OpenAI. Embeddings charge for input only. To estimate cost, multiply input and output token counts by their prices, and compare providers for the same model and build on the same day."
 published: "2026-11-09"
-updated: "2026-11-22"
+updated: "2026-12-11"
 readingMinutes: 8
 faqs:
   - q: "What is the cheapest API for open-source LLMs?"
@@ -56,15 +56,15 @@ The API tells you the exact count. In OpenAI-format responses, the `usage` objec
 
 **Input price covers the tokens you send; output price covers the tokens the model generates.** Both are usually quoted in dollars per million tokens. Output is usually the higher number.
 
-SomeNodes listed prices on 19 Nov 2026 (check [/v1/models](https://smartypants.network/v1/models) for current prices):
+SomeNodes listed prices on 11 Dec 2026 (check [/v1/models](https://smartypants.network/v1/models) for current prices):
 
 | Model | Input, per M tokens | Output, per M tokens | Status |
 |---|---|---|---|
-| `smartypants/qwen3.5-9b` | $0.10 | $0.15 | released |
-| `smartypants/qwen3.8-27b` | $0.21 | $2.10 | released |
-| `smartypants/nanbeige4.3-33b` | $0.30 | $2.00 | released |
-| `smartypants/gpt-oss-20b` | $0.03 | $0.15 | released |
-| `smartypants/qwen3-embedding-0.6b` | $0.01 | none | released |
+| `smartypants/qwen3.5-9b` | $0.10 | $0.15 | Live |
+| `smartypants/qwen3.8-27b` | $0.21 | $2.10 | Live |
+| `smartypants/nanbeige4.3-33b` | $0.30 | $2.60 | Live |
+| `smartypants/gpt-oss-20b` | $0.03 | $0.15 | Live |
+| `smartypants/qwen3-embedding-0.6b` | $0.01 | none | Live |
 
 Two habits keep costs in check: cap output with `max_tokens`, and trim long prompts, because every resent message in a chat counts as input again.
 
@@ -94,7 +94,7 @@ Cost = (2.0 × input price per M) + (0.5 × output price per M).
 
 | Provider | Build | Context | Input / output per M | Calculation | Total | Price checked |
 |---|---|---|---|---|---|---|
-| SomeNodes (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 23 Nov 2026, [/v1/models](https://smartypants.network/v1/models) |
+| SomeNodes (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 11 Dec 2026, [/v1/models](https://smartypants.network/v1/models) |
 | Together AI (Qwen3.5 9B) | Not checked; may differ | Not checked | $0.17 / $0.25 | 2.0 × 0.17 + 0.5 × 0.25 | $0.465 | 9 Nov 2026, [together.ai/pricing](https://www.together.ai/pricing) |
 | OpenRouter (Qwen3.5-9B, lowest listed route) | Varies by route: bf16, fp8 or fp4 | 262,144 tokens | $0.059 / $0.086 | 2.0 × 0.059 + 0.5 × 0.086 | $0.161 | 9 Nov 2026, [openrouter.ai](https://openrouter.ai/qwen/qwen3.5-9b) |
 
@@ -107,7 +107,7 @@ The three rows are the same model name but not the same build, so this is a pric
 
 ## Which API is cheapest for popular open models?
 
-**It depends on the model, and the gap is often a few cents per million tokens, so compare the exact model and build on the same day.** Here is one snapshot of SomeNodes listed prices (23 Nov 2026) next to the lowest-priced route (22 Nov 2026) [OpenRouter](https://openrouter.ai/) listed for the same model:
+**It depends on the model, and the gap is often a few cents per million tokens, so compare the exact model and build on the same day.** Here is one snapshot of SomeNodes listed prices (11 Dec 2026) next to the lowest-priced route (22 Nov 2026) [OpenRouter](https://openrouter.ai/) listed for the same model:
 
 | Model | SomeNodes, input / output per M | Lowest OpenRouter route, input / output per M | Builds |
 |---|---|---|---|

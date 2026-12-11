@@ -7,9 +7,9 @@ eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "openrouter alternative"
 keywords: ["openrouter alternative", "smarty pants vs openrouter", "cheapest qwen api", "cheapest gpt-oss-20b api"]
-summary: "OpenRouter is one API in front of many sellers, with hundreds of models and long context. SomeNodes serves a smaller set of open models on Apple Silicon Macs and prices each at the median of the OpenRouter sellers of the same model (checked 23 Nov 2026). Pick OpenRouter for breadth, long context and many fallbacks; pick SomeNodes for the lowest listed price on the models it serves, models nobody else hosts, and free use of your own Macs."
+summary: "OpenRouter is one API in front of many sellers, with hundreds of models and long context. SomeNodes serves a smaller set of open models on Apple silicon Macs and prices each at the median of the OpenRouter sellers of the same model (checked 23 Nov 2026). Pick OpenRouter for breadth, long context and many fallbacks; pick SomeNodes for the lowest listed price on the models it serves, models nobody else hosts, and free use of your own Macs."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 4
 faqs:
   - q: "Is SomeNodes cheaper than OpenRouter?"
@@ -28,7 +28,7 @@ sources:
     url: "https://smartypants.network/v1/models"
 ---
 
-OpenRouter and SomeNodes both give you open models through an OpenAI-compatible API. They are built differently: OpenRouter routes your request to one of many data-center sellers; SomeNodes runs each model itself, on idle Apple Silicon Macs.
+OpenRouter and SomeNodes both give you open models through an OpenAI-compatible API. They are built differently: OpenRouter routes your request to one of many data-center sellers; SomeNodes runs each model itself, on idle Apple silicon Macs.
 
 ## How do listed prices compare?
 
@@ -43,6 +43,8 @@ For each model both list, SomeNodes charges the median of OpenRouter's sellers, 
 | Muse Glimmer 30B | $0.325 / $1.35 | $0.325 / $1.35 | $0.30 / $1.20 (DeepInfra, ModelRun) | 4 |
 
 Sources: [OpenRouter](https://openrouter.ai/models) seller lists and [SomeNodes /v1/models](https://smartypants.network/v1/models), both 23 Nov 2026. The builds differ: SomeNodes serves 4-bit MLX builds (named in `build_id`); OpenRouter sellers use bf16, fp8 or fp4.
+
+**Why pick SomeNodes anyway?** On price per token alone the cheapest OpenRouter seller wins. We add free use of your own and your Group's Macs, named pinned builds and half-price batches.
 
 ## What does OpenRouter do better?
 

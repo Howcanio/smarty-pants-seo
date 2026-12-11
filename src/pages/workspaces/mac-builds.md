@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/ContentLayout.astro
-title: "Mac app builds on your own Macs (coming)"
+title: "Mac app builds on your own Macs (Planned)"
 description: "SomeNodes Mac app builds will run Xcode builds and tests on Macs you or your company own, free, two at a time per Mac. Switched off until the Mac side ships."
-h1: "Mac app builds on your own Macs (coming)"
+h1: "Mac app builds on your own Macs (Planned)"
 eyebrow: "Agent workspaces"
 audience: "buyer"
 status: "planned"
@@ -10,7 +10,7 @@ primaryKeyword: "macos build runner"
 keywords: ["macos build runner", "self-hosted mac runner", "xcode build on own mac", "ios ci on own macs"]
 summary: "SomeNodes Mac app builds will run Xcode builds and tests in macOS VMs on Macs you or your company own, never on strangers' Macs, at most 2 at once per Mac, and only where the owner said yes. They are free, because the Macs are yours. The API is built and switched off until the Mac side ships. Signing keys never go to a Mac."
 published: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-11"
 readingMinutes: 3
 faqs:
   - q: "Can I run Mac app builds on SomeNodes today?"

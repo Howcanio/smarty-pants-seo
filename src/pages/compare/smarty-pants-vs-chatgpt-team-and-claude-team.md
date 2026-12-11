@@ -9,7 +9,7 @@ primaryKeyword: "chatgpt team alternative"
 keywords: ["chatgpt team alternative", "claude team alternative", "private ai for team", "team ai on own hardware"]
 summary: "ChatGPT Team and Claude Team are hosted chat assistants for teams. Claude's pricing page lists Team seats at $20 a seat a month billed annually ($25 monthly), and OpenAI's page lists Team at $25 a user a month annually ($30 monthly). SomeNodes is not a chat assistant: it is an API and a Group of Macs your team owns, free for members on those Macs. Checked 9 Dec 2026."
 published: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-11"
 readingMinutes: 4
 faqs:
   - q: "How much does Claude Team cost?"
@@ -22,7 +22,7 @@ faqs:
     a: "Members use the Group's Macs for models, workspaces and batches at no charge. Groups are invite only for now, and a Pro seat at about $49 per person is planned, not on sale."
   - q: "Do ChatGPT Team and Claude Team train on my data?"
     a: "Both pages say Team plans do not train on your content by default (Claude) or on your data (OpenAI). Read each provider's terms for the exact policy."
-related: ["/compare/", "/groups/", "/groups/pro/", "/compare/team-ai-free-plans-and-pro-compared/"]
+related: ["/compare/", "/groups/", "/groups/#roadmap", "/compare/team-ai-free-plans-and-pro-compared/"]
 sources:
   - label: "Claude: pricing (9 Dec 2026)"
     url: "https://claude.com/pricing"
@@ -45,6 +45,8 @@ These are different kinds of product. ChatGPT Team and Claude Team are hosted as
 | Runs on your hardware | Not stated | Not stated | Yes, on your Group's Macs |
 
 Sources: [Claude pricing](https://claude.com/pricing) and [OpenAI pricing](https://openai.com/chatgpt/pricing/), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt). Check each page for current prices.
+
+**Why pick SomeNodes anyway?** Your team's Macs do the work at no usage fee, you can keep work on them, and agents get an API and sandboxes. A hosted assistant still wins on frontier models, polish and SSO.
 
 ## When should you choose a hosted assistant?
 

@@ -9,7 +9,7 @@ primaryKeyword: "team ai free plan comparison"
 keywords: ["team ai pricing comparison", "free ai plan for teams", "chatgpt team vs claude team vs ollama", "private ai tools compared"]
 summary: "On 9 Dec 2026 the free plans differ a lot. Ollama and Open WebUI are free on your own hardware. LM Studio is free with limits, and OpenRouter has 25 or more free models with 50 requests a day. Claude and ChatGPT list free plans, with Team seats at $20 to $30 a month. SomeNodes is free for Group members on the Group's Macs, with a Pro seat planned at about $49 per person, not on sale."
 published: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-11"
 readingMinutes: 4
 faqs:
   - q: "Which team AI tools have a free plan?"
@@ -20,7 +20,7 @@ faqs:
     a: "It depends on the work. Your own hardware costs electricity and upkeep. Hosted seats cost $20 to $30 per person a month. Pay-per-token services charge by use, so measure your own volume."
   - q: "How often is this page checked?"
     a: "Every figure carries its check date, 9 Dec 2026. Providers change prices, so use the linked pages for current numbers."
-related: ["/compare/", "/groups/", "/groups/pro/", "/pricing/"]
+related: ["/compare/", "/groups/", "/groups/#roadmap", "/pricing/"]
 sources:
   - label: "Ollama: pricing"
     url: "https://ollama.com/pricing"
@@ -50,6 +50,8 @@ Teams choosing AI tools ask the same two questions: what is free, and what does 
 | Claude | Limited usage, chat and web search | Not stated |
 | ChatGPT | Free plan listed | Not stated |
 
+**Why pick SomeNodes anyway?** The free plan is your own Group's Macs, which cost no usage fee, and the paid Pro seat is Planned. Hosted plans win today where you need frontier models or SSO.
+
 ## What does the paid tier add?
 
 | Tool | Paid tier | Price |
@@ -66,7 +68,7 @@ Sources: each tool's own pricing page, read on 9 Dec 2026 (linked below). Detail
 
 ## Where does SomeNodes differ?
 
-It is built for teams that own Macs. The free plan is your own Group's Macs, and the paid tier is aimed at CI and always-on agents on those Macs rather than a chat seat. Pro is not on sale, and Groups are invite only for now. See [Groups](/groups/) and [Pro](/groups/pro/).
+It is built for teams that own Macs. The free plan is your own Group's Macs, and the paid tier is aimed at CI and always-on agents on those Macs rather than a chat seat. Pro is not on sale, and Groups are invite only for now. See [Groups](/groups/) and [Pro](/groups/#roadmap).
 
 ## What does SomeNodes not do?
 

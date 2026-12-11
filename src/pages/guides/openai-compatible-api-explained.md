@@ -9,7 +9,7 @@ primaryKeyword: "openai compatible api"
 keywords: ["openai compatible api", "openai compatible endpoint", "openai api base url", "chat completions api", "openai sdk other provider"]
 summary: "An OpenAI-compatible API accepts the same requests and returns the same response shape as OpenAI's API, so you can keep the OpenAI SDK and change only the base URL and API key. The shared core is /v1/chat/completions, /v1/embeddings, /v1/audio/transcriptions and /v1/models. What still differs between providers: which parameters each model supports, tool calling, reasoning fields, context size and error handling."
 published: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is an OpenAI-compatible API?"
@@ -107,7 +107,7 @@ Providers add their own fields to `/v1/models`. SomeNodes adds per-token `pricin
 
 ### Context and output limits
 
-Limits are per model and per provider. On 9 Nov 2026 the released SomeNodes chat models listed 16,384 tokens of context and 4,096 tokens of output.
+Limits are per model and per provider. On 11 Dec 2026 most Live SomeNodes chat models listed 16,384 tokens of context and 4,096 tokens of output; Qwen3.6 35B-A3B listed 98,304 and 16,384.
 
 ### Errors and 429 Retry-After
 
@@ -121,4 +121,4 @@ A practical pattern: put the base URL, key and model name in configuration, chec
 
 ## Where does SomeNodes fit?
 
-SomeNodes runs pinned, quantized builds of upstream open-weight models on Apple Silicon Macs that owners make available when idle, and sells them per token through the OpenAI-compatible API above. Each model is a specific build named in `/v1/models`, for example `build_id` `qwen3.5-9b-mlx-4bit-r938d891` for `smartypants/qwen3.5-9b`. Requests run on Macs other people own, so keep private data off the general network. See the [OpenAI-compatible API page](/inference/openai-compatible-api/) for the product details and [/inference/pricing/](/inference/pricing/) for prices.
+SomeNodes runs pinned, quantized builds of upstream open-weight models on Apple silicon Macs that owners make available when idle, and sells them per token through the OpenAI-compatible API above. Each model is a specific build named in `/v1/models`, for example `build_id` `qwen3.5-9b-mlx-4bit-r938d891` for `smartypants/qwen3.5-9b`. Requests run on Macs other people own, so keep private data off the general network. See the [OpenAI-compatible API page](/inference/openai-compatible-api/) for the product details and [/inference/pricing/](/inference/pricing/) for prices.

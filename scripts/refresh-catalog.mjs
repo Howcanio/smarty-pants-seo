@@ -46,9 +46,10 @@ const fromV1 = (v) => {
     playgroundReady: p.playgroundReady ?? false,
   };
 };
-const live = v1.data.map(fromV1);
+const live = v1.data.map((v) => { const m = fromV1(v); return { ...m, name: m.name?.replace(/\(Smarty Pants\)/, '(SomeNodes)') ?? m.name, description: m.description?.replaceAll('Smarty Pants', 'SomeNodes') ?? m.description, listed: true }; });
 const liveIds = new Set(live.map((m) => m.id));
-const kept = old.models.filter((m) => !liveIds.has(m.id));
+// A kept model is not in the live /v1/models list now: the site shows it as Switched off, never as live.
+const kept = old.models.filter((m) => !liveIds.has(m.id)).map((m) => ({ ...m, listed: false }));
 const models = [...live, ...kept];
 const out = { checked: new Date().toISOString().slice(0, 10), source: `${BASE}/v1/models (plus ${BASE}/api/public/models)`, models };
 writeFileSync(file, JSON.stringify(out, null, 2) + '\n');
