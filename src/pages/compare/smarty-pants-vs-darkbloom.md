@@ -27,7 +27,7 @@ sources:
   - label: "Bankless: Eigen Labs is turning idle Macs into a private AI network"
     url: "https://www.bankless.com/read/eigen-labs-is-turning-idle-macs-into-a-private-ai-network"
   - label: "SomeNodes: GET /v1/models (read 7 Dec 2026)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 **SomeNodes (smartypants.network) and Darkbloom both run open AI models on Apple silicon Macs that independent owners make available; Darkbloom listed lower prices on 7 Dec 2026, and SomeNodes adds free use of your own Macs, agent workspaces and batch jobs on one account.**

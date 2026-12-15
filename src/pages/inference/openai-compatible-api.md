@@ -7,13 +7,13 @@ eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "openai compatible api for qwen"
 keywords: ["openai compatible api for qwen", "openai compatible api", "qwen api", "openai sdk base url", "open model api", "mcp server llm"]
-summary: "SomeNodes has an OpenAI-compatible API at https://smartypants.network/v1 for Qwen and other open models. Keep the OpenAI SDK and change two things: the base URL and the API key. Chat models support streaming, tools, JSON output through response_format, and a reasoning switch. A 402 means low balance; a 429 or 503 means no Mac is free, so wait Retry-After seconds or use your fallback provider."
+summary: "SomeNodes has an OpenAI-compatible API at https://api.somenodes.com/v1 for Qwen and other open models. Keep the OpenAI SDK and change two things: the base URL and the API key. Chat models support streaming, tools, JSON output through response_format, and a reasoning switch. A 402 means low balance; a 429 or 503 means no Mac is free, so wait Retry-After seconds or use your fallback provider."
 published: "2026-11-09"
 updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is the base URL for the SomeNodes API?"
-    a: "The base URL is https://smartypants.network/v1. Send your key as Authorization: Bearer <API key>, and keep it in an environment variable such as SMARTYPANTS_API_KEY."
+    a: "The base URL is https://api.somenodes.com/v1. Send your key as Authorization: Bearer <API key>, and keep it in an environment variable such as SMARTYPANTS_API_KEY."
   - q: "Does the SomeNodes API support tool calls and JSON output?"
     a: "Yes. The chat models list tools, tool_choice and response_format in supported_parameters on /v1/models, along with temperature, top_p, max_tokens, stop, stream and reasoning."
   - q: "How do I turn model thinking on?"
@@ -21,19 +21,19 @@ faqs:
   - q: "What does a 429 or 503 from SomeNodes mean?"
     a: "No Mac can take the request right now, or the model is not ready. Wait the Retry-After seconds and try again, or send the request to your fallback provider. You are not charged for a request SomeNodes can't serve."
   - q: "Is there an MCP server?"
-    a: "Yes. https://smartypants.network/mcp needs no sign-in and lists models, finds models, estimates cost and takes model requests. https://smartypants.network/mcp/account adds run_prompt, get_balance and add_credit after an OAuth sign-in."
+    a: "Yes. https://somenodes.com/mcp needs no sign-in and lists models, finds models, estimates cost and takes model requests. https://somenodes.com/mcp/account adds run_prompt, get_balance and add_credit after an OAuth sign-in."
 related: ["/inference/", "/guides/openai-compatible-api-explained/", "/inference/pricing/", "/inference/embeddings-api/", "/ai-models/qwen3-8-27b/", "/ai-models/qwen3-5-9b/"]
 sources:
   - label: "SomeNodes: llms.txt"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: OpenAPI description"
-    url: "https://smartypants.network/openapi.json"
+    url: "https://somenodes.com/openapi.json"
   - label: "SomeNodes: API guide"
-    url: "https://smartypants.network/api"
+    url: "https://somenodes.com/api"
 ---
 
 This is the SomeNodes how-to: the exact base URL, the parameters each model accepts, and what to do when a request can't be served. For a general explanation of what "OpenAI-compatible" means across providers, read [OpenAI-compatible APIs explained](/guides/openai-compatible-api-explained/).
@@ -51,7 +51,7 @@ import os
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://smartypants.network/v1",
+    base_url="https://api.somenodes.com/v1",
     api_key=os.environ["SMARTYPANTS_API_KEY"],
 )
 reply = client.chat.completions.create(
@@ -68,7 +68,7 @@ print(reply.choices[0].message.content)
 import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://smartypants.network/v1",
+  baseURL: "https://api.somenodes.com/v1",
   apiKey: process.env.SMARTYPANTS_API_KEY,
 });
 const reply = await client.chat.completions.create({
@@ -82,17 +82,17 @@ console.log(reply.choices[0].message.content);
 ### curl
 
 ```bash
-curl https://smartypants.network/v1/chat/completions \
+curl https://api.somenodes.com/v1/chat/completions \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "smartypants/qwen3.8-27b", "messages": [{"role": "user", "content": "Hello"}], "max_tokens": 200}'
 ```
 
-Prefer no packages? The [agent docs](https://smartypants.network/docs/agents) have one-file Python and JavaScript starter kits that use only the standard library.
+Prefer no packages? The [agent docs](https://somenodes.com/docs/agents) have one-file Python and JavaScript starter kits that use only the standard library.
 
 ## Which endpoints are there?
 
-Four HTTP endpoints and two MCP servers ([llms.txt](https://smartypants.network/llms.txt)).
+Four HTTP endpoints and two MCP servers ([llms.txt](https://somenodes.com/llms.txt)).
 
 | Endpoint | Use |
 |---|---|
@@ -105,7 +105,7 @@ Before sending real traffic, read `is_ready` for your model on `/v1/models`. Whe
 
 ## Which parameters does each chat model accept?
 
-Each model lists its own `supported_parameters` on [`/v1/models`](https://smartypants.network/v1/models). On 9 Nov 2026 every chat model listed the same set.
+Each model lists its own `supported_parameters` on [`/v1/models`](https://api.somenodes.com/v1/models). On 9 Nov 2026 every chat model listed the same set.
 
 | Parameter | Notes |
 |---|---|
@@ -149,7 +149,7 @@ The OpenAI Python SDK sends fields it does not know, such as `reasoning`, throug
 
 ## What errors should you handle?
 
-Handle 402, 429 and 503, and keep a fallback provider. From the [agent docs](https://smartypants.network/docs/agents) and [llms.txt](https://smartypants.network/llms.txt):
+Handle 402, 429 and 503, and keep a fallback provider. From the [agent docs](https://somenodes.com/docs/agents) and [llms.txt](https://somenodes.com/llms.txt):
 
 | Status | Meaning | What to do |
 |---|---|---|
@@ -163,10 +163,10 @@ You are not charged for a request SomeNodes can't serve. Because the Macs belong
 
 ## Can you use it from an AI app through MCP?
 
-Yes. There are two MCP servers ([agent docs](https://smartypants.network/docs/agents)).
+Yes. There are two MCP servers ([agent docs](https://somenodes.com/docs/agents)).
 
-- `https://smartypants.network/mcp` (no sign-in): `list_models`, `find_model`, `estimate_cost`, `request_model`, `get_started`.
-- `https://smartypants.network/mcp/account` (OAuth sign-in by email link): adds `run_prompt`, `get_balance` and `add_credit`. `add_credit` returns a Stripe page for a person to pay; it charges nothing itself. Each connected app can spend up to $20 a month and the connection lasts 90 days.
+- `https://somenodes.com/mcp` (no sign-in): `list_models`, `find_model`, `estimate_cost`, `request_model`, `get_started`.
+- `https://somenodes.com/mcp/account` (OAuth sign-in by email link): adds `run_prompt`, `get_balance` and `add_credit`. `add_credit` returns a Stripe page for a person to pay; it charges nothing itself. Each connected app can spend up to $20 a month and the connection lasts 90 days.
 
 Add the address as a custom server in your AI app's connector or MCP settings.
 

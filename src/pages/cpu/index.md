@@ -28,14 +28,14 @@ faqs:
 related: ["/workspaces/", "/workspaces/sessions/", "/guides/ai-agent-sandboxes-explained/", "/inference/"]
 sources:
   - label: "SomeNodes: Agent kit (Run code on a Mac, Workspaces)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
-SomeNodes CPU jobs are a small remote code execution API: your program or your AI agent sends a short piece of code, it runs in a sealed Linux VM on an Apple silicon Mac, and you get back what it printed and its exit code. It is built for quick, self-contained checks, not long builds. Everything below comes from the live [agent docs](https://smartypants.network/docs/agents).
+SomeNodes CPU jobs are a small remote code execution API: your program or your AI agent sends a short piece of code, it runs in a sealed Linux VM on an Apple silicon Mac, and you get back what it printed and its exit code. It is built for quick, self-contained checks, not long builds. Everything below comes from the live [agent docs](https://somenodes.com/docs/agents).
 
 ## Can I use it today?
 
-Not from your own account yet. SomeNodes runs CPU jobs on its own account first; other accounts get a 403 error until it opens, and the [agent docs](https://smartypants.network/docs/agents) will say when that changes.
+Not from your own account yet. SomeNodes runs CPU jobs on its own account first; other accounts get a 403 error until it opens, and the [agent docs](https://somenodes.com/docs/agents) will say when that changes.
 
 | Feature | Status |
 |---|---|
@@ -73,7 +73,7 @@ Use the one-file starter kits from the agent docs: `sp.run_code()` in Python or 
 Python, with the standard-library kit:
 
 ```python
-# curl -O https://smartypants.network/kits/smartypants.py
+# curl -O https://somenodes.com/kits/smartypants.py
 # export SMARTYPANTS_API_KEY=sp_live_...
 from smartypants import SmartyPants
 sp = SmartyPants()
@@ -85,7 +85,7 @@ print(result["stdout"], result["exitCode"], result["chargeMicros"])
 JavaScript, with the no-package kit (Node 18+, Deno, Bun):
 
 ```js
-// curl -O https://smartypants.network/kits/smartypants.mjs
+// curl -O https://somenodes.com/kits/smartypants.mjs
 import { SmartyPants } from "./smartypants.mjs";
 const sp = new SmartyPants();
 
@@ -103,7 +103,7 @@ Each response gives a `nextOffset` for each stream. Send those back on the next 
 
 ## Can an AI agent call it through MCP?
 
-Yes, once your account has it. The signed-in MCP server at `https://smartypants.network/mcp/account` has a `run_code` tool that runs a short Python, JavaScript or shell program in a sealed Linux VM on a Mac. It only shows in the tool list once your account has CPU jobs.
+Yes, once your account has it. The signed-in MCP server at `https://somenodes.com/mcp/account` has a `run_code` tool that runs a short Python, JavaScript or shell program in a sealed Linux VM on a Mac. It only shows in the tool list once your account has CPU jobs.
 
 The same server also has `run_prompt`, `get_balance` and `add_credit`. Add it as a custom server in an AI app's connector or MCP settings; the app opens a SomeNodes sign-in page.
 
@@ -130,7 +130,7 @@ When the work needs the network, more than 30 seconds, more than 4 KB of output,
 
 By resources used over time: the listed price on 11 Dec 2026 is $0.0252 per vCPU-hour plus $0.0081 per GB-hour of memory. The live docs give about $0.0004 for a 20-second job as an example. That assumes the default job size of 2 vCPU and 2 GB of memory (2,048 MiB): 2 vCPU × $0.0252 + 2 GB × $0.0081 = $0.0666 an hour, and 20 seconds is 20 ÷ 3,600 of an hour, so $0.0666 × 20 ÷ 3,600 = $0.00037, about $0.0004.
 
-Each result includes `chargeMicros`, the charge for that job. Check the [agent docs](https://smartypants.network/docs/agents) for the current price.
+Each result includes `chargeMicros`, the charge for that job. Check the [agent docs](https://somenodes.com/docs/agents) for the current price.
 
 ## Where do CPU jobs fit with workspaces?
 

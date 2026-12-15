@@ -39,9 +39,9 @@ sources:
   - label: "Modal Docs: Sandboxes"
     url: "https://modal.com/docs/guide/sandboxes.md"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: Python starter kit"
-    url: "https://smartypants.network/kits/smartypants.py"
+    url: "https://somenodes.com/kits/smartypants.py"
 ---
 
 AI agents that write code need somewhere to run it. Running it on your laptop or server is risky: generated code can delete files, leak keys or loop forever. A sandbox gives the agent its own disposable machine. This guide covers what sandboxes are, the patterns most sandbox APIs share, and how SomeNodes CPU jobs and workspaces work today.
@@ -84,7 +84,7 @@ Defaults differ. E2B's [internet access page](https://docs.e2b.dev/network/inter
 
 ## What is available today on SomeNodes?
 
-**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple silicon Mac, and both are open to SomeNodes' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://smartypants.network/docs/agents):
+**CPU jobs and workspace sessions are available today. Both run in a sealed Linux VM on an Apple silicon Mac, and both are open to SomeNodes' own account first.** Other accounts get a 403 error until they open. Details from the [agent docs](https://somenodes.com/docs/agents):
 
 ### CPU jobs (one-shot)
 

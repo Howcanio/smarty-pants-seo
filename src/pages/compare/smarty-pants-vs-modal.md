@@ -23,7 +23,7 @@ sources:
   - label: "Modal: pricing (checked 10 Dec 2026)"
     url: "https://modal.com/pricing"
   - label: "SomeNodes: GET /v1/prices/workspaces"
-    url: "https://smartypants.network/v1/prices/workspaces"
+    url: "https://api.somenodes.com/v1/prices/workspaces"
 ---
 
 Modal is a serverless cloud for Python, GPUs and sandboxes. SomeNodes is narrower: CPU workspaces and open AI models on Apple silicon Macs that people lend while idle, or on your own.

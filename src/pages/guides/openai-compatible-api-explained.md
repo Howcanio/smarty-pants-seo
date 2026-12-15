@@ -21,7 +21,7 @@ faqs:
   - q: "What should my code do on a 429 error?"
     a: "Wait at least the number of seconds in the Retry-After header, then retry with backoff, and cap the number of retries. On SomeNodes a 429 or 503 means no Mac can take the request right now, so a fallback provider is a sensible plan."
   - q: "What is the SomeNodes base URL?"
-    a: "https://smartypants.network/v1. Authentication is a Bearer API key, which you get by signing in with your email on smartypants.network/api."
+    a: "https://api.somenodes.com/v1. Authentication is a Bearer API key, which you get by signing in with your email on smartypants.network/api."
   - q: "Is an OpenAI-compatible API the same model as OpenAI's?"
     a: "No. Compatibility is about the request and response format, not the model. SomeNodes serves pinned, quantized builds of open models such as smartypants/qwen3.5-9b, not OpenAI's models."
 related: ["/inference/openai-compatible-api/", "/inference/", "/inference/embeddings-api/", "/inference/speech-to-text-api/", "/guides/llm-api-pricing-explained/", "/ai-models/"]
@@ -37,11 +37,11 @@ sources:
   - label: "OpenAI: Rate limits guide"
     url: "https://developers.openai.com/api/docs/guides/rate-limits"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: /v1/models (live model list)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: llms.txt"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
 ---
 
 "OpenAI-compatible" is a promise about format, not about models. A compatible provider accepts the same JSON requests as OpenAI's API and sends back the same response shape, at its own base URL. That lets you keep the OpenAI SDK and your existing code, and change two values: the base URL and the API key. This guide covers what is shared, what usually differs, and how it looks on SomeNodes.
@@ -59,17 +59,17 @@ These four endpoints make up the common core:
 | `POST /v1/audio/transcriptions` | Transcribes audio, sent as multipart form data with `file` and `model` ([reference](https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create)) | response has `text` |
 | `GET /v1/models` | Lists available models with `id`, `object`, `created`, `owned_by` ([reference](https://developers.openai.com/api/reference/resources/models/methods/list)) | providers often add their own fields |
 
-SomeNodes offers all four at `https://smartypants.network/v1`, with streaming, tools and JSON output on chat ([llms.txt](https://smartypants.network/llms.txt)).
+SomeNodes offers all four at `https://api.somenodes.com/v1`, with streaming, tools and JSON output on chat ([llms.txt](https://somenodes.com/llms.txt)).
 
 ## How do I point the OpenAI SDK at another provider?
 
-**Set `base_url` and `api_key`, then use that provider's model names.** This is the Python example from the [SomeNodes agent docs](https://smartypants.network/docs/agents):
+**Set `base_url` and `api_key`, then use that provider's model names.** This is the Python example from the [SomeNodes agent docs](https://somenodes.com/docs/agents):
 
 ```python
 # Already use the OpenAI SDK? Change two lines.
 import os
 from openai import OpenAI
-client = OpenAI(base_url="https://smartypants.network/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
+client = OpenAI(base_url="https://api.somenodes.com/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
 reply = client.chat.completions.create(model="smartypants/nanbeige4.3-33b", messages=[{"role": "user", "content": "Hello"}])
 print(reply.choices[0].message.content)
 ```
@@ -77,7 +77,7 @@ print(reply.choices[0].message.content)
 The same request with curl:
 
 ```bash
-curl https://smartypants.network/v1/chat/completions \
+curl https://api.somenodes.com/v1/chat/completions \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "smartypants/nanbeige4.3-33b", "messages": [{"role": "user", "content": "Hello"}], "max_tokens": 200}'
@@ -91,7 +91,7 @@ Keep the key in an environment variable, never in code. [[API_ACCESS]]
 
 ### Supported parameters
 
-Each model supports its own subset of fields. SomeNodes lists them per model in `supported_parameters` on [/v1/models](https://smartypants.network/v1/models). On 9 Nov 2026, `smartypants/qwen3.5-9b` listed `temperature`, `top_p`, `max_tokens`, `stop`, `stream`, `tools`, `tool_choice`, `response_format` and `reasoning`. OpenAI's reference, by contrast, marks `max_tokens` as "deprecated in favor of `max_completion_tokens`". If your code sends a field a provider doesn't list, test what happens before going live.
+Each model supports its own subset of fields. SomeNodes lists them per model in `supported_parameters` on [/v1/models](https://api.somenodes.com/v1/models). On 9 Nov 2026, `smartypants/qwen3.5-9b` listed `temperature`, `top_p`, `max_tokens`, `stop`, `stream`, `tools`, `tool_choice`, `response_format` and `reasoning`. OpenAI's reference, by contrast, marks `max_tokens` as "deprecated in favor of `max_completion_tokens`". If your code sends a field a provider doesn't list, test what happens before going live.
 
 ### Tools and JSON output
 
@@ -111,7 +111,7 @@ Limits are per model and per provider. On 11 Dec 2026 most Live SomeNodes chat m
 
 ### Errors and 429 Retry-After
 
-Status codes look alike but can mean different things. OpenAI's [rate limits guide](https://developers.openai.com/api/docs/guides/rate-limits) says a 429 means a temporary rate limit was hit, and recommends waiting at least the `Retry-After` value plus a small random delay, with retries capped by count and total time. On SomeNodes, the [agent docs](https://smartypants.network/docs/agents) say 402 means not enough balance, and 429 or 503 means no Mac can take the request right now: wait the `Retry-After` seconds and try again, or use your fallback provider.
+Status codes look alike but can mean different things. OpenAI's [rate limits guide](https://developers.openai.com/api/docs/guides/rate-limits) says a 429 means a temporary rate limit was hit, and recommends waiting at least the `Retry-After` value plus a small random delay, with retries capped by count and total time. On SomeNodes, the [agent docs](https://somenodes.com/docs/agents) say 402 means not enough balance, and 429 or 503 means no Mac can take the request right now: wait the `Retry-After` seconds and try again, or use your fallback provider.
 
 ## When is OpenAI compatibility not enough?
 

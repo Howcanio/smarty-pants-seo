@@ -33,9 +33,9 @@ sources:
   - label: "AntSeed docs: Provide (last updated 20 Nov 2026)"
     url: "https://antseed.com/docs/provide/"
   - label: "SomeNodes: GET /v1/models (20 Nov 2026)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 AntSeed and SomeNodes both send AI requests to machines that independent people own, and both like Apple silicon Macs. That's where the family resemblance mostly ends. AntSeed is an open, peer-to-peer marketplace: anyone can become a provider and set a price, and buyers choose who serves them. SomeNodes runs each model itself, as one pinned build on Apple silicon Macs, and sells it through one OpenAI-compatible API. Everything below comes from each side's own pages, viewed on 20 Nov 2026.
@@ -66,7 +66,7 @@ Short version: we thought about it a bit. SomeNodes was built as one service for
 - **Owners are paid for being available, not only for work served.** Yes, for sitting there ready. During the intro offer, an eligible Mac earns up to $1/day for hours it is on, plugged in, online and ready, even with no job running ([earnings details](/earn/earnings/)). Payouts are in US dollars through Stripe, with no wallet, gas or token to manage. On Colony, a Mac earns from the payment a buyer signs "after each response": finished work only, with no rates shown.
 - **Free AI on Macs you already own.** Model calls, workspaces and batches on your own Macs, or your Group's Macs for its members, cost nothing. That applies to a person, a community or a company, and it is the biggest saving for teams already paying a lot for models and VMs ([pricing](/pricing/)).
 - **More than inference.** Agents also get [workspaces](/workspaces/): sealed ARM64 Linux VMs on Apple silicon Macs where they can clone a repo, run tests and keep files, at $0.0666 an hour for 2 vCPU and 2 GB, free on your own Macs. More is coming, such as [Mac app builds](/workspaces/mac-builds/). AntSeed sells model access.
-- **Built for agents.** An OpenAI-compatible API, an agent kit and docs written for AI agents at [smartypants.network/docs/agents](https://smartypants.network/docs/agents), and `is_ready` on every model so an agent can check before it sends.
+- **Built for agents.** An OpenAI-compatible API, an agent kit and docs written for AI agents at [smartypants.network/docs/agents](https://somenodes.com/docs/agents), and `is_ready` on every model so an agent can check before it sends.
 - **Market-rate prices, with the bundle on top.** Paid models are priced at the median hosted seller of the same model (OpenRouter, set 23 Nov 2026 and rechecked 8–10 Dec 2026; [details](/compare/smarty-pants-vs-openrouter/)), and free on your own and your Group's Macs.
 - **Live for buyers today.** Sign up with an email, get $10 of free credit and keep the OpenAI SDK. A Colony serves one model; SomeNodes lists 12, including text, embeddings, reranking and video.
 - **Groups now, not later.** A team, family or community can pool the Macs it owns, and work can stay on them only ([Groups](/groups/), invite only for now). On AntSeed, running your own Colony is "coming soon".
@@ -86,8 +86,8 @@ Neither is a trusted execution environment. AntSeed's Colony FAQ says so directl
 
 ## Can I use both?
 
-Yes, and we'd know. SomeNodes has been a verified provider on AntSeed since 30 Oct 2026, so some AntSeed requests are served by SomeNodes Macs. If you build on SomeNodes directly, you get one API, dollar billing and Groups. Keep a fallback either way: check `is_ready` on [/v1/models](https://smartypants.network/v1/models) before you send traffic.
+Yes, and we'd know. SomeNodes has been a verified provider on AntSeed since 30 Oct 2026, so some AntSeed requests are served by SomeNodes Macs. If you build on SomeNodes directly, you get one API, dollar billing and Groups. Keep a fallback either way: check `is_ready` on [/v1/models](https://api.somenodes.com/v1/models) before you send traffic.
 
 ## How do I try SomeNodes?
 
-Change the base URL to `https://smartypants.network/v1` and the key, and keep the OpenAI SDK. [Get a key](https://smartypants.network/api) or see [all prices](/pricing/). To earn with a Mac, read [how earning works](/earn/). [[MAC_ACCESS]]
+Change the base URL to `https://api.somenodes.com/v1` and the key, and keep the OpenAI SDK. [Get a key](https://somenodes.com/api) or see [all prices](/pricing/). To earn with a Mac, read [how earning works](/earn/). [[MAC_ACCESS]]

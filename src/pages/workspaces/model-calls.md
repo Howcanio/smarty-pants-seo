@@ -24,14 +24,14 @@ faqs:
 related: ["/workspaces/", "/workspaces/sessions/", "/inference/", "/pricing/"]
 sources:
   - label: "SomeNodes: Agent kit (Workspaces)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 An agent in a sandbox often needs a model. In a SomeNodes workspace the key is already there, limited to that workspace and to a budget, so you never paste your own key into a VM on someone else's Mac.
 
 ## How does the workspace key work?
 
-It is created with the workspace, set in its environment, capped at the budget you pass (`--budget USD`, `budget_usd`), and revoked when the workspace ends. It calls the same OpenAI-compatible API at `https://smartypants.network/v1` as any key.
+It is created with the workspace, set in its environment, capped at the budget you pass (`--budget USD`, `budget_usd`), and revoked when the workspace ends. It calls the same OpenAI-compatible API at `https://api.somenodes.com/v1` as any key.
 
 ## How do I run a coding agent?
 

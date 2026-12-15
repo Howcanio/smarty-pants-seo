@@ -25,7 +25,7 @@ faqs:
   - q: "Is the same open model the same price everywhere?"
     a: "No. On 10 Dec 2026, listed input prices for Qwen3.5 9B on OpenRouter ranged from $0.0425 to $0.17 per million tokens across providers and service tiers, and builds, context limits and capacity differ too."
   - q: "Where can I see current SomeNodes prices?"
-    a: "On https://smartypants.network/v1/models, which lists the per-token price for every model, and on the pricing page at /inference/pricing/."
+    a: "On https://api.somenodes.com/v1/models, which lists the per-token price for every model, and on the pricing page at /inference/pricing/."
 related: ["/inference/pricing/", "/inference/", "/inference/embeddings-api/", "/ai-models/qwen3-5-9b/", "/guides/openai-compatible-api-explained/", "/guides/decentralized-vs-centralized-inference/"]
 sources:
   - label: "OpenAI Help Center: What are tokens and how to count them?"
@@ -35,9 +35,9 @@ sources:
   - label: "OpenAI API reference: Create chat completion (usage object)"
     url: "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create"
   - label: "SomeNodes: /v1/models (live prices)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: Agent kit and docs (CPU job prices)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "OpenRouter: Qwen3.5-9B (checked 10 Dec 2026)"
     url: "https://openrouter.ai/qwen/qwen3.5-9b"
   - label: "Together AI: Pricing (checked 10 Dec 2026)"
@@ -56,7 +56,7 @@ The API tells you the exact count. In OpenAI-format responses, the `usage` objec
 
 **Input price covers the tokens you send; output price covers the tokens the model generates.** Both are usually quoted in dollars per million tokens. Output is usually the higher number.
 
-SomeNodes listed prices on 11 Dec 2026 (check [/v1/models](https://smartypants.network/v1/models) for current prices):
+SomeNodes listed prices on 11 Dec 2026 (check [/v1/models](https://api.somenodes.com/v1/models) for current prices):
 
 | Model | Input, per M tokens | Output, per M tokens | Status |
 |---|---|---|---|
@@ -82,7 +82,7 @@ A reasoning model can write far more tokens than the visible answer, so turn rea
 
 **Some services bill for machine time instead of tokens.** You pay for how long the hardware runs, whatever it produces.
 
-For example, SomeNodes CPU jobs bill by machine time: listed at $0.0252 per vCPU-hour plus $0.0081 per GB-hour, which the [agent docs](https://smartypants.network/docs/agents) put at about $0.0004 for a 20-second job at the default size of 2 vCPU and 2 GB of memory. CPU jobs are open to SomeNodes' own account first; see [/cpu/](/cpu/). You pay for the time the machine runs, not for tokens.
+For example, SomeNodes CPU jobs bill by machine time: listed at $0.0252 per vCPU-hour plus $0.0081 per GB-hour, which the [agent docs](https://somenodes.com/docs/agents) put at about $0.0004 for a 20-second job at the default size of 2 vCPU and 2 GB of memory. CPU jobs are open to SomeNodes' own account first; see [/cpu/](/cpu/). You pay for the time the machine runs, not for tokens.
 
 Per-second pricing suits steady, heavy traffic that keeps the hardware busy. Per-token pricing suits uneven traffic, because you pay nothing between requests.
 
@@ -94,7 +94,7 @@ Cost = (2.0 × input price per M) + (0.5 × output price per M).
 
 | Provider | Build | Context | Input / output per M | Calculation | Total | Price checked |
 |---|---|---|---|---|---|---|
-| SomeNodes (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 11 Dec 2026, [/v1/models](https://smartypants.network/v1/models) |
+| SomeNodes (`smartypants/qwen3.5-9b`) | 4-bit MLX, named in `build_id` | 16,384 tokens | $0.10 / $0.15 | 2.0 × 0.10 + 0.5 × 0.15 | $0.275 | listed 11 Dec 2026, [/v1/models](https://api.somenodes.com/v1/models) |
 | Together AI (Qwen3.5 9B) | Not checked; may differ | Not checked | $0.17 / $0.25 | 2.0 × 0.17 + 0.5 × 0.25 | $0.465 | 10 Dec 2026, [together.ai/pricing](https://www.together.ai/pricing) |
 | OpenRouter (Qwen3.5-9B, lowest listed route: Prime Intellect, Flex tier) | Varies by route | 262,144 tokens | $0.0425 / $0.0625 | 2.0 × 0.0425 + 0.5 × 0.0625 | $0.116 | 10 Dec 2026, [openrouter.ai](https://openrouter.ai/qwen/qwen3.5-9b) |
 
@@ -117,11 +117,11 @@ The three rows are the same model name but not the same build, so this is a pric
 
 So on these models the cheapest route is cheaper than SomeNodes, which set its price at the median seller's price on 23 Nov 2026; how much depends on whether your job is mostly input or mostly output. Three things matter more than the headline price:
 
-- **Same build?** A 4-bit build and a bf16 build of the same model are not the same thing. SomeNodes names its exact build in `build_id` on [/v1/models](https://smartypants.network/v1/models).
+- **Same build?** A 4-bit build and a bf16 build of the same model are not the same thing. SomeNodes names its exact build in `build_id` on [/v1/models](https://api.somenodes.com/v1/models).
 - **Enough context?** SomeNodes lists 16,384 tokens of context for these three models. Many routes list far more.
 - **Batch discount.** SomeNodes batches cost half the normal per-token price, if your work can wait. See the [batch API](/inference/batch-api/).
 
-Sources: SomeNodes [/v1/models](https://smartypants.network/v1/models) and OpenRouter's provider lists for [gpt-oss-20b](https://openrouter.ai/openai/gpt-oss-20b), [Qwen3.5 9B](https://openrouter.ai/qwen/qwen3.5-9b) and [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b), all checked 10 Dec 2026.
+Sources: SomeNodes [/v1/models](https://api.somenodes.com/v1/models) and OpenRouter's provider lists for [gpt-oss-20b](https://openrouter.ai/openai/gpt-oss-20b), [Qwen3.5 9B](https://openrouter.ai/qwen/qwen3.5-9b) and [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b), all checked 10 Dec 2026.
 
 ## How do I estimate my own cost?
 

@@ -25,9 +25,9 @@ faqs:
 related: ["/compare/", "/groups/", "/workspaces/", "/pricing/", "/compare/smarty-pants-vs-github-codespaces/", "/compare/smarty-pants-vs-cirrus-runners/"]
 sources:
   - label: "SomeNodes: GET /v1/models (21 Nov 2026)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: llms.txt (batches, MCP, CLI; 21 Nov 2026)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "GitHub Docs: Actions runner pricing (checked 11 Dec 2026)"
     url: "https://docs.github.com/en/billing/reference/actions-runner-pricing"
   - label: "GitHub Docs: Codespaces billing (checked 11 Dec 2026)"
@@ -61,12 +61,12 @@ Sources: [GitHub runner pricing](https://docs.github.com/en/billing/reference/ac
 
 - **One key, one balance, one bill.** The same key calls models, runs batches and opens workspaces. Nothing to reconcile across five dashboards on the first of the month.
 - **Your Group's Macs are free.** Invite your team into a [Group](/groups/) and every member uses the Macs the Group owns for models, workspaces, code runs and batches at no charge. Work can stay on those Macs only, or spill over to the network when they're busy. This is the part the stitched-together stack can't copy: you already paid for those Macs.
-- **Built for agents to drive.** An OpenAI-compatible API, an [MCP server](https://smartypants.network/docs/agents), a command-line tool with `--json` output, and `is_ready` on every model so an agent can check before it sends. Your agent can do the setup itself, which is more than can be said for most billing pages.
+- **Built for agents to drive.** An OpenAI-compatible API, an [MCP server](https://somenodes.com/docs/agents), a command-line tool with `--json` output, and `is_ready` on every model so an agent can check before it sends. Your agent can do the setup itself, which is more than can be said for most billing pages.
 - **Fewer ways to get it wrong.** Each model is one pinned build named in `build_id`, batches can check their own results and rerun only what failed, and `max_spend_usd` stops a batch at the price you set.
 
 ## What is live and what is Planned?
 
-Live today, with open sign-up and $10 of free credit: model calls, embeddings, reranking, video, batches and scheduled batches, scheduled code runs and background jobs on your own or your Group's Macs (free; if a Mac drops out, the job retries on another), the MCP server and the CLI, and a skills shelf of skills we've checked (outside skills are pinned to a commit) that an agent installs with `npx -y smartypants-network skills add <name>` (listed at [/v1/skills](https://smartypants.network/v1/skills)).
+Live today, with open sign-up and $10 of free credit: model calls, embeddings, reranking, video, batches and scheduled batches, scheduled code runs and background jobs on your own or your Group's Macs (free; if a Mac drops out, the job retries on another), the MCP server and the CLI, and a skills shelf of skills we've checked (outside skills are pinned to a commit) that an agent installs with `npx -y smartypants-network skills add <name>` (listed at [/v1/skills](https://api.somenodes.com/v1/skills)).
 
 Invite only for now: [workspaces](/workspaces/) and [fleets](/workspaces/fleets/) on the network (free on your own Macs), and [Groups](/groups/).
 
@@ -78,4 +78,4 @@ Keep a hosted provider when you need GPUs, x86 machines, more than about 16K tok
 
 ## How do I start?
 
-Change the base URL to `https://smartypants.network/v1` and the key, and keep the OpenAI SDK. [Get a key](https://smartypants.network/api), see [all prices](/pricing/), or read [how Groups work](/groups/). [[API_ACCESS]]
+Change the base URL to `https://api.somenodes.com/v1` and the key, and keep the OpenAI SDK. [Get a key](https://somenodes.com/api), see [all prices](/pricing/), or read [how Groups work](/groups/). [[API_ACCESS]]

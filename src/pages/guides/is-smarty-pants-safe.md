@@ -21,9 +21,9 @@ faqs:
 related: ["/earn/safety-and-controls/", "/groups/", "/guides/decentralized-vs-centralized-inference/", "/workspaces/"]
 sources:
   - label: "SomeNodes: llms.txt (privacy, Verified Macs, limits)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: acceptable use"
-    url: "https://smartypants.network/legal/acceptable-use"
+    url: "https://somenodes.com/legal/acceptable-use"
 ---
 
 **SomeNodes (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network of independently owned Macs, and private when the work runs on your own or your Group's Macs.**

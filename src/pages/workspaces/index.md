@@ -26,9 +26,9 @@ faqs:
 related: ["/workspaces/sessions/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/fleets/", "/workspaces/mac-builds/", "/cpu/", "/pricing/", "/compare/smarty-pants-vs-e2b/"]
 sources:
   - label: "SomeNodes: Agent kit (Workspaces, Run code on a Mac)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: GET /v1/prices/workspaces"
-    url: "https://smartypants.network/v1/prices/workspaces"
+    url: "https://api.somenodes.com/v1/prices/workspaces"
 ---
 
 An agent sandbox is a place where an AI agent can run code, keep files and try things without touching your own machine. A SomeNodes workspace puts that sandbox in a sealed Linux VM on an Apple silicon Mac. One workspace can take a whole job: clone a repo, install, let a coding agent change it, run the tests and hand back the files.
@@ -71,4 +71,4 @@ When you need GPUs, x86 machines, more than 2 hours in one VM, a SOC 2 report, o
 
 ## Where are the docs?
 
-The [agent kit](https://smartypants.network/docs/agents) has copy-ready Python, JavaScript and command-line examples for every piece above. For background, read [AI agent sandboxes explained](/guides/ai-agent-sandboxes-explained/).
+The [agent kit](https://somenodes.com/docs/agents) has copy-ready Python, JavaScript and command-line examples for every piece above. For background, read [AI agent sandboxes explained](/guides/ai-agent-sandboxes-explained/).

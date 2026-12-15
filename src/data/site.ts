@@ -3,16 +3,16 @@ const env = process.env;
 /** Facts about SomeNodes used across the site. Keep in step with smartypants.network and docs/allowed-claims.md. */
 export const SITE = {
   name: 'SomeNodes',
-  domain: 'smartypants.network',
+  domain: 'somenodes.com',
   operator: 'Howcan, Inc.',
   mailingAddress: { street: '50 6th Avenue', city: 'Brooklyn', region: 'NY', postalCode: '11217', country: 'US' },
-  coreSite: 'https://smartypants.network',
-  apiBase: 'https://smartypants.network/v1',
+  coreSite: 'https://somenodes.com',
+  apiBase: 'https://api.somenodes.com/v1',
   supportEmail: 'info@howcan.io',
   /** Where developer CTAs go. Add UTM parameters to attribute sign-ups. */
-  buyerCtaUrl: env.BUYER_CTA_URL || 'https://smartypants.network/api',
+  buyerCtaUrl: env.BUYER_CTA_URL || 'https://somenodes.com/api',
   /** Where Mac-owner CTAs go: the 3-second browser check on the home page. */
-  ownerCtaUrl: env.OWNER_CTA_URL || 'https://smartypants.network/#smart-check',
+  ownerCtaUrl: env.OWNER_CTA_URL || 'https://somenodes.com/#smart-check',
   /** Pages stay noindexed unless INDEXABLE=true, so a staging copy never competes with smartypants.network. */
   indexable: env.INDEXABLE === 'true',
   /** Date the facts on this site were last checked against the live product. */
@@ -103,11 +103,11 @@ export const COMPARE_LINKS = [
 ];
 
 export const PRODUCT_LINKS = [
-  { href: 'https://smartypants.network/api', label: 'Get an API key' },
-  { href: 'https://smartypants.network/docs/agents', label: 'Agent kit and docs' },
-  { href: 'https://smartypants.network/v1/models', label: 'Live model list (JSON)' },
-  { href: 'https://smartypants.network/status', label: 'Status' },
-  { href: 'https://smartypants.network/legal', label: 'Legal and trust' },
+  { href: 'https://somenodes.com/api', label: 'Get an API key' },
+  { href: 'https://somenodes.com/docs/agents', label: 'Agent kit and docs' },
+  { href: 'https://api.somenodes.com/v1/models', label: 'Live model list (JSON)' },
+  { href: 'https://somenodes.com/status', label: 'Status' },
+  { href: 'https://somenodes.com/legal', label: 'Legal and trust' },
 ];
 
 export const LINK_LABELS: Record<string, string> = Object.fromEntries(

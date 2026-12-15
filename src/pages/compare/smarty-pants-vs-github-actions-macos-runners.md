@@ -24,7 +24,7 @@ sources:
   - label: "GitHub Docs: Actions runner pricing (checked 11 Dec 2026)"
     url: "https://docs.github.com/en/billing/reference/actions-runner-pricing"
   - label: "SomeNodes: Agent kit (Mac app builds)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 Building Mac and iPhone apps needs macOS, and macOS CI minutes are among the most expensive in hosted CI. Teams that already own Macs can use them instead.

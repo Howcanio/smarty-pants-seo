@@ -25,7 +25,7 @@ sources:
   - label: "OpenRouter: sellers and prices per model (8–10 Dec 2026)"
     url: "https://openrouter.ai/models"
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 OpenRouter and SomeNodes both give you open models through an OpenAI-compatible API. They are built differently: OpenRouter routes your request to one of many data-center sellers; SomeNodes runs each model itself, on idle Apple silicon Macs.
@@ -42,7 +42,7 @@ SomeNodes set each of these prices at the median of OpenRouter's sellers on 23 N
 | gpt-oss-20b | $0.03 / $0.15 | $0.035 / $0.165 | $0.017 / $0.085 (Darkbloom) | 10 |
 | Muse Glimmer 30B | $0.325 / $1.35 | $0.325 / $1.35 | $0.25 / $1.10 (ModelRun) | 4 |
 
-Sources: [OpenRouter](https://openrouter.ai/models) seller lists and [SomeNodes /v1/models](https://smartypants.network/v1/models), OpenRouter on 8–10 Dec 2026 and SomeNodes on 11 Dec 2026. The builds differ: SomeNodes serves 4-bit MLX builds (named in `build_id`); OpenRouter sellers use bf16, fp8 or fp4.
+Sources: [OpenRouter](https://openrouter.ai/models) seller lists and [SomeNodes /v1/models](https://api.somenodes.com/v1/models), OpenRouter on 8–10 Dec 2026 and SomeNodes on 11 Dec 2026. The builds differ: SomeNodes serves 4-bit MLX builds (named in `build_id`); OpenRouter sellers use bf16, fp8 or fp4.
 
 **Why pick SomeNodes anyway?** On price per token alone the cheapest OpenRouter seller wins. We add free use of your own and your Group's Macs, named pinned builds and half-price batches.
 
@@ -67,4 +67,4 @@ Requests run on Macs other people own, so keep sensitive data off the general ne
 
 ## How do I try it?
 
-Change the base URL to `https://smartypants.network/v1` and the key; keep the OpenAI SDK. [Get a key](https://smartypants.network/api) (new accounts get $10 of credit for 90 days) or see [all prices](/pricing/).
+Change the base URL to `https://api.somenodes.com/v1` and the key; keep the OpenAI SDK. [Get a key](https://somenodes.com/api) (new accounts get $10 of credit for 90 days) or see [all prices](/pricing/).

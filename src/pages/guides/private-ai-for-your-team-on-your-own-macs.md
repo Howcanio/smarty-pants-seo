@@ -26,9 +26,9 @@ faqs:
 related: ["/groups/", "/groups/#roadmap", "/guides/is-smarty-pants-safe/", "/compare/team-ai-free-plans-and-pro-compared/", "/compare/smarty-pants-vs-open-webui/"]
 sources:
   - label: "SomeNodes: llms.txt (data protection)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 Many teams want AI on their own computers, without sending work to a stranger's. Here is what a Group can do today, in plain terms, and where it stops.

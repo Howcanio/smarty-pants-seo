@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { API_ACCESS, API_ACCESS_TEXT, MAC_ACCESS_TEXT, PRIVACY_TEXT } from '../src/data/access.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const SITE = (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://smartypants.network').replace(/\/+$/, '');
+const SITE = (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://somenodes.com').replace(/\/+$/, '').replace('https://smartypants.network', 'https://somenodes.com');
 const INDEXABLE = process.env.INDEXABLE === 'true';
 const LASTMOD = new Date().toISOString().slice(0, 10);
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));

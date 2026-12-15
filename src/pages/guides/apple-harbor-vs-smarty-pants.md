@@ -43,13 +43,13 @@ sources:
   - label: "Globe TV: Claris previews Harbor, a Mac app that pools Apple silicon memory for local AI (10 Nov 2026)"
     url: "https://globetv.app/news/claris-previews-harbor-a-mac-app-that-pools-apple-silicon-memory-for-local-ai-6af3abf5765e9"
   - label: "SomeNodes: API"
-    url: "https://smartypants.network/api"
+    url: "https://somenodes.com/api"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
   - label: "SomeNodes: /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 On 10 November 2026, [MacRumors reported](https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/) that Claris is testing a Mac app called Harbor for running AI models on your own Macs. Harbor and SomeNodes start from the same idea: Apple silicon is a great place to run open AI models. This page compares what has been reported about Harbor with what SomeNodes does today. SomeNodes is not affiliated with Apple or Claris, and we have not used Harbor because it is not public yet.
@@ -58,8 +58,8 @@ On 10 November 2026, [MacRumors reported](https://www.macrumors.com/2026/11/10/a
 
 **SomeNodes runs AI requests on Apple silicon Macs: your own, your team's, or Macs whose owners make them available while idle.**
 
-- **For developers:** call pinned open models through an OpenAI-compatible API at `https://smartypants.network/v1` and pay per token. Each model's exact build is listed at [/v1/models](https://smartypants.network/v1/models). You are not charged for a request SomeNodes can't serve. [[API_ACCESS]]
-- **For teams:** put your company's own Macs in a Group. Members use them for AI at no charge, and you can set the Group so its work runs only on your Group's Macs ([For teams](https://smartypants.network/for-teams)). Group sign-up is invite only for now.
+- **For developers:** call pinned open models through an OpenAI-compatible API at `https://api.somenodes.com/v1` and pay per token. Each model's exact build is listed at [/v1/models](https://api.somenodes.com/v1/models). You are not charged for a request SomeNodes can't serve. [[API_ACCESS]]
+- **For teams:** put your company's own Macs in a Group. Members use them for AI at no charge, and you can set the Group so its work runs only on your Group's Macs ([For teams](https://somenodes.com/for-teams)). Group sign-up is invite only for now.
 - **Keep a model on your own Mac:** if your Mac is in SomeNodes, pick a model in the Mac app to keep on it (one model per account for now), and your own requests for them run on that Mac for free. If it is busy or off, the request goes to the network at the normal price. Kept models also work with no internet: apps on the Mac call them at `http://127.0.0.1:7777/v1`, or you can use the Chat on this Mac window, and nothing leaves the Mac.
 - **For Mac owners:** earn from a Mac that would otherwise sit idle. Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Eligible means a supported Apple silicon Mac with 16 GB of memory or more, in the US. Mac owner sign-up is invite only for now.
 
@@ -96,7 +96,7 @@ No report mentions earning money from idle Macs, sharing capacity with other peo
 
 ## Where SomeNodes is the better choice
 
-- **You want to start today.** Harbor has no public release date. SomeNodes API sign-up is open at [smartypants.network/api](https://smartypants.network/api).
+- **You want to start today.** Harbor has no public release date. SomeNodes API sign-up is open at [smartypants.network/api](https://somenodes.com/api).
 - **You don't want to buy hardware.** With SomeNodes you pay only for the tokens you use.
 - **Your usage is light or uneven.** If you only need AI now and then, paying per token can cost less than buying Macs that sit idle most of the day.
 - **You want your own Mac and more.** Keep the models you use most on your own Mac for free, run your team's work on your Group's Macs, and use the network when you need extra capacity, all from one app.
@@ -125,7 +125,7 @@ To answer a request, the chosen Mac has to unlock it in memory and run the model
 **SomeNodes**
 
 - On the shared network, requests run on member Macs, protected as described above. For your most sensitive work, call a model kept on your own Mac at `http://127.0.0.1:7777/v1`, which answers on that Mac and never leaves it, or use a Group set to run only on your own Macs. Requests sent through the regular API run on your own Mac first, but if it is busy or off they go to the network.
-- Capacity for a given model depends on how many Macs are online. Check live status at [/v1/models](https://smartypants.network/v1/models) before you build on it.
+- Capacity for a given model depends on how many Macs are online. Check live status at [/v1/models](https://api.somenodes.com/v1/models) before you build on it.
 - Each request runs on one Mac, so the very largest models aren't offered.
 - Offline use covers only models kept on that one Mac; other models need an internet connection.
 

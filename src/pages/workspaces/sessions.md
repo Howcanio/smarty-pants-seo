@@ -26,14 +26,14 @@ faqs:
 related: ["/workspaces/", "/cpu/", "/workspaces/snapshots-and-recovery/", "/guides/ai-agent-sandboxes-explained/"]
 sources:
   - label: "SomeNodes: Agent kit (Workspaces: one VM, many commands)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
-A workspace session is the building block of SomeNodes agent workspaces. It keeps one sealed Linux VM open on an Apple silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://smartypants.network/docs/agents).
+A workspace session is the building block of SomeNodes agent workspaces. It keeps one sealed Linux VM open on an Apple silicon Mac so your agent can write a file, run a program, run another one on the result, and read the answer back. When you end it, everything is gone unless you saved it. All details here come from the live [agent docs](https://somenodes.com/docs/agents).
 
 ## Who can use sessions today?
 
-Anyone on Macs they own, and Group members on their Group's Macs, free: add `where: "mine"` or `where: {group: "<Group id>"}`. Paid sessions on Macs other people own run on SomeNodes' own account first; other accounts get a 403 until that opens. The [agent docs](https://smartypants.network/docs/agents) will say when it does.
+Anyone on Macs they own, and Group members on their Group's Macs, free: add `where: "mine"` or `where: {group: "<Group id>"}`. Paid sessions on Macs other people own run on SomeNodes' own account first; other accounts get a 403 until that opens. The [agent docs](https://somenodes.com/docs/agents) will say when it does.
 
 ## What are the limits?
 

@@ -27,7 +27,7 @@ sources:
   - label: "Ollama on GitHub"
     url: "https://github.com/ollama/ollama"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 Ollama and SomeNodes both put open models on Macs. The difference is how many Macs and who shares them.
@@ -42,7 +42,7 @@ Ollama and SomeNodes both put open models on Macs. The difference is how many Ma
 | Several Macs as one | Not described on its pricing page | A Group pools them behind one API and routes work |
 | Data | Prompts "never stored or trained on" for its cloud models | Ordinary API calls store no prompts, only content-free records; Group only keeps work on the Group's Macs |
 
-Sources: [Ollama pricing](https://ollama.com/pricing), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt).
+Sources: [Ollama pricing](https://ollama.com/pricing), 9 Dec 2026; SomeNodes [llms.txt](https://somenodes.com/llms.txt).
 
 **Why pick SomeNodes anyway?** Several Macs act as one private AI for a team, with an API and shared workspaces. Ollama is the right pick for one machine, and it is free.
 

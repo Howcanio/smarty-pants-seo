@@ -49,7 +49,7 @@ export const SANDBOX_MEDIAN = { vcpuHour: '$0.0504', gibHour: '$0.0162', twoByTw
 export const SANDBOX_ROWS: {
   name: string; vcpuHour: string; gibHour: string; twoByTwo: number; free: string; source: Source; ours?: boolean;
 }[] = [
-  { name: 'SomeNodes workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: '$10 starter credit for 90 days; free on your own and your Group\'s Macs', source: { label: 'SomeNodes: GET /v1/prices/workspaces', url: 'https://smartypants.network/v1/prices/workspaces' }, ours: true },
+  { name: 'SomeNodes workspace', vcpuHour: '$0.0252', gibHour: '$0.0081', twoByTwo: 0.0666, free: '$10 starter credit for 90 days; free on your own and your Group\'s Macs', source: { label: 'SomeNodes: GET /v1/prices/workspaces', url: 'https://api.somenodes.com/v1/prices/workspaces' }, ours: true },
   { name: 'boat', vcpuHour: '$0.0045', gibHour: '$0.00225', twoByTwo: 0.0135, free: '7-day free trial, then a $20 a month plan with $20 of VM time', source: { label: 'boat.dev pricing (10 Dec 2026): $0.036 an hour for 4 vCPU and 8 GB, split here per vCPU and GB in the same ratio as GET /v1/prices/workspaces (8 Nov 2026)', url: 'https://boat.dev/pricing' } },
   { name: 'Northflank', vcpuHour: '$0.01667', gibHour: '$0.00833', twoByTwo: 0.05, free: 'None stated', source: NORTHFLANK },
   { name: 'Fly.io Sprites', vcpuHour: '$0.0385', gibHour: '$0.021875', twoByTwo: 0.12, free: 'None stated', source: FLY },

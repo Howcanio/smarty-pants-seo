@@ -29,7 +29,7 @@ sources:
   - label: "OpenAI: ChatGPT pricing"
     url: "https://openai.com/chatgpt/pricing/"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 These are different kinds of product. ChatGPT Team and Claude Team are hosted assistants with their own models. SomeNodes runs open models on Macs and lets a team share the Macs it owns.
@@ -44,7 +44,7 @@ These are different kinds of product. ChatGPT Team and Claude Team are hosted as
 | Admin | SSO, central billing, admin controls | Admin console; SAML SSO on Enterprise | Group owner controls; no SSO listed |
 | Runs on your hardware | Not stated | Not stated | Yes, on your Group's Macs |
 
-Sources: [Claude pricing](https://claude.com/pricing) and [OpenAI pricing](https://openai.com/chatgpt/pricing/), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt). Check each page for current prices.
+Sources: [Claude pricing](https://claude.com/pricing) and [OpenAI pricing](https://openai.com/chatgpt/pricing/), 9 Dec 2026; SomeNodes [llms.txt](https://somenodes.com/llms.txt). Check each page for current prices.
 
 **Why pick SomeNodes anyway?** Your team's Macs do the work at no usage fee, you can keep work on them, and agents get an API and sandboxes. A hosted assistant still wins on frontier models, polish and SSO.
 

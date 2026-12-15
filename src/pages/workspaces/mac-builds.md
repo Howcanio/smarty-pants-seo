@@ -24,7 +24,7 @@ faqs:
 related: ["/workspaces/", "/groups/", "/compare/smarty-pants-vs-github-actions-macos-runners/", "/pricing/"]
 sources:
   - label: "SomeNodes: Agent kit (Mac app builds)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "Apple: software license agreements (macOS)"
     url: "https://www.apple.com/legal/sla/"
 ---
@@ -45,4 +45,4 @@ It is free: the Macs are yours. It can replace hosted macOS runners for teams th
 
 ## When does it open?
 
-When the Mac app side ships. We'll announce it on the [agent docs](https://smartypants.network/docs/agents). Until then, [Groups](/groups/) and [workspaces](/workspaces/) work today.
+When the Mac app side ships. We'll announce it on the [agent docs](https://somenodes.com/docs/agents). Until then, [Groups](/groups/) and [workspaces](/workspaces/) work today.

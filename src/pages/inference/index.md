@@ -7,17 +7,17 @@ eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "llm inference api"
 keywords: ["llm inference api", "apple silicon inference", "open model api", "openai compatible api", "mlx inference api", "qwen api"]
-summary: "SomeNodes is an LLM inference API that sends your requests to Apple silicon Macs their owners make available when idle. You call pinned, quantized builds of upstream open-weight models through an OpenAI-compatible endpoint at https://smartypants.network/v1 and pay per token. It fits everyday text work and embeddings where an open model is good enough and price matters. It is not a fit for frontier-size models, long context or strict latency guarantees."
+summary: "SomeNodes is an LLM inference API that sends your requests to Apple silicon Macs their owners make available when idle. You call pinned, quantized builds of upstream open-weight models through an OpenAI-compatible endpoint at https://api.somenodes.com/v1 and pay per token. It fits everyday text work and embeddings where an open model is good enough and price matters. It is not a fit for frontier-size models, long context or strict latency guarantees."
 published: "2026-11-09"
 updated: "2026-12-11"
 readingMinutes: 6
 faqs:
   - q: "What is the SomeNodes inference API?"
-    a: "It is an OpenAI-compatible API at https://smartypants.network/v1 that runs pinned, quantized builds of open models on Apple silicon Macs that owners make available when idle. You pay per token, at the price listed for each model in /v1/models."
+    a: "It is an OpenAI-compatible API at https://api.somenodes.com/v1 that runs pinned, quantized builds of open models on Apple silicon Macs that owners make available when idle. You pay per token, at the price listed for each model in /v1/models."
   - q: "Which models can I call?"
     a: "On [[CATALOG_DATE]] the live catalog listed ten Live chat, embedding and reranking models (Qwen3.5 9B, Qwen3.8 27B, Qwen3.6 35B-A3B, gpt-oss-20b, Nanbeige4.3 33B, Arete 27B, Axion 1.0 35B, Muse Glimmer 30B, Qwen3 Embedding 0.6B, Qwen3 Reranker 0.6B) and Qwen3.5 4B in testing. Speech to text, pictures and video are switched off for now. Check is_ready on /v1/models before you send traffic, because availability changes hour to hour."
   - q: "Can I use the OpenAI SDK?"
-    a: "Yes. Change the base URL to https://smartypants.network/v1 and the API key to your SomeNodes key, and keep the rest of your OpenAI SDK code."
+    a: "Yes. Change the base URL to https://api.somenodes.com/v1 and the API key to your SomeNodes key, and keep the rest of your OpenAI SDK code."
   - q: "Am I charged if a request fails?"
     a: "No. The live model pages say you are never charged for a request SomeNodes can't serve. A 429 or 503 means no Mac is free right now; retry after the Retry-After seconds or use your fallback provider."
   - q: "Can I send sensitive data?"
@@ -27,34 +27,34 @@ faqs:
 related: ["/inference/openai-compatible-api/", "/inference/pricing/", "/inference/vs-centralized-providers/", "/inference/embeddings-api/", "/ai-models/", "/guides/decentralized-vs-centralized-inference/"]
 sources:
   - label: "SomeNodes: llms.txt"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: public model catalog"
-    url: "https://smartypants.network/api/public/models"
+    url: "https://somenodes.com/api/public/models"
   - label: "SomeNodes: OpenAPI description"
-    url: "https://smartypants.network/openapi.json"
+    url: "https://somenodes.com/openapi.json"
   - label: "SomeNodes: API guide"
-    url: "https://smartypants.network/api"
+    url: "https://somenodes.com/api"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 SomeNodes is an inference API for open models that run on Apple silicon Macs. Owners make their Macs available when idle, and your requests go to one of them. This page covers what you can call, how to call it, and when another provider is the better choice.
 
 ## What is SomeNodes inference?
 
-It is an OpenAI-compatible API for pinned, quantized builds of upstream open-weight models, served on Macs and priced per token. Each build is named in `build_id` and `quantization` on `/v1/models`; quantizing changes how the weights are stored and can change answers slightly compared with the full-precision model. You change your base URL and key, and keep the OpenAI SDK ([llms.txt](https://smartypants.network/llms.txt)).
+It is an OpenAI-compatible API for pinned, quantized builds of upstream open-weight models, served on Macs and priced per token. Each build is named in `build_id` and `quantization` on `/v1/models`; quantizing changes how the weights are stored and can change answers slightly compared with the full-precision model. You change your base URL and key, and keep the OpenAI SDK ([llms.txt](https://somenodes.com/llms.txt)).
 
-Each model is served as one specific build, for example a 4-bit MLX build. [`/v1/models`](https://smartypants.network/v1/models) names it in `build_id` and `quantization`, so you know exactly what answered your request. You pay per token at the price listed for each model, and you are not charged for a request SomeNodes can't serve.
+Each model is served as one specific build, for example a 4-bit MLX build. [`/v1/models`](https://api.somenodes.com/v1/models) names it in `build_id` and `quantization`, so you know exactly what answered your request. You pay per token at the price listed for each model, and you are not charged for a request SomeNodes can't serve.
 
-Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Groups are invite only today.
+Teams can also put their own Macs in a Group. Members use the Group's Macs for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://somenodes.com/for-teams)). Groups are invite only today.
 
 ## Which models can you call?
 
-Statuses use one set of labels: Live (listed and priced on the live catalog), In testing, Invite only, Planned and Switched off. Prices below are the listed prices read from the live catalog on [[CATALOG_DATE]], and every model and product is on the [price page](/pricing/); [`/v1/models`](https://smartypants.network/v1/models) always has the current price.
+Statuses use one set of labels: Live (listed and priced on the live catalog), In testing, Invite only, Planned and Switched off. Prices below are the listed prices read from the live catalog on [[CATALOG_DATE]], and every model and product is on the [price page](/pricing/); [`/v1/models`](https://api.somenodes.com/v1/models) always has the current price.
 
 [[MODEL_TABLE]]
 
@@ -62,13 +62,13 @@ Statuses use one set of labels: Live (listed and priced on the live catalog), In
 
 ## How do you call it?
 
-Point the OpenAI SDK at `https://smartypants.network/v1` and use your SomeNodes key. The two-line change, from the [agent docs](https://smartypants.network/docs/agents):
+Point the OpenAI SDK at `https://api.somenodes.com/v1` and use your SomeNodes key. The two-line change, from the [agent docs](https://somenodes.com/docs/agents):
 
 ```python
 import os
 from openai import OpenAI
 
-client = OpenAI(base_url="https://smartypants.network/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
+client = OpenAI(base_url="https://api.somenodes.com/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
 reply = client.chat.completions.create(
     model="smartypants/nanbeige4.3-33b",
     messages=[{"role": "user", "content": "Hello"}],
@@ -76,7 +76,7 @@ reply = client.chat.completions.create(
 print(reply.choices[0].message.content)
 ```
 
-The endpoints that exist today ([llms.txt](https://smartypants.network/llms.txt)):
+The endpoints that exist today ([llms.txt](https://somenodes.com/llms.txt)):
 
 | Endpoint | What it does | Guide |
 |---|---|---|
@@ -92,7 +92,7 @@ Pictures with FLUX.1 schnell, speech to text and video with Wan 2.2 are Switched
 
 ## When is SomeNodes a good fit?
 
-It fits everyday text work where an open model is good enough and price matters. The product's own guidance ([llms.txt](https://smartypants.network/llms.txt)):
+It fits everyday text work where an open model is good enough and price matters. The product's own guidance ([llms.txt](https://somenodes.com/llms.txt)):
 
 - **Good fit:** summaries, extraction, classification, drafting, tool calls, JSON output, and embeddings. Measure quality on your own non-sensitive examples first.
 - **Not a fit yet:** work that needs a frontier-size model, more context than a model lists, or strict latency guarantees. Keep your current provider for those, and as a fallback.

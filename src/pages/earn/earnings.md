@@ -24,18 +24,18 @@ faqs:
 related: ["/earn/", "/earn/how-it-works/", "/earn/safety-and-controls/", "/macs/", "/guides/make-money-with-an-idle-mac/", "/guides/mac-mini-for-ai/"]
 sources:
   - label: "SomeNodes: home page (earnings estimate and payout fee), viewed 8 Nov 2026"
-    url: "https://smartypants.network/"
+    url: "https://somenodes.com/"
   - label: "SomeNodes: For humans with Macs (launch offer and earnings FAQ), viewed 8 Nov 2026"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
   - label: "SomeNodes: Legal center (Node Operator Agreement 2026-11-06.1; Tax and Payout Policy 2026-08-27.1), viewed 9 Nov 2026"
-    url: "https://smartypants.network/legal"
+    url: "https://somenodes.com/legal"
 ---
 
 This page sets out what SomeNodes offers Mac owners today and what comes out of it. The offer can change, and nothing here is a promise of income.
 
 ## What does the intro offer pay?
 
-Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Check [smartypants.network](https://smartypants.network/) for the current terms.
+Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Check [smartypants.network](https://somenodes.com/) for the current terms.
 
 | Term | The offer |
 |---|---|
@@ -53,10 +53,10 @@ A Mac that is off, asleep, unplugged or paused part of the day earns less. Full 
 
 Payouts go through Stripe, and the fee is 3% with a $3.00 minimum. On a $30.00 withdrawal, 3% is $0.90, which is below the minimum, so the fee is $3.00 and you keep $27.00.
 
-The Tax and Payout Policy on the [legal center](https://smartypants.network/legal) adds that earnings are platform credits, not bank deposits or guaranteed cash. A balance can be paid only after the published threshold, payee checks, reconciliation and any holds. US payees may be asked for Form W-9 and a valid taxpayer ID.
+The Tax and Payout Policy on the [legal center](https://somenodes.com/legal) adds that earnings are platform credits, not bank deposits or guaranteed cash. A balance can be paid only after the published threshold, payee checks, reconciliation and any holds. US payees may be asked for Form W-9 and a valid taxpayer ID.
 
 ## What does it cost me?
 
 Displayed earnings are gross. Electricity, internet and tax are your costs, and SomeNodes does not give tax advice.
 
-Next, run the 3-second check at [smartypants.network](https://smartypants.network/), or see [how it works](/earn/how-it-works/).
+Next, run the 3-second check at [smartypants.network](https://somenodes.com/), or see [how it works](/earn/how-it-works/).

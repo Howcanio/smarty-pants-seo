@@ -26,15 +26,15 @@ faqs:
 related: ["/earn/how-it-works/", "/earn/safety-and-controls/", "/earn/earnings/", "/macs/", "/guides/make-money-with-an-idle-mac/"]
 sources:
   - label: "SomeNodes: home page (intro offer and earnings estimate), viewed 8 Nov 2026"
-    url: "https://smartypants.network/"
+    url: "https://somenodes.com/"
   - label: "SomeNodes: For humans with Macs (launch offer and owner FAQ), viewed 8 Nov 2026"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
   - label: "SomeNodes: How Mac qualification works, viewed 8 Nov 2026"
-    url: "https://smartypants.network/compatibility"
+    url: "https://somenodes.com/compatibility"
   - label: "SomeNodes: For teams (invites in small batches), viewed 8 Nov 2026"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
   - label: "SomeNodes: Legal center (Node Operator Agreement, version 2026-11-06.1), viewed 9 Nov 2026"
-    url: "https://smartypants.network/legal"
+    url: "https://somenodes.com/legal"
 ---
 
 **Joining is invite only today.** SomeNodes (smartypants.network) connects AI requests to Apple silicon Macs that their owners make available when idle. If your Mac qualifies and you are invited, the Mac app runs approved open AI models while you are away, and you are paid for the hours it is ready. This page covers who qualifies, what the current offer is, what it costs you and how to get in line.
@@ -47,7 +47,7 @@ Owning the Mac is the whole job: it earns while you are not using it. The app is
 
 ## Does my Mac qualify?
 
-You need an Apple silicon Mac with 16 GB of memory or more, running macOS 14 or later. The app then checks the rest before any paid work, according to the [qualification page](https://smartypants.network/compatibility).
+You need an Apple silicon Mac with 16 GB of memory or more, running macOS 14 or later. The app then checks the rest before any paid work, according to the [qualification page](https://somenodes.com/compatibility).
 
 | Requirement | What SomeNodes checks |
 |---|---|
@@ -65,7 +65,7 @@ Mac minis with 16 GB or more are "a primary launch target," and MacBooks are inc
 
 **Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change.** It lasts one month for each Mac. It is invite only, US only and applies to the first 50 supported Apple silicon Macs with 16 GB or more.
 
-You are paid only for the hours the Mac is on, plugged in, online and ready. Nothing here is a promise of income. The [Node Operator Agreement](https://smartypants.network/legal) says no demand, work, availability or earnings are promised. The full details, including the payout fee, are on [how earnings work](/earn/earnings/).
+You are paid only for the hours the Mac is on, plugged in, online and ready. Nothing here is a promise of income. The [Node Operator Agreement](https://somenodes.com/legal) says no demand, work, availability or earnings are promised. The full details, including the payout fee, are on [how earnings work](/earn/earnings/).
 
 ## What costs do I pay?
 
@@ -87,6 +87,6 @@ When you run the check and leave your email, your test result travels with your 
 
 ## What is the next step?
 
-Run the 3-second check at [smartypants.network](https://smartypants.network/). There is no download. The check runs in your browser, then SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
+Run the 3-second check at [smartypants.network](https://somenodes.com/). There is no download. The check runs in your browser, then SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
 
 The browser result is only an estimate. No browser result allows paid work: the signed app verifies the exact chip, memory, disk and real speed first. Read [how it works](/earn/how-it-works/) for every step from check to payout, or the guide to [making money with an idle Mac](/guides/make-money-with-an-idle-mac/) for a wider view of the options.

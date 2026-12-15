@@ -18,7 +18,7 @@ faqs:
   - q: "How fast do results come back?"
     a: "Within 24 hours. Batches run on Macs that are otherwise idle, and live requests always come first, so most batches finish sooner but none is promised sooner."
   - q: "Does the OpenAI SDK work?"
-    a: "Yes. Upload a JSONL file with client.files.create(purpose=\"batch\"), then client.batches.create(...) with base_url set to https://smartypants.network/v1."
+    a: "Yes. Upload a JSONL file with client.files.create(purpose=\"batch\"), then client.batches.create(...) with base_url set to https://api.somenodes.com/v1."
   - q: "Can a batch check the answers?"
     a: "Yes. Add check, for example required JSON fields or a small schema for chat, or exit_code 0 for code jobs. Each result line says passed or needs_review, and POST /v1/batches/{id}/rerun runs only the ones that failed or need review."
   - q: "Can I cap what a batch spends?"
@@ -26,9 +26,9 @@ faqs:
 related: ["/inference/", "/inference/openai-compatible-api/", "/inference/embeddings-api/", "/pricing/", "/compare/smarty-pants-vs-together-ai/"]
 sources:
   - label: "SomeNodes: Agent kit (Batches)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: llms.txt (Batches)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
 ---
 
 **SomeNodes (smartypants.network) runs open-model batch jobs at half its normal per-token price, in OpenAI's Batch API format, with results within 24 hours and up to 10,000 requests per batch.**
@@ -42,7 +42,7 @@ The same way as OpenAI's Batch API: upload a JSONL file, create a batch, poll it
 ```python
 import json, os, time
 from openai import OpenAI
-client = OpenAI(base_url="https://smartypants.network/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
+client = OpenAI(base_url="https://api.somenodes.com/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
 lines = [{"custom_id": f"q{i}", "method": "POST", "url": "/v1/chat/completions",
           "body": {"model": "smartypants/arete-27b", "messages": [{"role": "user", "content": q}], "max_tokens": 100}}
          for i, q in enumerate(["Name a prime number.", "Name a colour."])]

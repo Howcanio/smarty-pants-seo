@@ -13,13 +13,13 @@ updated: "2026-11-19"
 readingMinutes: 5
 faqs:
   - q: "What is llms.txt?"
-    a: "A plain-text file at the root of a site that tells language models what the site offers and links its key docs. SomeNodes publishes https://smartypants.network/llms.txt and a longer https://smartypants.network/llms-full.txt."
+    a: "A plain-text file at the root of a site that tells language models what the site offers and links its key docs. SomeNodes publishes https://somenodes.com/llms.txt and a longer https://somenodes.com/llms-full.txt."
   - q: "How does an agent find an MCP server?"
     a: "From the official MCP Registry (registry.modelcontextprotocol.io), from directories that copy it, or from a site's /.well-known/mcp.json. SomeNodes is listed in the registry as network.smartypants/smartypants."
   - q: "Can an agent pay for an API by itself?"
     a: "It should not handle card details. On SomeNodes an agent calls add_credit over MCP, which returns a Stripe payment page, and the person pays there. The agent should ask the person before spending at all."
   - q: "How does an agent know how much it may spend?"
-    a: "GET https://smartypants.network/v1/key shows the key's own spending limit, what it has spent and remaining_usd. Each MCP connection is capped at $20 a month."
+    a: "GET https://api.somenodes.com/v1/key shows the key's own spending limit, what it has spent and remaining_usd. Each MCP connection is capped at $20 a month."
   - q: "How do I get a key?"
     a: "[[API_ACCESS]]"
 related: ["/guides/use-open-models-in-agent-frameworks/", "/guides/openai-compatible-api-explained/", "/guides/ai-agent-sandboxes-explained/", "/inference/pricing/"]
@@ -31,9 +31,9 @@ sources:
   - label: "SomeNodes in the MCP Registry"
     url: "https://registry.modelcontextprotocol.io/v0/servers?search=network.smartypants"
   - label: "SomeNodes: llms.txt"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 People pick an API by reading a pricing page. Agents pick one by reading files. An API an agent can use without a human walking it through needs five things: a way to be found, a machine-readable list of models and prices, a way to know if it works right now, a spending limit the agent can read, and a payment step that a person completes. Here is how each one looks, with SomeNodes as the worked example.
@@ -44,23 +44,23 @@ People pick an API by reading a pricing page. Agents pick one by reading files. 
 
 | Door | What it is | SomeNodes |
 |---|---|---|
-| llms.txt | A plain-text summary for language models at the site root | [/llms.txt](https://smartypants.network/llms.txt), [/llms-full.txt](https://smartypants.network/llms-full.txt) |
+| llms.txt | A plain-text summary for language models at the site root | [/llms.txt](https://somenodes.com/llms.txt), [/llms-full.txt](https://somenodes.com/llms-full.txt) |
 | MCP Registry | The official list of MCP servers that clients search | `network.smartypants/smartypants` |
-| Well-known file | A JSON card at a fixed path | [/.well-known/mcp.json](https://smartypants.network/.well-known/mcp.json) |
-| OpenAPI | A description of every public route | [/openapi.json](https://smartypants.network/openapi.json) |
+| Well-known file | A JSON card at a fixed path | [/.well-known/mcp.json](https://somenodes.com/.well-known/mcp.json) |
+| OpenAPI | A description of every public route | [/openapi.json](https://somenodes.com/openapi.json) |
 | Package registries | Install by name | `pip install smartypants-network`, `npm install smartypants-network` |
 
 ## 2. How does it check models and prices?
 
-**From a JSON list it can read without signing in.** `GET https://smartypants.network/v1/models` lists every model with its exact build, context size, per-token price and license. The MCP server at `/mcp` (no sign-in) adds `find_model` and `estimate_cost`.
+**From a JSON list it can read without signing in.** `GET https://api.somenodes.com/v1/models` lists every model with its exact build, context size, per-token price and license. The MCP server at `/mcp` (no sign-in) adds `find_model` and `estimate_cost`.
 
 ## 3. How does it know the API works right now?
 
-**From a readiness field and honest errors.** On SomeNodes each model has `is_ready`; when it is false, keep your current provider. A 429 or 503 means no Mac can take the request right now, with a `Retry-After` header. For code jobs, [/v1/results/jobs](https://smartypants.network/v1/results/jobs) publishes how recent jobs went as JSON, with a sha256 anyone can check.
+**From a readiness field and honest errors.** On SomeNodes each model has `is_ready`; when it is false, keep your current provider. A 429 or 503 means no Mac can take the request right now, with a `Retry-After` header. For code jobs, [/v1/results/jobs](https://api.somenodes.com/v1/results/jobs) publishes how recent jobs went as JSON, with a sha256 anyone can check.
 
 ## 4. How does it stay inside a budget?
 
-**It reads its own limit before costly work.** `GET https://smartypants.network/v1/key` returns the key's limit, what it has spent and `remaining_usd`. A person can give any key its own monthly limit; each connected MCP app is capped at $20 a month and its connection lasts 90 days.
+**It reads its own limit before costly work.** `GET https://api.somenodes.com/v1/key` returns the key's limit, what it has spent and `remaining_usd`. A person can give any key its own monthly limit; each connected MCP app is capped at $20 a month and its connection lasts 90 days.
 
 ## 5. Who pays?
 

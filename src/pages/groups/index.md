@@ -28,9 +28,9 @@ faqs:
 related: ["/workspaces/", "/inference/", "/workspaces/mac-builds/", "/earn/", "/pricing/", "/compare/"]
 sources:
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
   - label: "SomeNodes: Agent kit (Workspaces: your own Macs, free)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 **Groups are invite only today.** Many teams already own Macs that sit idle most of the day. A Group puts them to work for the team first: the same API, workspaces and batches as the rest of SomeNodes, on Macs you own, at no charge.

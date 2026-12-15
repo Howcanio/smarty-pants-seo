@@ -23,7 +23,7 @@ sources:
   - label: "Render: pricing (checked 10 Dec 2026)"
     url: "https://render.com/pricing"
   - label: "SomeNodes: llms.txt (batch schedules; 21 Nov 2026)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
 ---
 
 We like Render enough to run our own site on it. But a worker that waits all night for a 2am job is paying rent on an empty room, and the job usually needs a model call anyway.

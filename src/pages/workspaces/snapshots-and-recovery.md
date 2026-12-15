@@ -24,7 +24,7 @@ faqs:
 related: ["/workspaces/", "/workspaces/sessions/", "/workspaces/fleets/", "/pricing/"]
 sources:
   - label: "SomeNodes: Agent kit (Workspaces)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 Macs in SomeNodes belong to people, and a person can take theirs back at any moment. Saves and failover are how a workspace copes with that: keep the disk, and carry on somewhere else.
