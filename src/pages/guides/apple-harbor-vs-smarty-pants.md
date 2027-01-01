@@ -96,7 +96,7 @@ No report mentions earning money from idle Macs, sharing capacity with other peo
 
 ## Where SomeNodes is the better choice
 
-- **You want to start today.** Harbor has no public release date. SomeNodes API sign-up is open at [smartypants.network/api](https://somenodes.com/api).
+- **You want to start today.** Harbor has no public release date. SomeNodes API sign-up is open at [somenodes.com/api](https://somenodes.com/api).
 - **You don't want to buy hardware.** With SomeNodes you pay only for the tokens you use.
 - **Your usage is light or uneven.** If you only need AI now and then, paying per token can cost less than buying Macs that sit idle most of the day.
 - **You want your own Mac and more.** Keep the models you use most on your own Mac for free, run your team's work on your Group's Macs, and use the network when you need extra capacity, all from one app.

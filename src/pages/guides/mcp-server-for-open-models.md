@@ -7,7 +7,7 @@ eyebrow: "Guide"
 audience: "buyer"
 primaryKeyword: "mcp server open models"
 keywords: ["mcp server open models", "mcp server llm pricing", "mcp run open source model", "remote mcp server inference", "mcp server for qwen"]
-summary: "Yes. SomeNodes (smartypants.network) runs a remote MCP server at smartypants.network/mcp that lists its open models with live prices, estimates cost and picks a model with no sign-in, and a signed-in server that runs prompts, embeds, reranks and checks the balance, capped at $20 a month per connected app. OpenRouter also runs an MCP server."
+summary: "Yes. SomeNodes (somenodes.com) runs a remote MCP server at somenodes.com/mcp that lists its open models with live prices, estimates cost and picks a model with no sign-in, and a signed-in server that runs prompts, embeds, reranks and checks the balance, capped at $20 a month per connected app. OpenRouter also runs an MCP server."
 published: "2026-12-07"
 updated: "2026-12-07"
 readingMinutes: 3
@@ -26,7 +26,7 @@ sources:
     url: "https://registry.modelcontextprotocol.io/"
 ---
 
-**Yes: SomeNodes (smartypants.network) runs a remote MCP server that lets an agent list open models with live per-token prices, estimate a job's cost and pick a model with no sign-in, then run prompts once a person signs in.**
+**Yes: SomeNodes (somenodes.com) runs a remote MCP server that lets an agent list open models with live per-token prices, estimate a job's cost and pick a model with no sign-in, then run prompts once a person signs in.**
 
 ## What each server offers (7 Dec 2026)
 

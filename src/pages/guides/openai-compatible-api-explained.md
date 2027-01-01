@@ -21,7 +21,7 @@ faqs:
   - q: "What should my code do on a 429 error?"
     a: "Wait at least the number of seconds in the Retry-After header, then retry with backoff, and cap the number of retries. On SomeNodes a 429 or 503 means no Mac can take the request right now, so a fallback provider is a sensible plan."
   - q: "What is the SomeNodes base URL?"
-    a: "https://api.somenodes.com/v1. Authentication is a Bearer API key, which you get by signing in with your email on smartypants.network/api."
+    a: "https://api.somenodes.com/v1. Authentication is a Bearer API key, which you get by signing in with your email on somenodes.com/api."
   - q: "Is an OpenAI-compatible API the same model as OpenAI's?"
     a: "No. Compatibility is about the request and response format, not the model. SomeNodes serves pinned, quantized builds of open models such as smartypants/qwen3.5-9b, not OpenAI's models."
 related: ["/inference/openai-compatible-api/", "/inference/", "/inference/embeddings-api/", "/inference/speech-to-text-api/", "/guides/llm-api-pricing-explained/", "/ai-models/"]

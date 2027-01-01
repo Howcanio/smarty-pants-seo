@@ -18,7 +18,7 @@ faqs:
   - q: "How many images can one request make?"
     a: "Up to 4 images, each up to 1536×1024, per request."
   - q: "What does an image cost?"
-    a: "The listed price on 8 Nov 2026 was $0.003 a picture. Check smartypants.network/api for the current price."
+    a: "The listed price on 8 Nov 2026 was $0.003 a picture. Check somenodes.com/api for the current price."
   - q: "Are the images labeled as AI-made?"
     a: "Yes. Every image is labeled as made by AI, and the use rules say not to remove the label to pass an image off as real."
   - q: "What is not allowed?"
@@ -75,11 +75,11 @@ Everyone agrees to the SomeNodes use rules once, when they create an API key. Th
 - Images and video are labeled as made by AI. Do not remove the label to pass them off as real.
 - Requests and answers that break these rules are blocked and thrown away. SomeNodes keeps only a note that a block happened, never the content.
 
-The full terms are on [smartypants.network/legal](https://somenodes.com/legal).
+The full terms are on [somenodes.com/legal](https://somenodes.com/legal).
 
 ## What will it cost?
 
-The listed price on 8 Nov 2026 was $0.003 a picture ([smartypants.network/api](https://somenodes.com/api)), so a request for 4 images would be $0.012 at that price. Prices can change before launch. See [/inference/pricing/](/inference/pricing/) for current prices.
+The listed price on 8 Nov 2026 was $0.003 a picture ([somenodes.com/api](https://somenodes.com/api)), so a request for 4 images would be $0.012 at that price. Prices can change before launch. See [/inference/pricing/](/inference/pricing/) for current prices.
 
 ## What is it good for?
 

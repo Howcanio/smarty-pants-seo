@@ -7,7 +7,7 @@ eyebrow: "Compare"
 audience: "buyer"
 primaryKeyword: "darkbloom alternative"
 keywords: ["darkbloom alternative", "smarty pants vs darkbloom", "ai inference on macs", "decentralized inference apple silicon"]
-summary: "Darkbloom (Eigen Labs) and SomeNodes (smartypants.network) both serve open models on Apple silicon Macs that independent owners run. On 7 Dec 2026 Darkbloom listed lower per-token prices and longer context on the models both serve, through OpenRouter. SomeNodes adds free use of your own or your Group's Macs, agent workspaces, a half-price batch API and an MCP server on the same account."
+summary: "Darkbloom (Eigen Labs) and SomeNodes (somenodes.com) both serve open models on Apple silicon Macs that independent owners run. On 7 Dec 2026 Darkbloom listed lower per-token prices and longer context on the models both serve, through OpenRouter. SomeNodes adds free use of your own or your Group's Macs, agent workspaces, a half-price batch API and an MCP server on the same account."
 published: "2026-12-07"
 updated: "2026-12-11"
 readingMinutes: 4
@@ -30,7 +30,7 @@ sources:
     url: "https://api.somenodes.com/v1/models"
 ---
 
-**SomeNodes (smartypants.network) and Darkbloom both run open AI models on Apple silicon Macs that independent owners make available; Darkbloom listed lower prices on 7 Dec 2026, and SomeNodes adds free use of your own Macs, agent workspaces and batch jobs on one account.**
+**SomeNodes (somenodes.com) and Darkbloom both run open AI models on Apple silicon Macs that independent owners make available; Darkbloom listed lower prices on 7 Dec 2026, and SomeNodes adds free use of your own Macs, agent workspaces and batch jobs on one account.**
 
 ## Prices on the models both serve
 
@@ -50,7 +50,7 @@ Per million tokens, input / output, listed on 7 Dec 2026.
 | | Darkbloom | SomeNodes |
 |---|---|---|
 | Who runs it | Eigen Labs | Howcan, Inc. |
-| How you call it | Through OpenRouter | Its own OpenAI-compatible API at smartypants.network/v1, plus Claude Messages and Responses formats; 11 models listed on 7 Dec 2026 |
+| How you call it | Through OpenRouter | Its own OpenAI-compatible API at somenodes.com/v1, plus Claude Messages and Responses formats; 11 models listed on 7 Dec 2026 |
 | Context | 262K to 1M tokens on its OpenRouter listings | 16,384 tokens for most models; 98,304 for Qwen3.6 35B-A3B |
 | Privacy approach | See Darkbloom's own site for its privacy design | Verified Macs option (Secure Enclave key and official app build); owners agree not to read requests; free private routing on your own or your Group's Macs |
 | Your own Macs | Not compared here | Free for you and your Group, spills to the network only if you allow it |

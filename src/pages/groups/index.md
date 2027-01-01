@@ -22,7 +22,7 @@ faqs:
   - q: "How do people join?"
     a: "The Group's owner shares an invite link. A new member can join and add their Mac in one step. One email belongs to one Group; use a work email for a work Group."
   - q: "Can I open a Group today?"
-    a: "Not yet: Groups are invite only while SomeNodes opens in stages. Leave your email on smartypants.network/for-teams and we'll invite you."
+    a: "Not yet: Groups are invite only while SomeNodes opens in stages. Leave your email on somenodes.com/for-teams and we'll invite you."
   - q: "Can I buy Pro today?"
     a: "No. Pro is Planned and not on sale; paid plans are switched off while SomeNodes opens in stages. The roadmap below says what it is planned to include."
 related: ["/workspaces/", "/inference/", "/workspaces/mac-builds/", "/earn/", "/pricing/", "/compare/"]

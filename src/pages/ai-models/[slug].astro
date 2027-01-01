@@ -151,7 +151,7 @@ const others = MODELS.filter((o) => o.id !== m.id && o.kind === m.kind).slice(0,
     <div class="container">
       <div class="section-head">
         <h2>How to call {m.shortName}</h2>
-        <p>SomeNodes works with OpenAI's libraries: change the base URL and the key, and keep the rest. Get a key at <a href={SITE.buyerCtaUrl}>smartypants.network/api</a>.</p>
+        <p>SomeNodes works with OpenAI's libraries: change the base URL and the key, and keep the rest. Get a key at <a href={SITE.buyerCtaUrl}>somenodes.com/api</a>.</p>
       </div>
       {python ? <pre class="code"><code>{python}</code></pre> : <p>The request format for image making will be in the <a href={`${SITE.coreSite}/docs/agents`}>agent kit and docs</a> when the model opens. Every image is labeled as made by AI, and the use rules forbid sexual content involving minors, sexual or nude images of real people, and deceptive fakes.</p>}
       <p class="footnote">Before sending real traffic, check <code>is_ready</code> for this model on <code>GET /v1/models</code>. A 429 or 503 means no Mac can take the request right now: wait the Retry-After seconds or use your fallback provider.</p>

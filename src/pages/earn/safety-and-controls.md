@@ -35,7 +35,7 @@ sources:
     url: "https://somenodes.com/legal"
 ---
 
-Letting other people's AI requests run on your Mac is a real trade-off, so this page sticks to what the SomeNodes app actually does, as described on smartypants.network and in the owner agreement. It covers the controls you have, the pauses the app makes on its own, how prompts are handled and what the app cannot do. It is not a security guarantee.
+Letting other people's AI requests run on your Mac is a real trade-off, so this page sticks to what the SomeNodes app actually does, as described on somenodes.com and in the owner agreement. It covers the controls you have, the pauses the app makes on its own, how prompts are handled and what the app cannot do. It is not a security guarantee.
 
 ## How do I stop my Mac serving?
 
@@ -91,4 +91,4 @@ What it does do while earning is on, per the owner agreement: keep the Mac awake
 
 Device safety and useful life are not promised. The owner agreement says: "No demand, utilization, minimum work, availability, earnings, profit, device safety, or useful life is promised."
 
-You are also responsible for having permission to use the Mac, its electricity and its network, for example from an employer, landlord or household. If that is unclear, ask first. Ready to start? Run the 3-second check at [smartypants.network](https://somenodes.com/), or read [how earnings work](/earn/earnings/).
+You are also responsible for having permission to use the Mac, its electricity and its network, for example from an employer, landlord or household. If that is unclear, ask first. Ready to start? Run the 3-second check at [somenodes.com](https://somenodes.com/), or read [how earnings work](/earn/earnings/).

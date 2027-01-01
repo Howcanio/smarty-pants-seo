@@ -25,7 +25,7 @@ const schema = {
 const faqs = [
   { q: 'Which models does SomeNodes serve?', a: `On ${checked} the catalog listed ${MODELS.map((m) => m.shortName).join(', ')}. Released models and models in testing are marked on each page; GET ${SITE.apiBase}/models is the live list.` },
   { q: 'Are these the original models or modified versions?', a: 'SomeNodes serves pinned, quantized builds of open models, for example a 4-bit MLX conversion, and names each build in /v1/models. It does not fine-tune or change a model\'s answers.' },
-  { q: 'Can I ask SomeNodes to host another model?', a: 'Yes. Request it at smartypants.network/request-a-model with no sign-in. A request is not a promise: a model must fit on the network\'s Macs and allow paid use.' },
+  { q: 'Can I ask SomeNodes to host another model?', a: 'Yes. Request it at somenodes.com/request-a-model with no sign-in. A request is not a promise: a model must fit on the network\'s Macs and allow paid use.' },
 ];
 ---
 <BaseLayout title={title} description={description} schema={[schema]}>

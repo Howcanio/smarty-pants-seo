@@ -67,7 +67,7 @@ The fine print:
 - Payouts go through Stripe with a 3% fee and a $3.00 minimum.
 - Electricity and internet are your costs. Displayed earnings are gross.
 
-[[MAC_ACCESS]] See [How earnings work](/earn/earnings/) and check [smartypants.network/humans](https://somenodes.com/humans) for the current terms.
+[[MAC_ACCESS]] See [How earnings work](/earn/earnings/) and check [somenodes.com/humans](https://somenodes.com/humans) for the current terms.
 
 ## Is it safe to let strangers' AI work run on my Mac?
 

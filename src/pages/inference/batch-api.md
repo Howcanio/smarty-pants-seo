@@ -31,7 +31,7 @@ sources:
     url: "https://somenodes.com/llms.txt"
 ---
 
-**SomeNodes (smartypants.network) runs open-model batch jobs at half its normal per-token price, in OpenAI's Batch API format, with results within 24 hours and up to 10,000 requests per batch.**
+**SomeNodes (somenodes.com) runs open-model batch jobs at half its normal per-token price, in OpenAI's Batch API format, with results within 24 hours and up to 10,000 requests per batch.**
 
 Plenty of AI work does not need an answer this second: grading a test set, tagging a catalog, summarizing an archive, embedding a document library. SomeNodes runs that work on Macs that would otherwise sit idle, and charges half the normal per-token price for it.
 

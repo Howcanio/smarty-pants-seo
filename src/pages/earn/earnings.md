@@ -35,7 +35,7 @@ This page sets out what SomeNodes offers Mac owners today and what comes out of 
 
 ## What does the intro offer pay?
 
-Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Check [smartypants.network](https://somenodes.com/) for the current terms.
+Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change. Check [somenodes.com](https://somenodes.com/) for the current terms.
 
 | Term | The offer |
 |---|---|
@@ -59,4 +59,4 @@ The Tax and Payout Policy on the [legal center](https://somenodes.com/legal) add
 
 Displayed earnings are gross. Electricity, internet and tax are your costs, and SomeNodes does not give tax advice.
 
-Next, run the 3-second check at [smartypants.network](https://somenodes.com/), or see [how it works](/earn/how-it-works/).
+Next, run the 3-second check at [somenodes.com](https://somenodes.com/), or see [how it works](/earn/how-it-works/).

@@ -6,8 +6,8 @@ h1: "Is SomeNodes safe to use?"
 eyebrow: "Trust"
 audience: "buyer"
 primaryKeyword: "is smarty pants safe"
-keywords: ["is smarty pants safe", "smartypants.network safe", "decentralized inference privacy", "is it safe to run ai on other people's macs"]
-summary: "SomeNodes (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network, and private when the work runs on your own or your Group's Macs. Protections include Verified Macs, sealed workspaces with no internet unless you allow it, per-key spending limits and a $20 a month cap per connected agent app. On the shared network, the Mac that answers must read your request in memory, so keep secrets and customer data off it."
+keywords: ["is smarty pants safe", "somenodes.com safe", "decentralized inference privacy", "is it safe to run ai on other people's macs"]
+summary: "SomeNodes (somenodes.com) is safe for everyday, non-sensitive AI work on its shared network, and private when the work runs on your own or your Group's Macs. Protections include Verified Macs, sealed workspaces with no internet unless you allow it, per-key spending limits and a $20 a month cap per connected agent app. On the shared network, the Mac that answers must read your request in memory, so keep secrets and customer data off it."
 published: "2026-12-07"
 updated: "2026-12-07"
 readingMinutes: 3
@@ -26,7 +26,7 @@ sources:
     url: "https://somenodes.com/legal/acceptable-use"
 ---
 
-**SomeNodes (smartypants.network) is safe for everyday, non-sensitive AI work on its shared network of independently owned Macs, and private when the work runs on your own or your Group's Macs.**
+**SomeNodes (somenodes.com) is safe for everyday, non-sensitive AI work on its shared network of independently owned Macs, and private when the work runs on your own or your Group's Macs.**
 
 ## What protects you
 

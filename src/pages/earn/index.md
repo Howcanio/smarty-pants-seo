@@ -14,7 +14,7 @@ updated: "2026-12-11"
 readingMinutes: 5
 faqs:
   - q: "Can I earn money with my Mac on SomeNodes today?"
-    a: "Only if you are invited. SomeNodes is inviting Macs in small batches, and the Mac app download is for invited testers for now. Run the 3-second check at smartypants.network and leave your email to get in line."
+    a: "Only if you are invited. SomeNodes is inviting Macs in small batches, and the Mac app download is for invited testers for now. Run the 3-second check at somenodes.com and leave your email to get in line."
   - q: "Which Macs qualify?"
     a: "An Apple silicon Mac with 16 GB of memory or more and macOS 14 or later. The app also checks for 15 GB or more of free disk, power, temperature, system pressure, network and a model benchmark, and MacBooks must be plugged in while serving."
   - q: "How much does the intro offer pay?"
@@ -37,7 +37,7 @@ sources:
     url: "https://somenodes.com/legal"
 ---
 
-**Joining is invite only today.** SomeNodes (smartypants.network) connects AI requests to Apple silicon Macs that their owners make available when idle. If your Mac qualifies and you are invited, the Mac app runs approved open AI models while you are away, and you are paid for the hours it is ready. This page covers who qualifies, what the current offer is, what it costs you and how to get in line.
+**Joining is invite only today.** SomeNodes (somenodes.com) connects AI requests to Apple silicon Macs that their owners make available when idle. If your Mac qualifies and you are invited, the Mac app runs approved open AI models while you are away, and you are paid for the hours it is ready. This page covers who qualifies, what the current offer is, what it costs you and how to get in line.
 
 ## What is SomeNodes for Mac owners?
 
@@ -87,6 +87,6 @@ When you run the check and leave your email, your test result travels with your 
 
 ## What is the next step?
 
-Run the 3-second check at [smartypants.network](https://somenodes.com/). There is no download. The check runs in your browser, then SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
+Run the 3-second check at [somenodes.com](https://somenodes.com/). There is no download. The check runs in your browser, then SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
 
 The browser result is only an estimate. No browser result allows paid work: the signed app verifies the exact chip, memory, disk and real speed first. Read [how it works](/earn/how-it-works/) for every step from check to payout, or the guide to [making money with an idle Mac](/guides/make-money-with-an-idle-mac/) for a wider view of the options.

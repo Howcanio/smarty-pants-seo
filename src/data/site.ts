@@ -1,6 +1,6 @@
 const env = process.env;
 
-/** Facts about SomeNodes used across the site. Keep in step with smartypants.network and docs/allowed-claims.md. */
+/** Facts about SomeNodes used across the site. Keep in step with somenodes.com and docs/allowed-claims.md. */
 export const SITE = {
   name: 'SomeNodes',
   domain: 'somenodes.com',
@@ -13,7 +13,7 @@ export const SITE = {
   buyerCtaUrl: env.BUYER_CTA_URL || 'https://somenodes.com/api',
   /** Where Mac-owner CTAs go: the 3-second browser check on the home page. */
   ownerCtaUrl: env.OWNER_CTA_URL || 'https://somenodes.com/#smart-check',
-  /** Pages stay noindexed unless INDEXABLE=true, so a staging copy never competes with smartypants.network. */
+  /** Pages stay noindexed unless INDEXABLE=true, so a staging copy never competes with somenodes.com. */
   indexable: env.INDEXABLE === 'true',
   /** Date the facts on this site were last checked against the live product. */
   checked: '2026-12-11',
