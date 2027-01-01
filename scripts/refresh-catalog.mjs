@@ -6,7 +6,7 @@
 // both keeps its last entry instead of losing its page.
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const BASE = process.env.SP_BASE || 'https://smartypants.network';
+const BASE = process.env.SP_BASE || 'https://somenodes.com';
 const file = new URL('../src/data/catalog.json', import.meta.url);
 const [pub, v1] = await Promise.all([
   fetch(`${BASE}/api/public/models`).then((r) => r.json()).catch(() => ({ models: [] })),

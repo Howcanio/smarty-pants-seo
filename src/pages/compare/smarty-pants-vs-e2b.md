@@ -25,7 +25,7 @@ sources:
   - label: "E2B: pricing (10 Dec 2026)"
     url: "https://e2b.dev/pricing"
   - label: "SomeNodes: GET /v1/prices/workspaces"
-    url: "https://smartypants.network/v1/prices/workspaces"
+    url: "https://api.somenodes.com/v1/prices/workspaces"
 ---
 
 E2B and SomeNodes both give an AI agent a sealed computer to run code in. E2B runs sandboxes on cloud servers. SomeNodes runs them as Linux VMs on Apple silicon Macs that people lend while idle, or on your own Macs.
@@ -40,7 +40,7 @@ E2B and SomeNodes both give an AI agent a sealed computer to run code in. E2B ru
 | Billing | Per second, from ready to end | Per second |
 | Free credit | $10 for 90 days, and free on your own Macs | $100 one time (Hobby) |
 
-E2B rates from [e2b.dev/pricing](https://e2b.dev/pricing) on 10 Dec 2026 ($0.000014 per vCPU-second and $0.0000045 per GiB-second, billed per second). SomeNodes from [/v1/prices/workspaces](https://smartypants.network/v1/prices/workspaces).
+E2B rates from [e2b.dev/pricing](https://e2b.dev/pricing) on 10 Dec 2026 ($0.000014 per vCPU-second and $0.0000045 per GiB-second, billed per second). SomeNodes from [/v1/prices/workspaces](https://api.somenodes.com/v1/prices/workspaces).
 
 **Why pick SomeNodes anyway?** The hourly rate is lower for the same size VM, your own and your Group's Macs cost nothing, and models share the account. E2B still wins on steady capacity, x86 and mature SDKs.
 

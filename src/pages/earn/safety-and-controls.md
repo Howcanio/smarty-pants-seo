@@ -26,22 +26,22 @@ faqs:
 related: ["/earn/", "/earn/how-it-works/", "/earn/earnings/", "/cpu/", "/guides/ai-agent-sandboxes-explained/"]
 sources:
   - label: "SomeNodes: For humans with Macs (Pause and prompt FAQ), viewed 8 Nov 2026"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
   - label: "SomeNodes: How Mac qualification works, viewed 8 Nov 2026"
-    url: "https://smartypants.network/compatibility"
+    url: "https://somenodes.com/compatibility"
   - label: "SomeNodes: Agent docs (CPU jobs and workspaces), viewed 8 Nov 2026"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: Legal center (Node Operator Agreement, version 2026-11-06.1), viewed 9 Nov 2026"
-    url: "https://smartypants.network/legal"
+    url: "https://somenodes.com/legal"
 ---
 
-Letting other people's AI requests run on your Mac is a real trade-off, so this page sticks to what the SomeNodes app actually does, as described on smartypants.network and in the owner agreement. It covers the controls you have, the pauses the app makes on its own, how prompts are handled and what the app cannot do. It is not a security guarantee.
+Letting other people's AI requests run on your Mac is a real trade-off, so this page sticks to what the SomeNodes app actually does, as described on somenodes.com and in the owner agreement. It covers the controls you have, the pauses the app makes on its own, how prompts are handled and what the app cannot do. It is not a security guarantee.
 
 ## How do I stop my Mac serving?
 
-Press Pause. It "stops new work and disconnects the Mac from the network," and "work in progress is interrupted rather than left running in the background," according to the [owner FAQ](https://smartypants.network/humans).
+Press Pause. It "stops new work and disconnects the Mac from the network," and "work in progress is interrupted rather than left running in the background," according to the [owner FAQ](https://somenodes.com/humans).
 
-You can pause at any time. The [Node Operator Agreement](https://smartypants.network/legal) also says you can remove the computer at any time, subject to finishing or safely cancelling work already accepted.
+You can pause at any time. The [Node Operator Agreement](https://somenodes.com/legal) also says you can remove the computer at any time, subject to finishing or safely cancelling work already accepted.
 
 The SomeNodes code has a design rule that the app's local safety, start and pause controls must work without the website. That is how the app is meant to be built, not a guarantee.
 
@@ -70,7 +70,7 @@ The owner agreement says you will not access, copy, retain, reconstruct, disclos
 
 ## What is the sealed VM for code jobs?
 
-Some work is not an AI model at all but a short program. Those run inside a sealed Linux (ARM64) virtual machine on the Mac, with "no network, no disk, wiped after," according to the [agent docs](https://smartypants.network/docs/agents).
+Some work is not an AI model at all but a short program. Those run inside a sealed Linux (ARM64) virtual machine on the Mac, with "no network, no disk, wiped after," according to the [agent docs](https://somenodes.com/docs/agents).
 
 | Type | Limits listed on 8 Nov 2026 | Status |
 |---|---|---|
@@ -91,4 +91,4 @@ What it does do while earning is on, per the owner agreement: keep the Mac awake
 
 Device safety and useful life are not promised. The owner agreement says: "No demand, utilization, minimum work, availability, earnings, profit, device safety, or useful life is promised."
 
-You are also responsible for having permission to use the Mac, its electricity and its network, for example from an employer, landlord or household. If that is unclear, ask first. Ready to start? Run the 3-second check at [smartypants.network](https://smartypants.network/), or read [how earnings work](/earn/earnings/).
+You are also responsible for having permission to use the Mac, its electricity and its network, for example from an employer, landlord or household. If that is unclear, ask first. Ready to start? Run the 3-second check at [somenodes.com](https://somenodes.com/), or read [how earnings work](/earn/earnings/).

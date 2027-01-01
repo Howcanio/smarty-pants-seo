@@ -35,9 +35,9 @@ sources:
   - label: "Salad Support: Do you support macOS and Linux?"
     url: "https://support.salad.com/faq/compatibility/do-you-support-macos-and-linux/"
   - label: "SomeNodes: For humans (owner FAQ)"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
   - label: "SomeNodes: Compatibility check"
-    url: "https://smartypants.network/compatibility"
+    url: "https://somenodes.com/compatibility"
 ---
 
 An Apple silicon Mac spends most of its life waiting. Several networks now pay to use that idle time for AI work, because the same unified memory that runs models for you can run them for someone else. This guide covers the real options, what SomeNodes pays today, safety and taxes. No network can promise you a set income, and this page doesn't either.
@@ -67,7 +67,7 @@ The fine print:
 - Payouts go through Stripe with a 3% fee and a $3.00 minimum.
 - Electricity and internet are your costs. Displayed earnings are gross.
 
-[[MAC_ACCESS]] See [How earnings work](/earn/earnings/) and check [smartypants.network/humans](https://smartypants.network/humans) for the current terms.
+[[MAC_ACCESS]] See [How earnings work](/earn/earnings/) and check [somenodes.com/humans](https://somenodes.com/humans) for the current terms.
 
 ## Is it safe to let strangers' AI work run on my Mac?
 

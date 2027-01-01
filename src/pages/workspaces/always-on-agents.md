@@ -18,11 +18,11 @@ faqs:
   - q: "What will always-on agents let me do?"
     a: "Keep an agent working for days, waking on a schedule or an event, and continuing on another Mac if its Mac goes away. This is Planned and not available."
   - q: "How will I know when always-on agents open?"
-    a: "We'll announce it on smartypants.network/docs/agents when it opens."
+    a: "We'll announce it on somenodes.com/docs/agents when it opens."
 related: ["/workspaces/", "/workspaces/snapshots-and-recovery/", "/workspaces/model-calls/", "/workspaces/sessions/"]
 sources:
   - label: "SomeNodes: Agent kit (Workspaces)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 **Planned.** Always-on agents are not available today. They will let an agent keep working for days, waking on a schedule or an event, and continue on another Mac if the Mac it runs on goes away.
@@ -51,4 +51,4 @@ Split it into jobs of up to 2 hours that save as they go (`--retries`, `autoSave
 
 ## When will it open?
 
-There is no date. We'll announce it on smartypants.network/docs/agents when it opens. Until then, read the live [agent docs](https://smartypants.network/docs/agents) and the [workspaces overview](/workspaces/).
+There is no date. We'll announce it on somenodes.com/docs/agents when it opens. Until then, read the live [agent docs](https://somenodes.com/docs/agents) and the [workspaces overview](/workspaces/).

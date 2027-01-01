@@ -23,7 +23,7 @@ sources:
   - label: "Daytona: pricing (checked 10 Dec 2026)"
     url: "https://www.daytona.io/pricing"
   - label: "SomeNodes: GET /v1/prices/workspaces"
-    url: "https://smartypants.network/v1/prices/workspaces"
+    url: "https://api.somenodes.com/v1/prices/workspaces"
 ---
 
 Daytona and SomeNodes both run sandboxes that AI agents control through an API. Daytona runs them on its own servers. SomeNodes runs sealed Linux VMs on Apple silicon Macs that people lend while idle, or on your own Macs.

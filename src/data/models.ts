@@ -31,7 +31,7 @@ export const ONLY_HOSTED: Record<string, string> = {
 
 export const BENCH_URL = 'https://huggingface.co/datasets/smartypantsnet/mac-benchmarks';
 
-/** Per-model notes written for this site. Plain-language "what it does" lines match smartypants.network/api. */
+/** Per-model notes written for this site. Plain-language "what it does" lines match somenodes.com/api. */
 const EXTRA: Record<string, Extra> = {
   'smartypants/qwen3.5-9b': {
     slug: 'qwen3-5-9b', short: 'Everyday chat, writing and simple code.', kindLabel: 'Chat', endpoint: 'POST /v1/chat/completions', served: '4-bit MLX',

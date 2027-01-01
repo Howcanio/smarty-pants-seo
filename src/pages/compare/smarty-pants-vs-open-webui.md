@@ -27,7 +27,7 @@ sources:
   - label: "Open WebUI docs: enterprise"
     url: "https://docs.openwebui.com/enterprise/"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 Open WebUI gives a team a chat interface it hosts itself. SomeNodes gives a team a way to run models on its own Macs, and an API for agents to use them.
@@ -42,7 +42,7 @@ Open WebUI gives a team a chat interface it hosts itself. SomeNodes gives a team
 | Admin features listed | SSO, role-based access, audit logs, data residency | Group owner invites and controls where work runs; no SSO or audit exports listed |
 | Where it runs | On-premises, in your cloud, or air-gapped | On your Group's Macs, or the wider network |
 
-Sources: [Open WebUI](https://openwebui.com/) and its [enterprise docs](https://docs.openwebui.com/enterprise/), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt).
+Sources: [Open WebUI](https://openwebui.com/) and its [enterprise docs](https://docs.openwebui.com/enterprise/), 9 Dec 2026; SomeNodes [llms.txt](https://somenodes.com/llms.txt).
 
 **Why pick SomeNodes anyway?** It supplies the compute: pooled team Macs and an API for agents. Open WebUI is the interface and has the admin features SomeNodes does not list.
 
@@ -56,4 +56,4 @@ When the need is the compute: pooling Macs the team owns, giving agents an OpenA
 
 ## Can you use them together?
 
-Any client that speaks an OpenAI-style API can be pointed at `https://smartypants.network/v1` with a SomeNodes key. Check your client's documentation for how it connects to a custom endpoint.
+Any client that speaks an OpenAI-style API can be pointed at `https://api.somenodes.com/v1` with a SomeNodes key. Check your client's documentation for how it connects to a custom endpoint.

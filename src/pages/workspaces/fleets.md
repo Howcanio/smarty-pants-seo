@@ -24,7 +24,7 @@ faqs:
 related: ["/workspaces/", "/workspaces/snapshots-and-recovery/", "/workspaces/sessions/", "/pricing/"]
 sources:
   - label: "SomeNodes: Agent kit (Command line, Workspaces)"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
 ---
 
 A fleet is several workspaces opened together, for work that splits well: running a test suite in pieces, trying one change many ways, or grading many answers at once.

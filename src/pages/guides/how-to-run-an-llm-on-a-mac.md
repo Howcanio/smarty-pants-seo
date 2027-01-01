@@ -128,7 +128,7 @@ A note on newer models: several recent Qwen builds on Hugging Face, such as [Qwe
 
 Use a hosted API when the model doesn't fit your Mac, when you need answers while your Mac is asleep or busy, or when many users send requests at once. A local model is the better choice when your data must not leave your machine and the model fits.
 
-Options include the large centralized providers and [SomeNodes](/inference/), which serves pinned, quantized builds of open models from other people's idle Apple silicon Macs through an OpenAI-compatible API at `https://smartypants.network/v1`. You keep the OpenAI SDK and change the base URL and key. Each model runs as a named build (for example 4-bit MLX), listed with its price in [`/v1/models`](https://smartypants.network/v1/models).
+Options include the large centralized providers and [SomeNodes](/inference/), which serves pinned, quantized builds of open models from other people's idle Apple silicon Macs through an OpenAI-compatible API at `https://api.somenodes.com/v1`. You keep the OpenAI SDK and change the base URL and key. Each model runs as a named build (for example 4-bit MLX), listed with its price in [`/v1/models`](https://api.somenodes.com/v1/models).
 
 Trade-offs to know before you pick SomeNodes:
 

@@ -55,7 +55,7 @@ sources:
   - label: "Hugging Face: 4-bit MLX builds (mlx-community/Qwen3.8-27B-4bit, Qwen3.6-35B-A3B-4bit, gpt-oss-20b-MXFP4-Q8; lmstudio-community/Qwen3.5-9B-MLX-4bit)"
     url: "https://huggingface.co/mlx-community"
   - label: "SomeNodes: live models and prices (/v1/models)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 The memory a language model needs comes from three things: the weights, the working memory for your prompt and answer, and everything else your computer is running. On an Apple silicon Mac all three share one pool of unified memory, so you can add them up against the number on About This Mac. Here is the rule of thumb, the limits macOS adds, and real measured numbers.
@@ -117,7 +117,7 @@ Notes on the table:
 - Parameter counts come from the safetensors metadata of each base model on Hugging Face ([Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B), [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Nanbeige4.3-33B](https://huggingface.co/Nanbeige/Nanbeige4.3-33B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B)). Active parameter counts are from the model cards.
 - OpenAI says gpt-oss-20b was post-trained with MXFP4 quantization of its expert weights so it can "run within 16GB of memory" ([model card](https://huggingface.co/openai/gpt-oss-20b)). SomeNodes asks for 24 GB+ to leave room for context and macOS.
 - Peak memory depends on the prompt. The same Qwen 3.8 27B build peaked at 15.80 GB in a separate math test on 6 Nov 2026, and Qwen3.5-4B at 2.90 GB on 5 Nov 2026.
-- SomeNodes serves each model as a named build; the exact build and quantization are in [`/v1/models`](https://smartypants.network/v1/models). The public files above are for comparison only.
+- SomeNodes serves each model as a named build; the exact build and quantization are in [`/v1/models`](https://api.somenodes.com/v1/models). The public files above are for comparison only.
 
 For which chips come with which memory, see the [Macs](/macs/) pages.
 

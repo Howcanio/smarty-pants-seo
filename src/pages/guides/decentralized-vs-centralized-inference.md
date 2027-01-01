@@ -47,13 +47,13 @@ sources:
   - label: "OpenRouter: Qwen3.5-9B providers and prices"
     url: "https://openrouter.ai/qwen/qwen3.5-9b"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: API"
-    url: "https://smartypants.network/api"
+    url: "https://somenodes.com/api"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
   - label: "SomeNodes: /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 "Decentralized AI inference" and "distributed inference" get used loosely. Both describe AI work spread across many machines, but they answer different questions: who owns the hardware, and how one model is split. This guide defines each one plainly, lays out the trade-offs, and explains where SomeNodes sits.
@@ -82,7 +82,7 @@ Several networks work this way, each in its own manner:
 
 | Network | Whose Macs | How you use it | Status |
 |---|---|---|---|
-| SomeNodes | Independently owned Macs, plus your own or your Group's Macs | OpenAI-compatible API at `smartypants.network/v1`, exact pinned builds | Live; API sign-up is open, Mac owners join by invitation for now |
+| SomeNodes | Independently owned Macs, plus your own or your Group's Macs | OpenAI-compatible API at `somenodes.com/v1`, exact pinned builds | Live; API sign-up is open, Mac owners join by invitation for now |
 | [Darkbloom](https://darkbloom.dev/) (Eigen Labs) | Personally owned Apple silicon Macs; its terms bar renting cloud Macs to resell | Listed as a paid inference provider on OpenRouter, per [The Register](https://www.theregister.com/ai-and-ml/2026/08/24/conjure-cash-with-old-macs-by-linking-them-to-ai-inference-borg/5292002) (24 Aug 2026) | Live |
 | [AntSeed Colony](https://antseed.com/colony/) | Macs pooled to serve one open model, inside AntSeed's peer-to-peer network | Pays in USDC on Base | Early access on 20 Nov 2026 |
 | [exo](https://exolabs.net/faq/) | Your own Macs on one local network | Splits one large model across them so their memory adds up | Open-source software, not a public network |
@@ -110,7 +110,7 @@ That kind of distributed inference usually happens on hardware you own, in one p
 
 ### Privacy and the trust boundary
 
-On any inference service, the machine that runs the model has to read your prompt to answer it. On a decentralized network that machine belongs to someone you don't know. On SomeNodes, requests run on Macs owned by other people, and a serving Mac decrypts each request in memory to answer it. Owners agree not to read requests and the app doesn't show them, but that is a rule and a design, not a technical guarantee, so don't send sensitive data on the general network. The [API page](https://smartypants.network/api) says the same: "General network: please don't send sensitive data."
+On any inference service, the machine that runs the model has to read your prompt to answer it. On a decentralized network that machine belongs to someone you don't know. On SomeNodes, requests run on Macs owned by other people, and a serving Mac decrypts each request in memory to answer it. Owners agree not to read requests and the app doesn't show them, but that is a rule and a design, not a technical guarantee, so don't send sensitive data on the general network. The [API page](https://somenodes.com/api) says the same: "General network: please don't send sensitive data."
 
 If your data is regulated, personal or confidential, a centralized provider with the right agreements, or hardware you own, is the better choice.
 
@@ -120,7 +120,7 @@ A request can land on a Mac in a different city or country, on a home connection
 
 ### Capacity
 
-On a decentralized network, capacity is the number of machines online right now, and that changes by the hour. On SomeNodes, the `is_ready` field on [/v1/models](https://smartypants.network/v1/models) tells you whether a model can take traffic, and a 429 or 503 response means no Mac can take the request at that moment. Keep a fallback provider.
+On a decentralized network, capacity is the number of machines online right now, and that changes by the hour. On SomeNodes, the `is_ready` field on [/v1/models](https://api.somenodes.com/v1/models) tells you whether a model can take traffic, and a 429 or 503 response means no Mac can take the request at that moment. Keep a fallback provider.
 
 ### Price
 
@@ -131,12 +131,12 @@ Price is not decided by the model alone. On 9 Nov 2026, [OpenRouter's page for Q
 **SomeNodes is a distributed inference network powered by independently owned Macs, with exact pinned builds and an option to keep work on your own company's Macs.**
 
 - **Exact, pinned builds.** Each model is served as a specific build named in `/v1/models`, with its `build_id` and `quantization`. For `smartypants/qwen3.5-9b`, that was `qwen3.5-9b-mlx-4bit-r938d891` on 9 Nov 2026. You know which weights answered.
-- **OpenAI-compatible API.** Change the base URL to `https://smartypants.network/v1` and the key, and keep the OpenAI SDK. See the [OpenAI-compatible API guide](/guides/openai-compatible-api-explained/).
-- **Groups for company-owned Macs.** A team can put its own Macs in a Group. Members use them for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://smartypants.network/for-teams)). Group sign-up is invite only for now.
+- **OpenAI-compatible API.** Change the base URL to `https://api.somenodes.com/v1` and the key, and keep the OpenAI SDK. See the [OpenAI-compatible API guide](/guides/openai-compatible-api-explained/).
+- **Groups for company-owned Macs.** A team can put its own Macs in a Group. Members use them for AI for free, work stays on the Group's Macs first, and earnings go to one company wallet ([For teams](https://somenodes.com/for-teams)). Group sign-up is invite only for now.
 - **Not charged for failures.** You are not charged for a request SomeNodes can't serve.
 
 [[API_ACCESS]]
 
 ## When should you choose a centralized provider instead?
 
-**Choose one when you need frontier-size models, long context, steady latency or strong data agreements.** The [SomeNodes agent docs](https://smartypants.network/docs/agents) say the same: for those needs, keep your current provider, and use it as a fallback. SomeNodes fits everyday text work and embeddings on data that is not sensitive, where an exact open model is good enough and price matters. For a side-by-side view, see [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).
+**Choose one when you need frontier-size models, long context, steady latency or strong data agreements.** The [SomeNodes agent docs](https://somenodes.com/docs/agents) say the same: for those needs, keep your current provider, and use it as a fallback. SomeNodes fits everyday text work and embeddings on data that is not sensitive, where an exact open model is good enough and price matters. For a side-by-side view, see [SomeNodes vs. centralized providers](/inference/vs-centralized-providers/).

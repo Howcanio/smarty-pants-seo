@@ -26,17 +26,17 @@ faqs:
 related: ["/earn/", "/earn/safety-and-controls/", "/earn/earnings/", "/ai-models/", "/macs/", "/guides/how-much-ram-to-run-an-llm/"]
 sources:
   - label: "SomeNodes: How Mac qualification works, viewed 8 Nov 2026"
-    url: "https://smartypants.network/compatibility"
+    url: "https://somenodes.com/compatibility"
   - label: "SomeNodes: For humans with Macs, viewed 8 Nov 2026"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
   - label: "SomeNodes: home page, viewed 8 Nov 2026"
-    url: "https://smartypants.network/"
+    url: "https://somenodes.com/"
   - label: "SomeNodes: For teams, viewed 8 Nov 2026"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
   - label: "SomeNodes: current model list"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: Legal center (Node Operator Agreement 2026-11-06.1; Tax and Payout Policy 2026-08-27.1), viewed 9 Nov 2026"
-    url: "https://smartypants.network/legal"
+    url: "https://somenodes.com/legal"
 ---
 
 Earning with a Mac on SomeNodes takes a few steps, and only the last one involves money. The browser gives an estimate, the signed Mac app does the real check, and the Mac serves AI requests only after it passes. Owners are invited in small batches today, so expect a wait between the first two steps.
@@ -45,7 +45,7 @@ Earning with a Mac on SomeNodes takes a few steps, and only the last one involve
 
 There are seven, from a browser check to a Stripe payout. Steps 1 and 2 work today for anyone; the rest need an invite.
 
-1. **Run the browser check.** At [smartypants.network](https://smartypants.network/), one click runs a test of about 3 seconds, with no download or questionnaire. The check runs in your browser. SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
+1. **Run the browser check.** At [somenodes.com](https://somenodes.com/), one click runs a test of about 3 seconds, with no download or questionnaire. The check runs in your browser. SomeNodes records that a check started and finished, with an anonymous visitor ID and where you came from, but not the result. If you then ask for an invite, it sends your email, country, when the Mac is usually free and the check result (Apple silicon or not, memory size and the tier it suggests).
 2. **Save your spot.** Leave your email and SomeNodes invites you when a batch opens. Your test result travels with your request, so stronger Macs can be invited first.
 3. **Install the signed app.** Invited testers download the signed installer, move SomeNodes to Applications and open it. Later releases install through **Check for updates…** inside the app.
 4. **Connect the Mac.** Choose **Connect this Mac**, sign in with your email, accept the terms, then turn on earning.
@@ -55,7 +55,7 @@ There are seven, from a browser check to a Stripe payout. Steps 1 and 2 work tod
 
 ## Why doesn't the browser check count?
 
-Because a browser can only guess. The [qualification page](https://smartypants.network/compatibility) says "No browser result allows paid work."
+Because a browser can only guess. The [qualification page](https://somenodes.com/compatibility) says "No browser result allows paid work."
 
 | The website can estimate | The Mac app verifies |
 |---|---|
@@ -68,7 +68,7 @@ The app also verifies model files, behavior, sustained speed and safety, and kee
 
 ## Which models can my Mac hold?
 
-It depends on memory. Each model in the catalog names the minimum Mac memory it is served on. These are the listings on 8 November 2026; check the [current model list](https://smartypants.network/v1/models) or the [AI models hub](/ai-models/) for today's status.
+It depends on memory. Each model in the catalog names the minimum Mac memory it is served on. These are the listings on 8 November 2026; check the [current model list](https://api.somenodes.com/v1/models) or the [AI models hub](/ai-models/) for today's status.
 
 | Mac memory | Models it can be qualified for (8 Nov 2026) |
 |---|---|
@@ -79,7 +79,7 @@ It depends on memory. Each model in the catalog names the minimum Mac memory it 
 
 The API names are `smartypants/qwen3.5-9b`, `smartypants/qwen3-embedding-0.6b`, `smartypants/qwen3.5-4b`, `smartypants/whisper-large-v3-turbo`, `smartypants/gpt-oss-20b`, `smartypants/qwen3.8-27b`, `smartypants/nanbeige4.3-33b`, `smartypants/qwen3.6-35b-a3b` and `smartypants/flux.1-schnell`.
 
-On a Mac with 48 GB or more, the [Node Operator Agreement](https://smartypants.network/legal) says the app may also make pictures from buyers' text requests. Safety checks on the Mac read each request first and look at each picture before it is sent. You never see the requests or pictures, and you can turn picture making off in the app's settings.
+On a Mac with 48 GB or more, the [Node Operator Agreement](https://somenodes.com/legal) says the app may also make pictures from buyers' text requests. Safety checks on the Mac read each request first and look at each picture before it is sent. You never see the requests or pictures, and you can turn picture making off in the app's settings.
 
 For how each Apple chip and memory size compares, see [Macs by chip](/macs/) and our guide to [how much RAM you need to run an LLM](/guides/how-much-ram-to-run-an-llm/).
 
@@ -87,11 +87,11 @@ For how each Apple chip and memory size compares, see [Macs by chip](/macs/) and
 
 You are paid for the hours your Mac is ready, through Stripe. During the intro offer, the Mac does not need to be running a job to earn.
 
-The Tax and Payout Policy on the [legal center](https://smartypants.network/legal) says verified earnings are platform credits, not bank deposits or guaranteed cash. Balances become payable only after the published threshold, recipient readiness, reconciliation and any holds. US payees may be asked for Form W-9 and a valid taxpayer ID. The rates, the payout fee and a worked example are on [how earnings work](/earn/earnings/).
+The Tax and Payout Policy on the [legal center](https://somenodes.com/legal) says verified earnings are platform credits, not bank deposits or guaranteed cash. Balances become payable only after the published threshold, recipient readiness, reconciliation and any holds. US payees may be asked for Form W-9 and a valid taxpayer ID. The rates, the payout fee and a worked example are on [how earnings work](/earn/earnings/).
 
 ## How do Groups work for companies?
 
-A Group lets a company pool its own Macs. Team members use the Group's Macs for AI work for free, work stays on the Group's Macs first, and what the Macs earn goes to one company wallet, according to the [teams page](https://smartypants.network/for-teams).
+A Group lets a company pool its own Macs. Team members use the Group's Macs for AI work for free, work stays on the Group's Macs first, and what the Macs earn goes to one company wallet, according to the [teams page](https://somenodes.com/for-teams).
 
 Each Mac's owner chooses its network:
 
@@ -105,4 +105,4 @@ SomeNodes is candid that this is not for everyone: "Use a hosted small model if 
 
 ## What should I do next?
 
-Run the 3-second check at [smartypants.network](https://smartypants.network/), then read [safety and controls](/earn/safety-and-controls/) to see exactly what the app can and cannot do on your Mac.
+Run the 3-second check at [somenodes.com](https://somenodes.com/), then read [safety and controls](/earn/safety-and-controls/) to see exactly what the app can and cannot do on your Mac.

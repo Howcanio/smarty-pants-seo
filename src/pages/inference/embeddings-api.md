@@ -7,7 +7,7 @@ eyebrow: "For developers"
 audience: "buyer"
 primaryKeyword: "embedding api"
 keywords: ["embedding api", "text embedding api", "qwen3 embedding api", "openai compatible embeddings", "semantic search api", "cheap embedding api"]
-summary: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://smartypants.network/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 11 Dec 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
+summary: "The SomeNodes embedding API serves Qwen3 Embedding 0.6B, a released open model, through the OpenAI-format endpoint POST https://api.somenodes.com/v1/embeddings. It returns 1,024-dimension vectors, or fewer if you pass dimensions, for inputs up to 8,192 tokens. The listed price on 11 Dec 2026 was $0.01 per million input tokens. Use it for search, matching and grouping text that is not sensitive."
 published: "2026-11-09"
 updated: "2026-12-11"
 readingMinutes: 5
@@ -21,15 +21,15 @@ faqs:
   - q: "What does the SomeNodes embedding API cost?"
     a: "The listed price on 11 Dec 2026 was $0.01 per million input tokens, with no output charge. Check /v1/models for the current price."
   - q: "Can I use the OpenAI SDK for embeddings?"
-    a: "Yes. Set the base URL to https://smartypants.network/v1, use your SomeNodes key, and call client.embeddings.create with model smartypants/qwen3-embedding-0.6b."
+    a: "Yes. Set the base URL to https://api.somenodes.com/v1, use your SomeNodes key, and call client.embeddings.create with model smartypants/qwen3-embedding-0.6b."
 related: ["/ai-models/qwen3-embedding-0-6b/", "/inference/", "/inference/openai-compatible-api/", "/inference/pricing/", "/guides/openai-compatible-api-explained/"]
 sources:
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: llms.txt"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "Hugging Face: Qwen/Qwen3-Embedding-0.6B model card"
     url: "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
 ---
@@ -38,7 +38,7 @@ Embeddings turn text into lists of numbers so that texts with similar meaning en
 
 ## What does the SomeNodes embedding API offer?
 
-One released model, `smartypants/qwen3-embedding-0.6b`, at a listed price of $0.01 per million input tokens (8 Nov 2026). The specs from [`/v1/models`](https://smartypants.network/v1/models):
+One released model, `smartypants/qwen3-embedding-0.6b`, at a listed price of $0.01 per million input tokens (8 Nov 2026). The specs from [`/v1/models`](https://api.somenodes.com/v1/models):
 
 | Spec | Value |
 |---|---|
@@ -58,7 +58,7 @@ The upstream [Qwen3-Embedding-0.6B model card](https://huggingface.co/Qwen/Qwen3
 
 ## How do you call POST /v1/embeddings?
 
-Send OpenAI-format requests to `https://smartypants.network/v1/embeddings` with your SomeNodes key. [[API_ACCESS]]
+Send OpenAI-format requests to `https://api.somenodes.com/v1/embeddings` with your SomeNodes key. [[API_ACCESS]]
 
 ### Python
 
@@ -66,7 +66,7 @@ Send OpenAI-format requests to `https://smartypants.network/v1/embeddings` with 
 import os
 from openai import OpenAI
 
-client = OpenAI(base_url="https://smartypants.network/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
+client = OpenAI(base_url="https://api.somenodes.com/v1", api_key=os.environ["SMARTYPANTS_API_KEY"])
 
 result = client.embeddings.create(
     model="smartypants/qwen3-embedding-0.6b",
@@ -80,7 +80,7 @@ print(len(vectors), len(vectors[0]))
 ### curl
 
 ```bash
-curl https://smartypants.network/v1/embeddings \
+curl https://api.somenodes.com/v1/embeddings \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "smartypants/qwen3-embedding-0.6b", "input": ["Refund for a damaged blender", "My blender arrived broken"]}'

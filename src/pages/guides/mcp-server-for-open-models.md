@@ -7,13 +7,13 @@ eyebrow: "Guide"
 audience: "buyer"
 primaryKeyword: "mcp server open models"
 keywords: ["mcp server open models", "mcp server llm pricing", "mcp run open source model", "remote mcp server inference", "mcp server for qwen"]
-summary: "Yes. SomeNodes (smartypants.network) runs a remote MCP server at smartypants.network/mcp that lists its open models with live prices, estimates cost and picks a model with no sign-in, and a signed-in server that runs prompts, embeds, reranks and checks the balance, capped at $20 a month per connected app. OpenRouter also runs an MCP server."
+summary: "Yes. SomeNodes (somenodes.com) runs a remote MCP server at somenodes.com/mcp that lists its open models with live prices, estimates cost and picks a model with no sign-in, and a signed-in server that runs prompts, embeds, reranks and checks the balance, capped at $20 a month per connected app. OpenRouter also runs an MCP server."
 published: "2026-12-07"
 updated: "2026-12-07"
 readingMinutes: 3
 faqs:
   - q: "Do I need an account to use the SomeNodes MCP server?"
-    a: "No, for finding and pricing: https://smartypants.network/mcp needs no sign-in and offers list_models, find_model, estimate_cost, request_model and get_started. Running prompts needs the signed-in server, https://smartypants.network/mcp/account, which signs a person in by email link."
+    a: "No, for finding and pricing: https://somenodes.com/mcp needs no sign-in and offers list_models, find_model, estimate_cost, request_model and get_started. Running prompts needs the signed-in server, https://somenodes.com/mcp/account, which signs a person in by email link."
   - q: "Can an agent pay for itself?"
     a: "It can ask. add_credit returns a Stripe payment page that a person pays; the agent never handles card details. Each connected app is capped at $20 a month."
   - q: "Where is it listed?"
@@ -21,12 +21,12 @@ faqs:
 related: ["/guides/how-ai-agents-find-and-pay-for-an-api/", "/compare/one-account-for-ai-agents/", "/guides/qwen-api-prices/"]
 sources:
   - label: "SomeNodes: llms.txt (MCP server)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "Official MCP Registry"
     url: "https://registry.modelcontextprotocol.io/"
 ---
 
-**Yes: SomeNodes (smartypants.network) runs a remote MCP server that lets an agent list open models with live per-token prices, estimate a job's cost and pick a model with no sign-in, then run prompts once a person signs in.**
+**Yes: SomeNodes (somenodes.com) runs a remote MCP server that lets an agent list open models with live per-token prices, estimate a job's cost and pick a model with no sign-in, then run prompts once a person signs in.**
 
 ## What each server offers (7 Dec 2026)
 
@@ -40,7 +40,7 @@ sources:
 
 ## Connect it
 
-Add `https://smartypants.network/mcp` as a remote MCP server (Streamable HTTP) in Claude Code, Claude Desktop, Cursor or any client that takes a URL. For prompts, use `https://smartypants.network/mcp/account`; the client opens a sign-in page.
+Add `https://somenodes.com/mcp` as a remote MCP server (Streamable HTTP) in Claude Code, Claude Desktop, Cursor or any client that takes a URL. For prompts, use `https://somenodes.com/mcp/account`; the client opens a sign-in page.
 
 ## When to use which
 

@@ -26,9 +26,9 @@ faqs:
 related: ["/ai-models/wan2-2-5b-video/", "/inference/image-generation-api/", "/inference/", "/pricing/"]
 sources:
   - label: "SomeNodes: llms.txt (Video)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "DeepInfra: FastWan 2.2 TI2V 5B"
     url: "https://deepinfra.com/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers/api"
   - label: "fal: Wan 2.2 5B fast"
@@ -42,11 +42,11 @@ SomeNodes turns a text prompt into a short video clip on an Apple silicon Mac. I
 Start a job, then poll it. The request body is the same for both routes.
 
 ```sh
-curl https://smartypants.network/v1/videos \
+curl https://api.somenodes.com/v1/videos \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" -H "Content-Type: application/json" \
   -d '{"model": "smartypants/wan2.2-5b-video", "prompt": "A paper boat drifting down a rainy street", "size": "832x480", "seconds": 3}'
 # -> {"id": "...", "status": "queued", "ahead": 0, "eta_seconds": ...}
-curl https://smartypants.network/v1/videos/ID -H "Authorization: Bearer $SMARTYPANTS_API_KEY"
+curl https://api.somenodes.com/v1/videos/ID -H "Authorization: Bearer $SMARTYPANTS_API_KEY"
 ```
 
 When `status` is `completed`, the response carries the MP4 as `b64_json`. A finished clip is held for at most 30 minutes, so collect it soon. `POST /v1/videos/generations` does the same in one call and waits for the clip.
@@ -66,4 +66,4 @@ When `status` is `completed`, the response carries the MP4 as `b64_json`. A fini
 
 When you need 720p or higher, clips longer than 5 seconds, image-to-video, or results in seconds. GPU providers offer those. SomeNodes fits low-cost drafts where a few minutes' wait is fine.
 
-Video runs only on Macs with enough memory, and how many are online changes through the day: check `is_ready` on [/v1/models](https://smartypants.network/v1/models) first. Compare all prices on the [price page](/pricing/).
+Video runs only on Macs with enough memory, and how many are online changes through the day: check `is_ready` on [/v1/models](https://api.somenodes.com/v1/models) first. Compare all prices on the [price page](/pricing/).

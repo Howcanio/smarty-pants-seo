@@ -23,7 +23,7 @@ export const MEASURED: Record<string, { text: string; date: string }[]> = {
   ],
 };
 
-/** SomeNodes owner requirements: Apple silicon, 16 GB or more (smartypants.network/compatibility). */
+/** SomeNodes owner requirements: Apple silicon, 16 GB or more (somenodes.com/compatibility). */
 export const OWNER_MIN_GB = 16;
 
 export const modelsFor = (gb: number) => MODELS.filter((m) => m.minMemoryGB <= gb);

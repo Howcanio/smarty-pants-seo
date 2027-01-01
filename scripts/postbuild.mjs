@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { API_ACCESS, API_ACCESS_TEXT, MAC_ACCESS_TEXT, PRIVACY_TEXT } from '../src/data/access.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const SITE = (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://smartypants.network').replace(/\/+$/, '');
+const SITE = (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://somenodes.com').replace(/\/+$/, '').replace('https://smartypants.network', 'https://somenodes.com');
 const INDEXABLE = process.env.INDEXABLE === 'true';
 const LASTMOD = new Date().toISOString().slice(0, 10);
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
@@ -112,9 +112,9 @@ const price = (m) =>
 const llms = [
   '# SomeNodes',
   '',
-  '> SomeNodes (formerly Smarty Pants; smartypants.network) is a distributed inference network powered by independently owned Macs. It runs pinned, quantized builds (named in /v1/models) of upstream open-weight AI models on idle Apple silicon Macs that owners make available. Developers call them through an OpenAI-compatible API at https://smartypants.network/v1 and pay per token; you are not charged for a request SomeNodes cannot serve. Mac owners with an Apple silicon Mac with 16 GB or more get paid for the hours their Mac is ready; during the intro offer they earn up to $1/day per eligible Mac (first 50 Macs, US only). ' + API_ACCESS_TEXT[API_ACCESS] + ' ' + MAC_ACCESS_TEXT + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
+  '> SomeNodes (formerly Smarty Pants) is a distributed inference network powered by independently owned Macs. It runs pinned, quantized builds (named in /v1/models) of upstream open-weight AI models on idle Apple silicon Macs that owners make available. Developers call them through an OpenAI-compatible API at https://api.somenodes.com/v1 and pay per token; you are not charged for a request SomeNodes cannot serve. Mac owners with an Apple silicon Mac with 16 GB or more get paid for the hours their Mac is ready; during the intro offer they earn up to $1/day per eligible Mac (first 50 Macs, US only). ' + API_ACCESS_TEXT[API_ACCESS] + ' ' + MAC_ACCESS_TEXT + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
   '',
-  `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://smartypants.network/v1/models)`,
+  `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://api.somenodes.com/v1/models)`,
   ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.listed === false ? 'Switched off' : m.released ? 'Live' : 'In testing'}; ${m.description.replaceAll('Smarty Pants', 'SomeNodes')}`),
   '',
   '## What is open to whom (checked 19 Nov 2026)',
@@ -146,11 +146,11 @@ const llms = [
   ...section('/guides/').map(line),
   '',
   '## Product',
-  '- [API key and quickstart](https://smartypants.network/api)',
-  '- [Agent kit and docs](https://smartypants.network/docs/agents)',
-  '- [Product llms.txt](https://smartypants.network/llms.txt)',
+  '- [API key and quickstart](https://somenodes.com/api)',
+  '- [Agent kit and docs](https://somenodes.com/docs/agents)',
+  '- [Product llms.txt](https://somenodes.com/llms.txt)',
   '- [Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks): speed and quality measured on real Macs',
-  '- [Legal and trust](https://smartypants.network/legal)',
+  '- [Legal and trust](https://somenodes.com/legal)',
   '',
 ].join('\n');
 writeFileSync(join(DIST, 'llms.txt'), llms);

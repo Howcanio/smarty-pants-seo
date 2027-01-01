@@ -22,13 +22,13 @@ faqs:
   - q: "What is Planned for private Groups?"
     a: "Stronger controls for companies are being designed. We will describe them here only once they are built and tested."
   - q: "Can anyone join a Group today?"
-    a: "Groups are invite only for now. Leave your email on smartypants.network/for-teams."
+    a: "Groups are invite only for now. Leave your email on somenodes.com/for-teams."
 related: ["/groups/", "/groups/#roadmap", "/guides/is-smarty-pants-safe/", "/compare/team-ai-free-plans-and-pro-compared/", "/compare/smarty-pants-vs-open-webui/"]
 sources:
   - label: "SomeNodes: llms.txt (data protection)"
-    url: "https://smartypants.network/llms.txt"
+    url: "https://somenodes.com/llms.txt"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 Many teams want AI on their own computers, without sending work to a stranger's. Here is what a Group can do today, in plain terms, and where it stops.

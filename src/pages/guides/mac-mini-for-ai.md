@@ -35,9 +35,9 @@ sources:
   - label: "SomeNodes: Mac benchmarks dataset on Hugging Face"
     url: "https://huggingface.co/datasets/smartypantsnet/mac-benchmarks"
   - label: "SomeNodes: Compatibility check"
-    url: "https://smartypants.network/compatibility"
+    url: "https://somenodes.com/compatibility"
   - label: "SomeNodes: For humans (owner FAQ)"
-    url: "https://smartypants.network/humans"
+    url: "https://somenodes.com/humans"
 ---
 
 The Mac mini is the smallest Mac that can run serious open models. Its chip shares one pool of unified memory between CPU and GPU, so the memory you order is the ceiling on model size. This guide maps each Mac mini configuration to the models it fits, compares it with the Mac Studio and MacBooks, and covers the option to let an idle Mac mini earn.
@@ -108,7 +108,7 @@ It can, with [SomeNodes](/earn/), which sends AI requests to Apple silicon Macs 
 What SomeNodes says today (8 Nov 2026):
 
 - **Earn up to $1/day per eligible Mac during the one-month intro offer. After the first month, what you earn may change.** It applies to the first 50 supported Apple silicon Macs with 16 GB+, US only, and pays for hours the Mac is on, plugged in, online and ready, even with no job running. Details: [How earnings work](/earn/earnings/).
-- **Requirements:** Apple silicon, 16 GB memory or more, macOS 14 or later. The app also checks for 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark ([compatibility](https://smartypants.network/compatibility)).
+- **Requirements:** Apple silicon, 16 GB memory or more, macOS 14 or later. The app also checks for 15 GB+ free disk, power, temperature, system pressure, network and a model benchmark ([compatibility](https://somenodes.com/compatibility)).
 - **Controls:** Pause any time; the Mac also pauses itself for unsafe heat, memory or battery conditions. The app does not ask for macOS file, screen-recording or accessibility permissions; that is a design, not a technical guarantee.
 - **Access:** [[MAC_ACCESS]]
 

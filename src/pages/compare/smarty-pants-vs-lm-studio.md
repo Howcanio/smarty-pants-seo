@@ -27,7 +27,7 @@ sources:
   - label: "LM Studio: enterprise"
     url: "https://lmstudio.ai/enterprise"
   - label: "SomeNodes: For teams"
-    url: "https://smartypants.network/for-teams"
+    url: "https://somenodes.com/for-teams"
 ---
 
 LM Studio is a desktop app for running models on your own computer. SomeNodes is a network and a Group system for sharing Macs. They fit different jobs.
@@ -41,7 +41,7 @@ LM Studio is a desktop app for running models on your own computer. SomeNodes is
 | Team setup | Organizations, pooled credits or seats; enterprise form for 16 or more users | A Group: owner invites members, members add their Macs |
 | Data | Cloud is US-hosted with zero data retention; local runs stay on the device | Ordinary API calls store no prompts; Group only keeps work on the Group's Macs |
 
-Sources: [LM Studio pricing](https://lmstudio.ai/pricing) and [enterprise](https://lmstudio.ai/enterprise), 9 Dec 2026; SomeNodes [llms.txt](https://smartypants.network/llms.txt).
+Sources: [LM Studio pricing](https://lmstudio.ai/pricing) and [enterprise](https://lmstudio.ai/enterprise), 9 Dec 2026; SomeNodes [llms.txt](https://somenodes.com/llms.txt).
 
 **Why pick SomeNodes anyway?** A team gets one API for agents across its Macs, with shared Group controls. LM Studio is the simpler pick for one person running models on one machine.
 

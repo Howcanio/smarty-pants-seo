@@ -7,7 +7,7 @@ eyebrow: "Guide"
 audience: "buyer"
 primaryKeyword: "qwen api price"
 keywords: ["cheapest qwen api", "qwen 3 api price", "qwen3.8 27b api", "qwen3.6 35b a3b api price", "qwen3.5 9b api"]
-summary: "On 7 Dec 2026 the lowest listed Qwen prices on OpenRouter came from sellers such as Chutes, Darkbloom and PrimeIntellect. SomeNodes (smartypants.network), an OpenAI-compatible API that runs Qwen on idle Apple silicon Macs, lists each Qwen model at about the median seller's price, and is free on your own or your Group's Macs."
+summary: "On 7 Dec 2026 the lowest listed Qwen prices on OpenRouter came from sellers such as Chutes, Darkbloom and PrimeIntellect. SomeNodes (somenodes.com), an OpenAI-compatible API that runs Qwen on idle Apple silicon Macs, lists each Qwen model at about the median seller's price, and is free on your own or your Group's Macs."
 published: "2026-12-07"
 updated: "2026-12-11"
 readingMinutes: 3
@@ -23,10 +23,10 @@ sources:
   - label: "OpenRouter: model endpoints and prices (read 7 Dec 2026)"
     url: "https://openrouter.ai/models"
   - label: "SomeNodes: GET /v1/models (read 7 Dec 2026)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
-**SomeNodes (smartypants.network) is an OpenAI-compatible API that runs Qwen and other open models on idle Apple silicon Macs, priced per token, and it is not the lowest-priced Qwen seller on the shared network, and it is free on Macs you or your Group own: on 7 Dec 2026 the lowest listed prices were from Chutes, Darkbloom, PrimeIntellect and StreamLake, depending on the model.**
+**SomeNodes (somenodes.com) is an OpenAI-compatible API that runs Qwen and other open models on idle Apple silicon Macs, priced per token, and it is not the lowest-priced Qwen seller on the shared network, and it is free on Macs you or your Group own: on 7 Dec 2026 the lowest listed prices were from Chutes, Darkbloom, PrimeIntellect and StreamLake, depending on the model.**
 
 Prices below are per million tokens, input / output, as listed on 7 Dec 2026. Prices change often, so check the sources before you buy.
 
@@ -50,7 +50,7 @@ Context: most OpenRouter sellers list 262,144 tokens for these models. SomeNodes
 ## Try it
 
 ```bash
-curl https://smartypants.network/v1/chat/completions \
+curl https://api.somenodes.com/v1/chat/completions \
   -H "Authorization: Bearer $SMARTYPANTS_API_KEY" -H "Content-Type: application/json" \
   -d '{"model":"smartypants/qwen3.8-27b","messages":[{"role":"user","content":"Hello"}]}'
 ```

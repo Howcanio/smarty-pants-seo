@@ -18,7 +18,7 @@ faqs:
   - q: "How many images can one request make?"
     a: "Up to 4 images, each up to 1536×1024, per request."
   - q: "What does an image cost?"
-    a: "The listed price on 8 Nov 2026 was $0.003 a picture. Check smartypants.network/api for the current price."
+    a: "The listed price on 8 Nov 2026 was $0.003 a picture. Check somenodes.com/api for the current price."
   - q: "Are the images labeled as AI-made?"
     a: "Yes. Every image is labeled as made by AI, and the use rules say not to remove the label to pass an image off as real."
   - q: "What is not allowed?"
@@ -28,13 +28,13 @@ faqs:
 related: ["/ai-models/flux-1-schnell/", "/inference/", "/inference/video-generation/", "/inference/pricing/", "/inference/vs-centralized-providers/"]
 sources:
   - label: "SomeNodes: model use rules in GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
   - label: "SomeNodes: API guide (listed image price)"
-    url: "https://smartypants.network/api"
+    url: "https://somenodes.com/api"
   - label: "SomeNodes: Agent kit and docs"
-    url: "https://smartypants.network/docs/agents"
+    url: "https://somenodes.com/docs/agents"
   - label: "SomeNodes: Terms (use rules)"
-    url: "https://smartypants.network/legal"
+    url: "https://somenodes.com/legal"
   - label: "Hugging Face: black-forest-labs/FLUX.1-schnell model card"
     url: "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
 ---
@@ -61,13 +61,13 @@ The [Black Forest Labs model card](https://huggingface.co/black-forest-labs/FLUX
 
 ## How do you call it?
 
-The request format is not published yet. The [API docs](https://smartypants.network/docs/agents) will cover it when image generation opens. Until then, the [model page](/ai-models/flux-1-schnell/) shows its current state.
+The request format is not published yet. The [API docs](https://somenodes.com/docs/agents) will cover it when image generation opens. Until then, the [model page](/ai-models/flux-1-schnell/) shows its current state.
 
 [[API_ACCESS]]
 
 ## What are the use rules?
 
-Everyone agrees to the SomeNodes use rules once, when they create an API key. The rules listed in `use_rules` on [`/v1/models`](https://smartypants.network/v1/models) (version 2026-11-05):
+Everyone agrees to the SomeNodes use rules once, when they create an API key. The rules listed in `use_rules` on [`/v1/models`](https://api.somenodes.com/v1/models) (version 2026-11-05):
 
 - No sexual content involving anyone under 18, ever. Accounts that try are blocked for good.
 - No sexual or nude images or video of real people, and no fake images meant to fool people about real people.
@@ -75,11 +75,11 @@ Everyone agrees to the SomeNodes use rules once, when they create an API key. Th
 - Images and video are labeled as made by AI. Do not remove the label to pass them off as real.
 - Requests and answers that break these rules are blocked and thrown away. SomeNodes keeps only a note that a block happened, never the content.
 
-The full terms are on [smartypants.network/legal](https://smartypants.network/legal).
+The full terms are on [somenodes.com/legal](https://somenodes.com/legal).
 
 ## What will it cost?
 
-The listed price on 8 Nov 2026 was $0.003 a picture ([smartypants.network/api](https://smartypants.network/api)), so a request for 4 images would be $0.012 at that price. Prices can change before launch. See [/inference/pricing/](/inference/pricing/) for current prices.
+The listed price on 8 Nov 2026 was $0.003 a picture ([somenodes.com/api](https://somenodes.com/api)), so a request for 4 images would be $0.012 at that price. Prices can change before launch. See [/inference/pricing/](/inference/pricing/) for current prices.
 
 ## What is it good for?
 

@@ -39,7 +39,7 @@ sources:
   - label: "SomeNodes: Mac benchmarks dataset on Hugging Face"
     url: "https://huggingface.co/datasets/smartypantsnet/mac-benchmarks"
   - label: "SomeNodes: live models and builds (/v1/models)"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 MLX is the machine learning framework Apple's researchers built for Apple silicon. If you have run a local model on a Mac, there is a good chance MLX was doing the work, either directly or inside an app such as LM Studio. This guide explains what MLX is, why unified memory matters, what mlx-lm adds, and how MLX quantization makes large models fit.
@@ -114,6 +114,6 @@ The [SomeNodes Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/ma
 
 ## Does SomeNodes use MLX?
 
-Yes. [SomeNodes](/inference/) runs open models on idle Apple silicon Macs, and each model is served as a specific build, for example 4-bit MLX. The build is named in [`/v1/models`](https://smartypants.network/v1/models) with a `build_id` and a `quantization` field, so you know exactly which weights answer your request.
+Yes. [SomeNodes](/inference/) runs open models on idle Apple silicon Macs, and each model is served as a specific build, for example 4-bit MLX. The build is named in [`/v1/models`](https://api.somenodes.com/v1/models) with a `build_id` and a `quantization` field, so you know exactly which weights answer your request.
 
-You call those models through an [OpenAI-compatible API](/inference/openai-compatible-api/) at `https://smartypants.network/v1`, priced per token. [[API_ACCESS]] If you have a Mac with enough memory and want full control, running MLX yourself is free and keeps your data on your machine.
+You call those models through an [OpenAI-compatible API](/inference/openai-compatible-api/) at `https://api.somenodes.com/v1`, priced per token. [[API_ACCESS]] If you have a Mac with enough memory and want full control, running MLX yourself is free and keeps your data on your machine.

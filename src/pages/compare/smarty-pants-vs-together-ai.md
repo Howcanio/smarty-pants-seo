@@ -25,7 +25,7 @@ sources:
   - label: "Together AI: pricing (checked 10 Dec 2026)"
     url: "https://www.together.ai/pricing"
   - label: "SomeNodes: GET /v1/models"
-    url: "https://smartypants.network/v1/models"
+    url: "https://api.somenodes.com/v1/models"
 ---
 
 Together AI and SomeNodes both sell open models per token through an OpenAI-compatible API. Together runs them on its own GPU cloud; SomeNodes runs them on Apple silicon Macs that people own and lend when idle.
@@ -58,4 +58,4 @@ Together's prices are as listed on [together.ai/pricing](https://www.together.ai
 
 Capacity on SomeNodes depends on idle Macs, so check `is_ready` and keep a fallback. Requests on the general network run on other people's Macs: keep sensitive data off it. No SOC 2 report yet.
 
-See [all prices](/pricing/) or [get a key](https://smartypants.network/api).
+See [all prices](/pricing/) or [get a key](https://somenodes.com/api).

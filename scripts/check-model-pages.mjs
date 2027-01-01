@@ -1,7 +1,7 @@
 // Checks that every live model has exactly one canonical page: the content site's /ai-models/<slug>/,
 // with the app's /models/<id> pointing its canonical there and left out of sitemap-pages.xml.
 // Run by hand or from a nightly check: node scripts/check-model-pages.mjs   (exit 1 on any problem)
-const BASE = process.env.SP_BASE || 'https://smartypants.network';
+const BASE = process.env.SP_BASE || 'https://somenodes.com';
 const SKIP = new Set(['smartypants/ribt']); // no content-site page, same as src/data/models.ts
 const slug = (id) => id.replace(/^smartypants\//, '').toLowerCase().replace(/\./g, '-');
 const get = async (path) => { const r = await fetch(`${BASE}${path}`, { redirect: 'manual' }); return { status: r.status, body: await r.text() }; };
