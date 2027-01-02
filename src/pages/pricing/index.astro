@@ -10,7 +10,7 @@ const description = 'Free until payments are added. Coaching costs 15% of a job\
 const faqs = [
   { q: 'What does SomeNodes cost today?', a: 'Nothing. SomeNodes is in early access and free until payments are added. Final terms come before anyone is charged.' },
   { q: 'What is coaching?', a: 'Coaching keeps your current AI, such as OpenAI or Claude, on your own account and teaches it the job with answers your own team has checked. SomeNodes charges 15% of what the job used to cost.' },
-  { q: 'What is a model we train and host?', a: 'SomeNodes trains an open model on your checked answers and hosts it. You pay half the price of equal results, or you don\'t switch. If ours are better, you see the new price and the improvement before you approve. Your current provider stays on as the automatic fallback.' },
+  { q: 'What is a model we train and host?', a: 'SomeNodes trains an open model on your checked answers and hosts it. You pay less than equal results cost elsewhere, up to 50% less, or you don\'t switch. If ours are better, you see the new price and the improvement before you approve. Your current provider stays on as the automatic fallback.' },
   { q: 'When does a job switch?', a: 'Only after it meets or exceeds today\'s model in a test with your own people, and only with your approval. Until then you are charged nothing for that job.' },
   { q: 'Do the savings apply to my whole AI bill?', a: 'No. They apply to the jobs SomeNodes moves. Jobs that stay as they are cost what they cost today.' },
   { q: 'I already use the SomeNodes API. What changes?', a: `Nothing. Per-token prices for the open models are listed live at ${SITE.apiBase}/models and on the what-is-live page at ${SITE.coreSite}/prices-and-status.` },
@@ -19,7 +19,7 @@ const offers = {
   '@context': 'https://schema.org', '@type': 'OfferCatalog', name: 'SomeNodes pricing', url: `${SITE.coreSite}/pricing/`,
   itemListElement: [
     { '@type': 'Offer', name: 'Coaching for your current AI', description: '15% of the job\'s old cost. Free until payments are added.', priceCurrency: 'USD' },
-    { '@type': 'Offer', name: 'A model we train and host', description: 'Save up to 50%: half the price of equal results, or you don\'t switch. Free until payments are added.', priceCurrency: 'USD' },
+    { '@type': 'Offer', name: 'A model we train and host', description: 'Save up to 50% compared with equal results elsewhere, or you don\'t switch. Free until payments are added.', priceCurrency: 'USD' },
   ],
 };
 ---
@@ -30,7 +30,7 @@ const offers = {
       <p class="eyebrow">Pricing · early access</p>
       <h1>Free until payments are added</h1>
       <p class="lead">Two ways to get better results and a lower bill on the same AI work. You pay only for the jobs we move, and only after a job meets or exceeds today's model in your own test.</p>
-      <div class="summary"><p><strong>Short answer:</strong> Coaching your current AI costs 15% of a job's old cost. For a model SomeNodes trains and hosts for you, you save up to 50%: half the price of equal results, or you don't switch. Nothing is charged yet: SomeNodes is in early access, no customer has been switched over yet, and the prices shown are planned, not results. Final terms come before anyone is charged.</p></div>
+      <div class="summary"><p><strong>Short answer:</strong> Coaching your current AI costs 15% of a job's old cost. For a model SomeNodes trains and hosts for you, you save up to 50% compared with equal results elsewhere, or you don't switch. Nothing is charged yet: SomeNodes is in early access, no customer has been switched over yet, and the prices shown are planned, not results. Final terms come before anyone is charged.</p></div>
     </div>
   </section>
 
@@ -44,8 +44,8 @@ const offers = {
         </div>
         <div class="card">
           <h2 class="card-title">Trained and hosted</h2>
-          <p class="big-number">Save up to 50% <small>half the price of equal results, or you don't switch</small></p>
-          <p>SomeNodes trains an open model on your checked answers and hosts it. If equal results cost $1,000 a month elsewhere, you pay $500. Your current provider stays on as the fallback.</p>
+          <p class="big-number">Save up to 50% <small>compared with equal results elsewhere, or you don't switch</small></p>
+          <p>SomeNodes trains an open model on your checked answers and hosts it. If equal results cost $1,000 a month elsewhere, you could pay as little as $500. Your current provider stays on as the fallback.</p>
         </div>
       </div>
       <p class="footnote">Savings apply to the jobs we move, not your whole AI bill. Examples are arithmetic on planned prices, not results from a customer. Training uses your people's answers only with your permission.</p>
