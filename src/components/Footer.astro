@@ -1,29 +1,21 @@
 ---
 import Logo from './Logo.astro';
-import { SITE, BUYER_LINKS, COMPUTE_LINKS, OWNER_LINKS, GUIDE_LINKS, PRODUCT_LINKS, COMPARE_LINKS } from '../data/site';
+import { SITE, BUYER_LINKS, GUIDE_LINKS, PRODUCT_LINKS } from '../data/site';
 ---
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
       <a href="/" class="brand" aria-label="SomeNodes home"><Logo tone="reversed" /></a>
-      <p class="footer-close">Independent by nature. Stronger together.</p>
-      <p>Pinned builds of open AI models on idle Apple silicon Macs, priced per token. Mac owners get paid for the hours their Mac is ready.</p>
+      <p class="footer-close">Same AI work. Smaller bills.</p>
+      <p>SomeNodes follows along with the work your AI does, spots the jobs that could cost less, and moves each one to an optimized model once it meets or exceeds today's model in testing. Early access.</p>
       <p>Questions? <a href={`mailto:${SITE.supportEmail}`}>{SITE.supportEmail}</a></p>
     </div>
-    <nav aria-label="Inference">
-      <h2>Inference</h2>
-      <ul>{BUYER_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}<li><a href="/ai-models/">All models</a></li></ul>
+    <nav aria-label="Pricing and models">
+      <h2>Pricing and models</h2>
+      <ul>{BUYER_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
     </nav>
-    <nav aria-label="Workspaces and Groups">
-      <h2>Workspaces and Groups</h2>
-      <ul>{COMPUTE_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
-      <h2 class="footer-sub">Compare</h2>
-      <ul>{COMPARE_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
-    </nav>
-    <nav aria-label="Mac owners">
-      <h2>Mac owners</h2>
-      <ul>{OWNER_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
-      <h2 class="footer-sub">Product</h2>
+    <nav aria-label="Product">
+      <h2>Product</h2>
       <ul>{PRODUCT_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
     </nav>
     <nav aria-label="Guides">
@@ -32,7 +24,7 @@ import { SITE, BUYER_LINKS, COMPUTE_LINKS, OWNER_LINKS, GUIDE_LINKS, PRODUCT_LIN
     </nav>
   </div>
   <div class="container footer-legal">
-    <p>© 2026 SomeNodes (formerly Smarty Pants). Operated by {SITE.operator}, {SITE.mailingAddress.street}, {SITE.mailingAddress.city}, {SITE.mailingAddress.region} {SITE.mailingAddress.postalCode}</p>
-    <p>Facts checked against somenodes.com on {SITE.checkedLabel}. Prices and availability change; the live product is the source of truth.</p>
+    <p>© 2027 SomeNodes. Operated by {SITE.operator}, {SITE.mailingAddress.street}, {SITE.mailingAddress.city}, {SITE.mailingAddress.region} {SITE.mailingAddress.postalCode}</p>
+    <p>Prices and availability change; the live product is the source of truth. Mac owners: sign in at somenodes.com to see your Macs, balance and payouts.</p>
   </div>
 </footer>
