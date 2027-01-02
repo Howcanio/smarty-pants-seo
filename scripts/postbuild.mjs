@@ -83,7 +83,7 @@ for (const p of pages) {
 // Current pages use the SomeNodes API names (the old smartypants/ ids and SMARTYPANTS_API_KEY still work, but are not shown).
 for (const p of pages) {
   if (isArchived(p.path) || p.path === '/404') continue;
-  const fixed = p.html.replaceAll('smartypants/', 'somenodes/').replaceAll('SMARTYPANTS_API_KEY', 'SOMENODES_API_KEY').replaceAll('Smarty Pants', 'SomeNodes');
+  const fixed = p.html.replaceAll('smartypants/', 'somenodes/').replaceAll('SMARTYPANTS_API_KEY', 'SOMENODES_API_KEY').replaceAll('Smarty Pants', 'SomeNodes').replace('"alternateName":["SomeNodes",', '"alternateName":["Smarty Pants",');
   if (fixed !== p.html) {
     p.html = fixed;
     writeFileSync(join(DIST, p.path === '/' ? 'index.html' : p.path.replace(/^\//, '') + (p.path.endsWith('/') ? 'index.html' : '.html')), fixed);
@@ -127,7 +127,7 @@ const price = (m) =>
 const llms = [
   '# SomeNodes',
   '',
-  "> SomeNodes is AI cost optimization, in early access. It follows along with the work a company's AI does, spots the jobs that could cost less, and moves each one to an optimized model once it meets or exceeds today's model in testing. Two offers: coaching for a company's current AI costs 15% of a job's old cost; a model SomeNodes trains and hosts costs 50%. Free until payments are added; final terms come before anyone is charged. No customer has been switched over yet. It also runs an OpenAI-compatible API for open models at https://api.somenodes.com/v1, priced per token. " + API_ACCESS_TEXT[API_ACCESS] + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
+  "> SomeNodes is AI optimization, in early access: better results and a lower bill for a company's AI work. It follows along with the work a company's AI does, finds the jobs worth improving, coaches or trains an optimized model for each, and moves a job only once testing shows it meets or exceeds today's model. Two offers: coaching for a company's current AI costs 15% of a job's old cost; a model SomeNodes trains and hosts saves up to 50% compared with equal results elsewhere, or you don't switch. Free until payments are added; final terms come before anyone is charged. No customer has been switched over yet. It also runs an OpenAI-compatible API for open models at https://api.somenodes.com/v1, priced per token. " + API_ACCESS_TEXT[API_ACCESS] + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
   '',
   `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://api.somenodes.com/v1/models)`,
   ...models.filter((m) => m.listed !== false).map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.released ? 'Live' : 'In testing'}; ${m.description.replaceAll('Smarty Pants', 'SomeNodes')}`),

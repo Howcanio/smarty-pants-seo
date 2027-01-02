@@ -1,5 +1,5 @@
 // Pages from the earlier SomeNodes offers (borrowed Macs, earning with a Mac, Groups, workspaces, comparisons).
-// Jan 2027: the company is AI cost optimization. These pages are ARCHIVED, not deleted: they stay at their
+// Jan 2027: the company is AI optimization (better results, lower bill). These pages are ARCHIVED, not deleted: they stay at their
 // addresses for people who already use them, carry a notice, are noindex, and are left out of the sitemap,
 // menus, footer and llms.txt. To bring one back, add its path to KEEP.
 export const ARCHIVED_PREFIXES = ['/earn/', '/macs/', '/groups/', '/cpu/', '/workspaces/', '/compare/', '/guides/', '/inference/',
