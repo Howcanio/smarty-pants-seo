@@ -5,7 +5,8 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { API_ACCESS, API_ACCESS_TEXT, MAC_ACCESS_TEXT, PRIVACY_TEXT } from '../src/data/access.mjs';
+import { API_ACCESS, API_ACCESS_TEXT, PRIVACY_TEXT } from '../src/data/access.mjs';
+import { isArchived } from '../src/data/archive.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const SITE = (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://somenodes.com').replace(/\/+$/, '').replace('https://smartypants.network', 'https://somenodes.com');
@@ -79,7 +80,21 @@ for (const p of pages) {
   }
 }
 
-const indexable = pages.filter((p) => p.path !== '/404').sort((a, b) => a.path.localeCompare(b.path));
+// Current pages use the SomeNodes API names (the old smartypants/ ids and SMARTYPANTS_API_KEY still work, but are not shown).
+for (const p of pages) {
+  if (isArchived(p.path) || p.path === '/404') continue;
+  const fixed = p.html.replaceAll('smartypants/', 'somenodes/').replaceAll('SMARTYPANTS_API_KEY', 'SOMENODES_API_KEY').replaceAll('Smarty Pants', 'SomeNodes');
+  if (fixed !== p.html) {
+    p.html = fixed;
+    writeFileSync(join(DIST, p.path === '/' ? 'index.html' : p.path.replace(/^\//, '') + (p.path.endsWith('/') ? 'index.html' : '.html')), fixed);
+  }
+}
+for (const p of pages) {
+  if (isArchived(p.path) && !/noindex/.test(p.robots)) errors.push(`${p.path}: archived page must be noindex, robots is "${p.robots}"`);
+  if (!isArchived(p.path) && INDEXABLE && /noindex/.test(p.robots) && p.path !== '/404') errors.push(`${p.path}: current page is noindex`);
+}
+// Archived pages stay reachable but are left out of the sitemaps and llms.txt.
+const indexable = pages.filter((p) => p.path !== '/404' && !isArchived(p.path)).sort((a, b) => a.path.localeCompare(b.path));
 const sitemap = (list) =>
   [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -112,44 +127,24 @@ const price = (m) =>
 const llms = [
   '# SomeNodes',
   '',
-  '> SomeNodes (formerly Smarty Pants) is a distributed inference network powered by independently owned Macs. It runs pinned, quantized builds (named in /v1/models) of upstream open-weight AI models on idle Apple silicon Macs that owners make available. Developers call them through an OpenAI-compatible API at https://api.somenodes.com/v1 and pay per token; you are not charged for a request SomeNodes cannot serve. Mac owners with an Apple silicon Mac with 16 GB or more get paid for the hours their Mac is ready; during the intro offer they earn up to $1/day per eligible Mac (first 50 Macs, US only). ' + API_ACCESS_TEXT[API_ACCESS] + ' ' + MAC_ACCESS_TEXT + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
+  "> SomeNodes is AI cost optimization, in early access. It follows along with the work a company's AI does, spots the jobs that could cost less, and moves each one to an optimized model once it meets or exceeds today's model in testing. Two offers: coaching for a company's current AI costs 15% of a job's old cost; a model SomeNodes trains and hosts costs 50%. Free until payments are added; final terms come before anyone is charged. No customer has been switched over yet. It also runs an OpenAI-compatible API for open models at https://api.somenodes.com/v1, priced per token. " + API_ACCESS_TEXT[API_ACCESS] + ' ' + PRIVACY_TEXT + ' Operated by Howcan, Inc. Contact: info@howcan.io.',
   '',
   `## Models (listed on ${catalog.checked}; the live list with prices and is_ready is GET https://api.somenodes.com/v1/models)`,
-  ...models.map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.listed === false ? 'Switched off' : m.released ? 'Live' : 'In testing'}; ${m.description.replaceAll('Smarty Pants', 'SomeNodes')}`),
+  ...models.filter((m) => m.listed !== false).map((m) => `- \`${m.id}\`: ${m.name.replace(/ \((?:Smarty Pants|SomeNodes)\)$/, '')}; ${price(m)}; ${m.released ? 'Live' : 'In testing'}; ${m.description.replaceAll('Smarty Pants', 'SomeNodes')}`),
   '',
-  '## What is open to whom (checked 19 Nov 2026)',
-  '- Model calls, batches (half price), embeddings, reranking and video: anyone with an API key.',
-  '- Code runs, workspaces, saved setups, fleets and the task board: free on Macs you own or your Group\'s Macs; paid use on the general network is on SomeNodes\' own account first (other accounts get a 403 until it opens).',
-  '- Mac app builds (Xcode) on your own or your Group\'s Macs: coming, switched off today.',
-  '- Not offered: GPUs, x86 machines, SOC 2 reports, guaranteed capacity.',
-  '',
-  '## Prices and comparisons',
+  '## Pricing and API',
   ...section('/pricing/').map(line),
-  ...section('/compare/').map(line),
-  '',
-  '## For developers',
   ...section('/inference/').map(line),
-  ...section('/cpu/').map(line),
-  ...section('/workspaces/').map(line),
-  ...section('/groups/').map(line),
-  '',
-  '## Models',
   ...section('/ai-models/').map(line),
-  '',
-  '## For Mac owners',
-  ...section('/earn/').map(line),
-  '',
-  '## Macs (Apple silicon chips and which models each memory size can serve)',
-  ...section('/macs/').map(line),
   '',
   '## Guides',
   ...section('/guides/').map(line),
   '',
   '## Product',
+  '- [How SomeNodes works](https://somenodes.com/)',
   '- [API key and quickstart](https://somenodes.com/api)',
   '- [Agent kit and docs](https://somenodes.com/docs/agents)',
   '- [Product llms.txt](https://somenodes.com/llms.txt)',
-  '- [Mac benchmarks](https://huggingface.co/datasets/smartypantsnet/mac-benchmarks): speed and quality measured on real Macs',
   '- [Legal and trust](https://somenodes.com/legal)',
   '',
 ].join('\n');

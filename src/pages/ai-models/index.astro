@@ -7,14 +7,13 @@ import Faq from '../../components/Faq.astro';
 import { MODELS, modelHref, CATALOG_CHECKED } from '../../data/models';
 import { SITE } from '../../data/site';
 
-const title = 'Open AI models on Apple silicon Macs: prices';
-const description = 'Every model SomeNodes serves on Apple silicon Macs: chat and embeddings, plus speech and image making in testing, with prices, context and memory needs.';
+const title = 'Open AI models we host: prices and specs';
+const description = 'Every open model SomeNodes hosts for its API: chat, embeddings and reranking, with listed prices, context sizes and code to call each one.';
 const checked = new Date(`${CATALOG_CHECKED}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const groups = [
   { kind: 'text', label: 'Chat and text' },
   { kind: 'embedding', label: 'Embeddings' },
-  { kind: 'speech_to_text', label: 'Speech to text' },
-  { kind: 'image_generation', label: 'Image making' },
+  { kind: 'rerank', label: 'Reranking' },
 ];
 const schema = {
   '@context': 'https://schema.org',
@@ -24,8 +23,8 @@ const schema = {
 };
 const faqs = [
   { q: 'Which models does SomeNodes serve?', a: `On ${checked} the catalog listed ${MODELS.map((m) => m.shortName).join(', ')}. Released models and models in testing are marked on each page; GET ${SITE.apiBase}/models is the live list.` },
-  { q: 'Are these the original models or modified versions?', a: 'SomeNodes serves pinned, quantized builds of open models, for example a 4-bit MLX conversion, and names each build in /v1/models. It does not fine-tune or change a model\'s answers.' },
-  { q: 'Can I ask SomeNodes to host another model?', a: 'Yes. Request it at somenodes.com/request-a-model with no sign-in. A request is not a promise: a model must fit on the network\'s Macs and allow paid use.' },
+  { q: 'Are these the original models or modified versions?', a: 'The models listed here are pinned builds of open models, each named in /v1/models. Coaching or training a model on a customer\'s own checked answers is a separate step.' },
+  { q: 'Can I ask SomeNodes to host another model?', a: 'Yes. Request it at somenodes.com/request-a-model with no sign-in. A request is not a promise: a model must allow paid use under its license and be practical to host.' },
 ];
 ---
 <BaseLayout title={title} description={description} schema={[schema]}>
@@ -33,9 +32,8 @@ const faqs = [
   <section class="hero">
     <div class="container hero-solo">
       <p class="eyebrow">Models</p>
-      <h1>Open AI models running on real Macs</h1>
-      <p class="lead">Each model below is a pinned, quantized build of an open model that SomeNodes serves on qualified Apple silicon Macs, called through an OpenAI-compatible API. Prices are the listed prices on {checked}.</p>
-      <p><a href="/ai-models/speed-tests/">See our own speed tests</a> for each model.</p>
+      <h1>Open AI models we host</h1>
+      <p class="lead">Each model below is a pinned build of an open model that SomeNodes hosts, called through an OpenAI-compatible API. These are also the models SomeNodes coaches and trains for customers. Prices are the listed prices on {checked}.</p>
     </div>
   </section>
   {groups.map((g) => {
@@ -49,7 +47,7 @@ const faqs = [
               <a class="card card-link" href={modelHref(m)}>
                 <h3 class="card-title">{m.shortName}</h3>
                 <p>{m.short}</p>
-                <p class="card-meta">{m.priceText}<br />Macs with {m.minMemoryGB} GB+{(m.kind === 'text' || m.kind === 'embedding') && ` · ${m.contextTokens.toLocaleString('en-US')} tokens`}</p>
+                <p class="card-meta">{m.priceText}{(m.kind === 'text' || m.kind === 'embedding') && <><br />{m.contextTokens.toLocaleString('en-US')} tokens</>}</p>
                 <p class="card-meta"><StatusBadge status={m.status} /></p>
                 <span class="arrow">Specs and code →</span>
               </a>
@@ -62,7 +60,7 @@ const faqs = [
   <section class="section section-alt">
     <div class="container text-block">
       <h2>How to choose</h2>
-      <p>Start with the smallest model that does your task well, measured on your own non-sensitive examples. <a href="/inference/pricing/">Compare listed prices</a>, check <a href="/guides/how-much-ram-to-run-an-llm/">how much memory each needs</a> if you plan to run one yourself, and keep your current provider as a fallback.</p>
+      <p>Start with the smallest model that does your task well, measured on your own non-sensitive examples. <a href="/pricing/">See pricing</a>, check <a href="/guides/how-much-ram-to-run-an-llm/">how much memory each needs</a> if you plan to run one yourself, and keep your current provider as a fallback.</p>
       <Faq faqs={faqs} />
     </div>
   </section>
